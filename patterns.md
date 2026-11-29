@@ -13,8 +13,9 @@
 | 9 | AはBくないです | A wa B-kunai desu | **A is not B** | このケーキはたかくないです。 — This cake is not expensive. |
 | 10 | AはBです／AはBじゃないです | A wa B desu / A wa B ja nai desu | **A is B / A isn't B (B = a na-adjective)** | おとうさんはげんきです。 — My father is doing well. |
 | 11 | A N ／ B な N | A N / B na N | **an A N / a B N (the adjective comes before the noun, just like in English)** | これはおいしいコーヒーです。 — This is good coffee. |
+| 12 | とても [adj] です。／ あまり [adj-negative] です。 | totemo [adj] desu / amari [adj-negative] desu | **It's very [adj]. / It's not very [adj].** | このコーヒーはとてもあついです。 — This coffee is very hot. |
 
-# Roadmap: 11 of 800 patterns
+# Roadmap: 12 of 800 patterns
 
 
 ## N5
@@ -30,7 +31,7 @@
 - [x] 9. 〜くないです · [Topic] wa [i-adj stem]-kunai desu = [Topic] is not [adj]
 - [x] 10. な-adjective + です · [Topic] wa [na-adj] desu / ja nai desu = [Topic] is / isn't [adj]
 - [x] 11. adjective + noun · [i-adj] [Noun] / [na-adj] na [Noun] = an [adj] [Noun]
-- [ ] 12. とても／あまり〜ない · totemo [adj] desu / amari [adj-negative] desu = It's very [adj] / It's not very [adj]
+- [x] 12. とても／あまり〜ない · totemo [adj] desu / amari [adj-negative] desu = It's very [adj] / It's not very [adj]
 - [ ] 13. 〜が あります／います · [Thing] ga arimasu / [Person/animal] ga imasu = There is [Thing] / I have [Thing]
 - [ ] 14. 〜に〜が あります · [Place] ni [Thing] ga arimasu = There is [Thing] in [Place]
 - [ ] 15. 〜を V-ます · [Topic] wa [Object] o [Verb]-masu = [Topic] [Verb]s [Object]

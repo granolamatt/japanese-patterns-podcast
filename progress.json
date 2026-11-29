@@ -109,6 +109,16 @@
       "title": "たのしい しゅみ — A Fun Hobby",
       "mp3": "episodes/2026-11-28/2026-11-28_ep011.mp3",
       "data_file": "episodes/2026-11-28/2026-11-28_ep011.json"
+    },
+    {
+      "number": 12,
+      "date": "2026-11-29",
+      "topic": "small talk at work or school",
+      "pattern_id": "totemo-amari",
+      "pattern": "とても／あまり〜ない",
+      "title": "とても いそがしいです — Very Busy, Not Very Hard",
+      "mp3": "episodes/2026-11-29/2026-11-29_ep012.mp3",
+      "data_file": "episodes/2026-11-29/2026-11-29_ep012.json"
     }
   ],
   "vocab": {
@@ -125,40 +135,40 @@
       "en": "Ken (name)",
       "role": "noun",
       "first_episode": 1,
-      "uses": 20,
-      "last_episode": 11
+      "uses": 22,
+      "last_episode": 12
     },
     "ゆき": {
       "kana": "ゆき",
       "en": "Yuki (name)",
       "role": "noun",
       "first_episode": 1,
-      "uses": 12,
-      "last_episode": 11
+      "uses": 13,
+      "last_episode": 12
     },
     "私": {
       "kana": "わたし",
       "en": "I",
       "role": "pronoun",
       "first_episode": 1,
-      "uses": 27,
-      "last_episode": 11
+      "uses": 30,
+      "last_episode": 12
     },
     "コーヒー": {
       "kana": "コーヒー",
       "en": "coffee",
       "role": "noun",
       "first_episode": 1,
-      "uses": 21,
-      "last_episode": 11
+      "uses": 22,
+      "last_episode": 12
     },
     "です": {
       "kana": "です",
       "en": "is / am (polite)",
       "role": "copula",
       "first_episode": 1,
-      "uses": 154,
-      "last_episode": 11
+      "uses": 170,
+      "last_episode": 12
     },
     "じゃあ": {
       "kana": "じゃあ",
@@ -173,8 +183,8 @@
       "en": "tea",
       "role": "noun",
       "first_episode": 1,
-      "uses": 15,
-      "last_episode": 11
+      "uses": 16,
+      "last_episode": 12
     },
     "はい": {
       "kana": "はい",
@@ -221,8 +231,8 @@
       "en": "oh, really?",
       "role": "expression",
       "first_episode": 1,
-      "uses": 13,
-      "last_episode": 11
+      "uses": 14,
+      "last_episode": 12
     },
     "すみません": {
       "kana": "すみません",
@@ -237,8 +247,8 @@
       "en": "today",
       "role": "noun",
       "first_episode": 2,
-      "uses": 6,
-      "last_episode": 6
+      "uses": 7,
+      "last_episode": 12
     },
     "あめ": {
       "kana": "あめ",
@@ -253,8 +263,8 @@
       "en": "no",
       "role": "expression",
       "first_episode": 2,
-      "uses": 10,
-      "last_episode": 9
+      "uses": 12,
+      "last_episode": 12
     },
     "くもり": {
       "kana": "くもり",
@@ -293,8 +303,8 @@
       "en": "am not",
       "role": "copula",
       "first_episode": 3,
-      "uses": 16,
-      "last_episode": 11
+      "uses": 17,
+      "last_episode": 12
     },
     "かいしゃいん": {
       "kana": "かいしゃいん",
@@ -357,16 +367,16 @@
       "en": "cake",
       "role": "noun",
       "first_episode": 4,
-      "uses": 15,
-      "last_episode": 11
+      "uses": 16,
+      "last_episode": 12
     },
     "おはようございます": {
       "kana": "おはようございます",
       "en": "good morning",
       "role": "expression",
       "first_episode": 5,
-      "uses": 3,
-      "last_episode": 9
+      "uses": 5,
+      "last_episode": 12
     },
     "それ": {
       "kana": "それ",
@@ -389,8 +399,8 @@
       "en": "this (+ noun)",
       "role": "pronoun",
       "first_episode": 5,
-      "uses": 19,
-      "last_episode": 10
+      "uses": 22,
+      "last_episode": 12
     },
     "パン": {
       "kana": "パン",
@@ -437,16 +447,16 @@
       "en": "what",
       "role": "question-word",
       "first_episode": 6,
-      "uses": 6,
-      "last_episode": 11
+      "uses": 7,
+      "last_episode": 12
     },
     "えき": {
       "kana": "えき",
       "en": "station",
       "role": "noun",
       "first_episode": 6,
-      "uses": 7,
-      "last_episode": 10
+      "uses": 8,
+      "last_episode": 12
     },
     "でぐち": {
       "kana": "でぐち",
@@ -469,8 +479,8 @@
       "en": "weekend",
       "role": "noun",
       "first_episode": 7,
-      "uses": 1,
-      "last_episode": 7
+      "uses": 2,
+      "last_episode": 12
     },
     "やすみ": {
       "kana": "やすみ",
@@ -485,8 +495,8 @@
       "en": "yeah",
       "role": "expression",
       "first_episode": 7,
-      "uses": 7,
-      "last_episode": 11
+      "uses": 8,
+      "last_episode": 12
     },
     "どようび": {
       "kana": "どようび",
@@ -501,8 +511,8 @@
       "en": "plan",
       "role": "noun",
       "first_episode": 7,
-      "uses": 6,
-      "last_episode": 11
+      "uses": 7,
+      "last_episode": 12
     },
     "えいが": {
       "kana": "えいが",
@@ -613,8 +623,8 @@
       "en": "delicious",
       "role": "i-adjective",
       "first_episode": 9,
-      "uses": 8,
-      "last_episode": 11
+      "uses": 9,
+      "last_episode": 12
     },
     "たかくない": {
       "kana": "たかくない",
@@ -629,8 +639,8 @@
       "en": "hot",
       "role": "i-adjective",
       "first_episode": 9,
-      "uses": 2,
-      "last_episode": 11
+      "uses": 5,
+      "last_episode": 12
     },
     "あつくない": {
       "kana": "あつくない",
@@ -653,16 +663,16 @@
       "en": "not cheap",
       "role": "i-adjective",
       "first_episode": 9,
-      "uses": 2,
-      "last_episode": 9
+      "uses": 3,
+      "last_episode": 12
     },
     "つめたくない": {
       "kana": "つめたくない",
       "en": "not cold",
       "role": "i-adjective",
       "first_episode": 9,
-      "uses": 2,
-      "last_episode": 10
+      "uses": 3,
+      "last_episode": 12
     },
     "おかあさん": {
       "kana": "おかあさん",
@@ -701,8 +711,8 @@
       "en": "quiet",
       "role": "na-adjective",
       "first_episode": 10,
-      "uses": 4,
-      "last_episode": 10
+      "uses": 5,
+      "last_episode": 12
     },
     "かぞく": {
       "kana": "かぞく",
@@ -717,24 +727,24 @@
       "en": "hobby",
       "role": "noun",
       "first_episode": 11,
-      "uses": 3,
-      "last_episode": 11
+      "uses": 4,
+      "last_episode": 12
     },
     "たのしい": {
       "kana": "たのしい",
       "en": "fun",
       "role": "i-adjective",
       "first_episode": 11,
-      "uses": 2,
-      "last_episode": 11
+      "uses": 4,
+      "last_episode": 12
     },
     "りょうり": {
       "kana": "りょうり",
       "en": "cooking",
       "role": "noun",
       "first_episode": 11,
-      "uses": 2,
-      "last_episode": 11
+      "uses": 4,
+      "last_episode": 12
     },
     "しずかな": {
       "kana": "しずかな",
@@ -751,6 +761,62 @@
       "first_episode": 11,
       "uses": 1,
       "last_episode": 11
+    },
+    "とても": {
+      "kana": "とても",
+      "en": "very",
+      "role": "adverb",
+      "first_episode": 12,
+      "uses": 7,
+      "last_episode": 12
+    },
+    "しごと": {
+      "kana": "しごと",
+      "en": "work, job",
+      "role": "noun",
+      "first_episode": 12,
+      "uses": 4,
+      "last_episode": 12
+    },
+    "いそがしい": {
+      "kana": "いそがしい",
+      "en": "busy",
+      "role": "i-adjective",
+      "first_episode": 12,
+      "uses": 2,
+      "last_episode": 12
+    },
+    "あまり": {
+      "kana": "あまり",
+      "en": "not very (with negative)",
+      "role": "adverb",
+      "first_episode": 12,
+      "uses": 5,
+      "last_episode": 12
+    },
+    "いそがしくない": {
+      "kana": "いそがしくない",
+      "en": "not busy",
+      "role": "i-adjective",
+      "first_episode": 12,
+      "uses": 1,
+      "last_episode": 12
+    },
+    "むずかしい": {
+      "kana": "むずかしい",
+      "en": "difficult",
+      "role": "i-adjective",
+      "first_episode": 12,
+      "uses": 1,
+      "last_episode": 12
+    },
+    "むずかしくない": {
+      "kana": "むずかしくない",
+      "en": "not difficult",
+      "role": "i-adjective",
+      "first_episode": 12,
+      "uses": 1,
+      "last_episode": 12
     }
   },
   "patterns_covered": [
@@ -764,6 +830,7 @@
     "い-adjective + です",
     "〜くないです",
     "な-adjective + です",
-    "adjective + noun"
+    "adjective + noun",
+    "とても／あまり〜ない"
   ]
 }

@@ -1,0 +1,1223 @@
+{
+  "title_en": "Very Busy, Not Very Hard",
+  "title_jp": "とても いそがしいです",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "おはようございます",
+          "kana": "おはようございます",
+          "en": "good morning",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "あつい",
+          "kana": "あつい",
+          "en": "hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, good morning. It's very hot today.",
+      "literal": "Ken, good morning. today TOPIC very hot is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "おはようございます",
+          "kana": "おはようございます",
+          "en": "good morning",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "あつい",
+          "kana": "あつい",
+          "en": "hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Good morning. Yeah, it's really hot.",
+      "literal": "good morning. yeah, very hot is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work, job",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いそがしい",
+          "kana": "いそがしい",
+          "en": "busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is your work busy, Ken?",
+      "literal": "Ken 'S work TOPIC busy is QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very (with negative)",
+          "role": "adverb"
+        },
+        {
+          "jp": "いそがしくない",
+          "kana": "いそがしくない",
+          "en": "not busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, it's not very busy.",
+      "literal": "no, not-very busy-NOT is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work, job",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "いそがしい",
+          "kana": "いそがしい",
+          "en": "busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? My work is very busy.",
+      "literal": "oh really. I 'S work TOPIC very busy is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work, job",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "むずかしい",
+          "kana": "むずかしい",
+          "en": "difficult",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is the work difficult?",
+      "literal": "work TOPIC difficult is QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very (with negative)",
+          "role": "adverb"
+        },
+        {
+          "jp": "むずかしくない",
+          "kana": "むずかしくない",
+          "en": "not difficult",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "たのしい",
+          "kana": "たのしい",
+          "en": "fun",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, it's not very difficult. It's a lot of fun.",
+      "literal": "no, not-very difficult-NOT is. very fun is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "しゅうまつ",
+          "kana": "しゅうまつ",
+          "en": "weekend",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "よてい",
+          "kana": "よてい",
+          "en": "plan",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なん",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "What are your plans for the weekend?",
+      "literal": "weekend OF plan TOPIC what is QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "りょうり",
+          "kana": "りょうり",
+          "en": "cooking",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "しゅみ",
+          "kana": "しゅみ",
+          "en": "hobby",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Cooking. It's my hobby.",
+      "literal": "cooking is. I 'S hobby is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "りょうり",
+          "kana": "りょうり",
+          "en": "cooking",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "おいしい",
+          "kana": "おいしい",
+          "en": "delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Your cooking is really delicious, Yuki.",
+      "literal": "Yuki 'S cooking TOPIC very delicious is."
+    }
+  ],
+  "explanation": {
+    "summary": "This episode adds one small word in front of the adjective to show how much. とても means \"very\" and goes right before a normal (positive) adjective: とても あついです = very hot. あまり means \"not very\", and it only works with a negative adjective after it: あまり あつくないです = not very hot. The rest of the sentence stays the same as before: [topic] は [degree word] [adjective] です.",
+    "structure_notes": [
+      "Slot order: [Topic] は + とても／あまり + [adjective] + です. The degree word comes right before the adjective, after は.",
+      "とても goes with positive adjectives: とても たのしいです (very fun). Don't use it with a negative.",
+      "あまり needs a negative after it. For い-adjectives, swap the final い for くない: いそがしい → あまり いそがしくないです. For な-adjectives, use じゃないです: あまり しずかじゃないです.",
+      "By itself, あまり あつい is wrong. The negative ending is what makes it mean \"not very\".",
+      "When the topic is already clear, you can leave out the topic and は: ええ、とても あついです。 is still a full sentence."
+    ],
+    "connects_to": "This builds on い-adjective + です and the 〜くないです negative from earlier episodes, plus な-adjective じゃないです. The sentences you already know stay the same. You just put とても or あまり in the slot right before the adjective."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "あつい",
+          "kana": "あつい",
+          "en": "hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This coffee is very hot.",
+      "swap": "base sentence: とても + あつい"
+    },
+    {
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very (with negative)",
+          "role": "adverb"
+        },
+        {
+          "jp": "つめたくない",
+          "kana": "つめたくない",
+          "en": "not cold",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This tea isn't very cold.",
+      "swap": "noun: コーヒー → おちゃ; degree: とても あつい → あまり つめたくない"
+    },
+    {
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very (with negative)",
+          "role": "adverb"
+        },
+        {
+          "jp": "やすくない",
+          "kana": "やすくない",
+          "en": "not cheap",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This cake isn't very cheap.",
+      "swap": "noun: おちゃ → ケーキ; adjective: つめたくない → やすくない"
+    },
+    {
+      "words": [
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very (with negative)",
+          "role": "adverb"
+        },
+        {
+          "jp": "しずか",
+          "kana": "しずか",
+          "en": "quiet",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "じゃないです",
+          "kana": "じゃないです",
+          "en": "is not (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "The station isn't very quiet.",
+      "swap": "adjective type: い-adjective → な-adjective (しずか + じゃないです)"
+    },
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work, job",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "たのしい",
+          "kana": "たのしい",
+          "en": "fun",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "My work is very fun.",
+      "swap": "topic: えき → 私の しごと; degree: あまり → とても"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "とても",
+      "kana": "とても",
+      "en": "very"
+    },
+    {
+      "jp": "あまり",
+      "kana": "あまり",
+      "en": "not very (used with a negative)"
+    },
+    {
+      "jp": "しごと",
+      "kana": "しごと",
+      "en": "work, job"
+    },
+    {
+      "jp": "いそがしい",
+      "kana": "いそがしい",
+      "en": "busy"
+    },
+    {
+      "jp": "むずかしい",
+      "kana": "むずかしい",
+      "en": "difficult"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "totemo [adj] desu / amari [adj-negative] desu",
+    "pattern_jp": "とても [adj] です。／ あまり [adj-negative] です。",
+    "pattern_english": "It's very [adj]. / It's not very [adj].",
+    "slots": [
+      {
+        "slot": "[adj] after とても",
+        "fits": "Any adjective in its normal, positive form: い-adjectives (あつい, おいしい, いそがしい) or な-adjectives without な (しずか, きれい)."
+      },
+      {
+        "slot": "[adj-negative] after あまり",
+        "fits": "Any adjective in its negative form: い-adjectives with くないです (いそがしくないです, むずかしくないです) or な-adjectives with じゃないです (しずかじゃないです)."
+      },
+      {
+        "slot": "Optional topic before it",
+        "fits": "Topic + は in front, as before: きょうは, しごとは, ゆきのりょうりは."
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Today's pattern is about degree: how much. Two little words. {とても} means very. {あまり} means not very."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "So the formula is: {とても}, adjective, {です} means: it's very adjective. And {あまり}, negative adjective, {です} means: it's not very adjective."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Both words sit right in front of the adjective, just like very does in English. And as always, {です} comes last."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's the key point. {とても} goes with a normal, positive adjective."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "But {あまり} needs a negative adjective after it. For adjectives ending in {い}, that's the {くないです} ending you already know. For {な} adjectives, it's {じゃないです}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with the adjective meaning hot."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "あつい"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Hot. Add {です} to make it polite."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "あついです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It's hot. Now put {とても} in front."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "とても あついです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It's very hot. Finally, add the topic, today."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "きょうは とても あついです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Today, it's very hot. Now the other side. Start with busy."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "いそがしい"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Busy. Make it negative."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "いそがしくないです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It's not busy. Now soften it with {あまり}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "あまり いそがしくないです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It's not very busy. Add the topic, work."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "しごとは あまり いそがしくないです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Work isn't very busy. One more, with a {な} adjective: quiet."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "しずかじゃないです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It's not quiet. Add {あまり}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "あまり しずかじゃないです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It's not very quiet. Now a swap. Same skeleton, new adjective: difficult."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "しごとは とても むずかしいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Work is very difficult. And the opposite:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "しごとは あまり むずかしくないです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Work isn't very difficult. Only one slot changed each time."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A common mistake is putting {あまり} with a positive adjective. That sounds broken to Japanese ears."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Memory trick: {あまり} is a magnet for negatives. When you hear {あまり}, get ready for a negative ending coming up."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "This snaps right onto what you know. The topic with {は}, the adjective with {です}, and the negative endings. You're just adding one word of degree in front."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "You can even use it with {の}. Listen:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ゆきの りょうりは とても おいしいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Yuki's cooking is very delicious. Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "あつい",
+            "romaji": "atsui",
+            "en": "hot"
+          },
+          {
+            "jp": "あついです。",
+            "romaji": "atsui desu.",
+            "en": "It's hot."
+          },
+          {
+            "jp": "とても あついです。",
+            "romaji": "totemo atsui desu.",
+            "en": "It's very hot."
+          },
+          {
+            "jp": "きょうは とても あついです。",
+            "romaji": "kyou wa totemo atsui desu.",
+            "en": "Today, it's very hot."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "いそがしい",
+            "romaji": "isogashii",
+            "en": "busy"
+          },
+          {
+            "jp": "いそがしくないです。",
+            "romaji": "isogashiku nai desu.",
+            "en": "It's not busy."
+          },
+          {
+            "jp": "あまり いそがしくないです。",
+            "romaji": "amari isogashiku nai desu.",
+            "en": "It's not very busy."
+          },
+          {
+            "jp": "しごとは あまり いそがしくないです。",
+            "romaji": "shigoto wa amari isogashiku nai desu.",
+            "en": "Work isn't very busy."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "しずかじゃないです。",
+            "romaji": "shizuka ja nai desu.",
+            "en": "It's not quiet."
+          },
+          {
+            "jp": "あまり しずかじゃないです。",
+            "romaji": "amari shizuka ja nai desu.",
+            "en": "It's not very quiet."
+          }
+        ]
+      }
+    ],
+    "tip": "あまり is a magnet for negatives: it always pairs with a negative ending (くないです / じゃないです). Never say あまり with a positive adjective like あまり あついです. When you hear あまり, expect a negative to come.",
+    "real_world": {
+      "style": "weather report",
+      "sentence_jp": "あしたの とうきょうは あまり さむくないでしょう。",
+      "sentence_en": "Tomorrow in Tokyo, it probably won't be very cold.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "On a TV or radio weather report, you might hear something like this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "あしたの とうきょうは あまり さむくないでしょう。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's break it down."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "あしたの とうきょうは"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "{あした} is a new word: tomorrow. With {の}, it's tomorrow's Tokyo, and {は} makes it the topic."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "あまり さむくない"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Here's today's pattern. {あまり}, then cold in the negative form: not very cold."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "でしょう"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "The second new word. {でしょう} takes the place of {です} and means probably. Forecasters use it constantly."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "あしたの とうきょうは あまり さむくないでしょう。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Tomorrow in Tokyo, it probably won't be very cold. In real broadcasts, listen for {とても} and {あまり}. They tell you how strong the description is before the adjective even arrives."
+        }
+      ]
+    }
+  }
+}
