@@ -1,0 +1,1145 @@
+{
+  "title_en": "On the Train: There's a Cat!",
+  "title_jp": "でんしゃ",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "でんしゃ",
+          "kana": "でんしゃ",
+          "en": "train",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "しずかな",
+          "kana": "しずかな",
+          "en": "quiet (+ noun)",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "でんしゃ",
+          "kana": "でんしゃ",
+          "en": "train",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, this is a quiet train.",
+      "literal": "Ken, this train TOPIC quiet train is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "しゅうまつ",
+          "kana": "しゅうまつ",
+          "en": "weekend",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "せき",
+          "kana": "せき",
+          "en": "seat",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker (what exists)",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yeah. Today's the weekend. There are seats.",
+      "literal": "Yeah. Today TOPIC weekend is. Seat SUBJECT exists."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "あれ",
+          "kana": "あれ",
+          "en": "that over there",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なん",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "きれい",
+          "kana": "きれい",
+          "en": "pretty",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "What's that over there? It's really pretty.",
+      "literal": "That-over-there TOPIC what is QUESTION. Very pretty is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "あれ",
+          "kana": "あれ",
+          "en": "that over there",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "やま",
+          "kana": "やま",
+          "en": "mountain",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "That's a mountain.",
+      "literal": "That-over-there TOPIC mountain is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "ねこ",
+          "kana": "ねこ",
+          "en": "cat",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker (what exists)",
+          "role": "particle"
+        },
+        {
+          "jp": "います",
+          "kana": "います",
+          "en": "there is (living beings)",
+          "role": "verb"
+        },
+        {
+          "jp": "！",
+          "kana": "！",
+          "en": "!",
+          "role": "punct"
+        }
+      ],
+      "en": "There's a cat!",
+      "literal": "Cat SUBJECT exists(living)!"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "だれ",
+          "kana": "だれ",
+          "en": "who",
+          "role": "question-word"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "possessive ('s)",
+          "role": "particle"
+        },
+        {
+          "jp": "ねこ",
+          "kana": "ねこ",
+          "en": "cat",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Whose cat is it?",
+      "literal": "Who 'S cat is QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "possessive ('s)",
+          "role": "particle"
+        },
+        {
+          "jp": "ねこ",
+          "kana": "ねこ",
+          "en": "cat",
+          "role": "noun"
+        },
+        {
+          "jp": "じゃないです",
+          "kana": "じゃないです",
+          "en": "is not",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ねこ",
+          "kana": "ねこ",
+          "en": "cat",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker (what exists)",
+          "role": "particle"
+        },
+        {
+          "jp": "います",
+          "kana": "います",
+          "en": "there is / have (living beings)",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's not my cat. Ken, do you have a cat?",
+      "literal": "I 'S cat is-not. Ken TOPIC cat SUBJECT exists(living) QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いぬ",
+          "kana": "いぬ",
+          "en": "dog",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker (what exists)",
+          "role": "particle"
+        },
+        {
+          "jp": "います",
+          "kana": "います",
+          "en": "there is / have (living beings)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "かぞく",
+          "kana": "かぞく",
+          "en": "family",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "possessive ('s)",
+          "role": "particle"
+        },
+        {
+          "jp": "いぬ",
+          "kana": "いぬ",
+          "en": "dog",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No. I have a dog. It's my family's dog.",
+      "literal": "No. Dog SUBJECT exists(living). Family 'S dog is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "possessive ('s)",
+          "role": "particle"
+        },
+        {
+          "jp": "いぬ",
+          "kana": "いぬ",
+          "en": "dog",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "げんき",
+          "kana": "げんき",
+          "en": "healthy, energetic",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? Is your dog lively?",
+      "literal": "Oh really. Ken 'S dog TOPIC energetic is QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "げんき",
+          "kana": "げんき",
+          "en": "healthy, energetic",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, very lively.",
+      "literal": "Yes, very energetic is."
+    }
+  ],
+  "explanation": {
+    "summary": "Until now, almost every sentence ended in です, which says what something IS (X is Y). This episode adds a new kind of sentence: one that says something EXISTS, or that you HAVE it. You put the thing first, mark it with が, and end with a verb that means 'exists'. Japanese has two of these verbs: あります for things that don't move by themselves (seats, umbrellas, mountains) and います for living beings that do (people, cats, dogs). So せきが あります means 'There are seats', and ねこが います means 'There's a cat'.",
+    "structure_notes": [
+      "Basic slot order: [what exists] + が + あります／います. The verb always comes last, the same way です did.",
+      "が marks WHAT exists. It is different from は: は sets up the topic ('as for...'), while が points to the thing that is there.",
+      "Choose the verb by asking 'Is it alive and able to move?' Yes → います (ねこ, いぬ, ともだち). No → あります (せき, かさ, トイレ, やま).",
+      "To say 'I have X', put the owner in the topic slot with は: けんは ねこが いますか。 = 'As for Ken, is there a cat?' → 'Ken, do you have a cat?'",
+      "Questions work like before: add か to the end. ねこが いますか。 = 'Is there a cat?'"
+    ],
+    "connects_to": "You already know the topic slot [X] は from 〜は〜です; here it often comes in front to say whose things you're talking about. The question-making か and the possessive の (かぞくの いぬ) work the same way they always have, just alongside the new verb."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "せき",
+          "kana": "せき",
+          "en": "seat",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker (what exists)",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There are seats.",
+      "swap": "base sentence (thing + あります)"
+    },
+    {
+      "words": [
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker (what exists)",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There's an umbrella.",
+      "swap": "noun: せき → かさ"
+    },
+    {
+      "words": [
+        {
+          "jp": "トイレ",
+          "kana": "トイレ",
+          "en": "toilet",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker (what exists)",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is there a toilet?",
+      "swap": "noun: かさ → トイレ, + か to make a question"
+    },
+    {
+      "words": [
+        {
+          "jp": "ともだち",
+          "kana": "ともだち",
+          "en": "friend",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker (what exists)",
+          "role": "particle"
+        },
+        {
+          "jp": "います",
+          "kana": "います",
+          "en": "there is (living beings)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There's a friend (here). / I have a friend.",
+      "swap": "thing → person: トイレ → ともだち, so あります → います"
+    },
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いぬ",
+          "kana": "いぬ",
+          "en": "dog",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker (what exists)",
+          "role": "particle"
+        },
+        {
+          "jp": "います",
+          "kana": "います",
+          "en": "there is / have (living beings)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I have a dog.",
+      "swap": "add topic 私は in front; noun: ともだち → いぬ"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "でんしゃ",
+      "kana": "でんしゃ",
+      "en": "train"
+    },
+    {
+      "jp": "せき",
+      "kana": "せき",
+      "en": "seat"
+    },
+    {
+      "jp": "やま",
+      "kana": "やま",
+      "en": "mountain"
+    },
+    {
+      "jp": "ねこ",
+      "kana": "ねこ",
+      "en": "cat"
+    },
+    {
+      "jp": "いぬ",
+      "kana": "いぬ",
+      "en": "dog"
+    },
+    {
+      "jp": "あります／います",
+      "kana": "あります／います",
+      "en": "there is / have (things / living beings)"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "A ga arimasu / B ga imasu",
+    "pattern_jp": "Aが あります／Bが います",
+    "pattern_english": "There is A / I have A (things) — There is B / I have B (people and animals)",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "a non-living thing or plant: seats, a mountain, coffee, bread, a train"
+      },
+      {
+        "slot": "B",
+        "fits": "a living being that moves by itself: a person, a friend, a cat, a dog"
+      },
+      {
+        "slot": "(optional topic before it)",
+        "fits": "the owner or place as topic with は: わたしは, けんは, きょうは"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Welcome back! Today's pattern is {があります} and {がいます}. It means: there is something, or I have something."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The formula is: a thing, then {が}, then {あります}. Or: a person or animal, then {が}, then {います}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "First comes the thing or creature that exists. Then the little word {が}. It points at that thing and says: this is the one that's there."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The verb comes last, just like {です}. English says 'there is a cat.' Japanese says 'cat {が} exists.'"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's the key split. {あります} is for things that don't move on their own, like seats or mountains. {います} is for living things, like people, cats and dogs."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one from today's dialogue. Start with the word for seat."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "せき"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Seat. Now add {が}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "せきが"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Seats are things, so we finish with {あります}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "せきが あります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There are seats. Japanese doesn't mark plural, so this works for one seat or many."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a living thing. Start with cat, and add {が}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "ねこが"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A cat is alive, so we finish with {います}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "ねこが います！"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There's a cat!"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The same pattern also means 'have.' Start with dog, add {が}, then {います}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "いぬが います。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There's a dog. Now put the owner in front as the topic, with {は}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "わたしは いぬが います。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "As for me, there's a dog. In other words: I have a dog."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a swap. Same skeleton, new words. Swap the seats for a mountain."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "やまが あります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There's a mountain. A mountain doesn't walk, so {あります}. Now swap in a friend."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ともだちが います。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I have a friend. A friend is a person, so {います}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The common mistake is saying {ねこがあります}. That makes the cat sound like an object. Memory trick: if it could walk away from you, use {います}. If it stays where you put it, use {あります}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now snap it onto what you know. Add {か} at the end and it's a question, like when Yuki asks Ken:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "けんは ねこが いますか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Ken, do you have a cat? You can also put an adjective in front of the noun:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "おいしい コーヒーが あります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There's delicious coffee. Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "せき",
+            "romaji": "seki",
+            "en": "seat(s)"
+          },
+          {
+            "jp": "せきが",
+            "romaji": "seki ga",
+            "en": "seats (as the thing that exists)"
+          },
+          {
+            "jp": "せきが あります。",
+            "romaji": "seki ga arimasu.",
+            "en": "There are seats."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "ねこ",
+            "romaji": "neko",
+            "en": "cat"
+          },
+          {
+            "jp": "ねこが",
+            "romaji": "neko ga",
+            "en": "a cat (as the one that's there)"
+          },
+          {
+            "jp": "ねこが います！",
+            "romaji": "neko ga imasu!",
+            "en": "There's a cat!"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "いぬが",
+            "romaji": "inu ga",
+            "en": "a dog (as the one that's there)"
+          },
+          {
+            "jp": "いぬが います。",
+            "romaji": "inu ga imasu.",
+            "en": "There's a dog."
+          },
+          {
+            "jp": "わたしは いぬが います。",
+            "romaji": "watashi wa inu ga imasu.",
+            "en": "As for me, there's a dog. = I have a dog."
+          }
+        ]
+      }
+    ],
+    "tip": "Don't use あります for animals or people: 「ねこが あります」 makes the cat sound like an object. Memory trick: if it could walk away from you, use います. If it stays where you put it, use あります.",
+    "real_world": {
+      "style": "supermarket / bakery loudspeaker announcement",
+      "sentence_jp": "ほんじつは おいしい パンが あります。",
+      "sentence_en": "Today, we have delicious bread.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In a Japanese supermarket or bakery, you might hear a loudspeaker announcement like this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "ほんじつは おいしい パンが あります。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's break it into pieces."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "ほんじつは"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "{ほんじつ} is a formal word for today, used in shops and on the news. With {は}, it's the topic: as for today."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "おいしい パンが"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "{パン} means bread. So: delicious bread, plus {が}. This fills the thing slot, the thing that exists."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "あります"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Bread is a thing, so {あります}. All together: today, we have delicious bread."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "ほんじつは おいしい パンが あります。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In real broadcasts, listen for {あります} or {います} at the end of a sentence. Then think back to the word just before {が}. That's the thing that's there."
+        }
+      ]
+    }
+  }
+}
