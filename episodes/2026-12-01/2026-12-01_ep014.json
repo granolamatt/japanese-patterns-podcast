@@ -1,0 +1,1166 @@
+{
+  "title_en": "What's in the Fridge?",
+  "title_jp": "れいぞうこに 何が ありますか",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "ばんごはん",
+          "kana": "ばんごはん",
+          "en": "dinner",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なん",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, what's for dinner today?",
+      "literal": "Ken, today OF dinner TOPIC what is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "やさい",
+          "kana": "やさい",
+          "en": "vegetables",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "りょうり",
+          "kana": "りょうり",
+          "en": "dish, cooking",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very",
+          "role": "adverb"
+        },
+        {
+          "jp": "むずかしくない",
+          "kana": "むずかしくない",
+          "en": "not difficult",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "A vegetable dish. It's not very difficult.",
+      "literal": "vegetables OF dish is. not-very difficult-not is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "れいぞうこ",
+          "kana": "れいぞうこ",
+          "en": "fridge",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "in / at (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "やさい",
+          "kana": "やさい",
+          "en": "vegetables",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh really? Are there vegetables in the fridge?",
+      "literal": "oh-really. fridge IN vegetables SUBJECT exist QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "れいぞうこ",
+          "kana": "れいぞうこ",
+          "en": "fridge",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "in / at (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "きれいな",
+          "kana": "きれいな",
+          "en": "pretty, nice-looking",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "やさい",
+          "kana": "やさい",
+          "en": "vegetables",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, there are nice-looking vegetables in the fridge.",
+      "literal": "yes, fridge IN pretty vegetables SUBJECT exist"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "れいぞうこ",
+          "kana": "れいぞうこ",
+          "en": "fridge",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "in / at (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is there meat in the fridge too?",
+      "literal": "fridge IN meat ALSO exist QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "いそがしい",
+          "kana": "いそがしい",
+          "en": "busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, there's meat too. Yuki, are you busy today?",
+      "literal": "yes, meat ALSO exist. Yuki TOPIC today busy is QUESTION"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いそがしくない",
+          "kana": "いそがしくない",
+          "en": "not busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "だいどころ",
+          "kana": "だいどころ",
+          "en": "kitchen",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "in / at (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "パン",
+          "kana": "パン",
+          "en": "bread",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, I'm not busy. There's bread in the kitchen too.",
+      "literal": "no, busy-not is. kitchen IN bread ALSO exist"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いただきます",
+          "kana": "いただきます",
+          "en": "(said before eating)",
+          "role": "expression"
+        },
+        {
+          "jp": "！",
+          "kana": "！",
+          "en": "!",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, let's eat!",
+      "literal": "well-then, (I humbly receive)!"
+    }
+  ],
+  "explanation": {
+    "summary": "Last time you learned [Thing] が あります = 'there is a thing.' Now you add WHERE it is. The place goes at the very front, marked with に, which works like 'in' or 'at.' Then comes the thing with が, and あります stays at the very end. So the order is Place → Thing → Exists: れいぞうこに やさいが あります = 'fridge IN vegetables SUBJECT exist' = 'There are vegetables in the fridge.'",
+    "structure_notes": [
+      "Slot 1, the place: [Place] + に. に comes right after the place and marks it as the location: れいぞうこに (in the fridge), だいどころに (in the kitchen).",
+      "Slot 2, the thing: [Thing] + が. が marks what exists. You can put an adjective in front of the thing: きれいな やさいが.",
+      "Slot 3, the verb: あります always comes last. Use います instead when the thing is a person or animal.",
+      "To ask a question, put か after あります: れいぞうこに やさいが ありますか。 The word order stays the same.",
+      "To say 'also,' replace が with も: にくも あります = there's meat too. Once the place is clear from earlier lines, you can leave out [Place] に."
+    ],
+    "connects_to": "This builds on 〜が あります by putting a に place in front of it. Like は and が, に comes right after the word it marks. The verb still goes last, the same way です always does."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "れいぞうこ",
+          "kana": "れいぞうこ",
+          "en": "fridge",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "in (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "たまご",
+          "kana": "たまご",
+          "en": "eggs",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There are eggs in the fridge.",
+      "swap": "thing: やさい → たまご"
+    },
+    {
+      "words": [
+        {
+          "jp": "れいぞうこ",
+          "kana": "れいぞうこ",
+          "en": "fridge",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "in (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There's cold tea in the fridge.",
+      "swap": "thing: たまご → つめたい おちゃ"
+    },
+    {
+      "words": [
+        {
+          "jp": "だいどころ",
+          "kana": "だいどころ",
+          "en": "kitchen",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "in (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There's coffee in the kitchen.",
+      "swap": "place: れいぞうこ → だいどころ"
+    },
+    {
+      "words": [
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There's a convenience store at the station.",
+      "swap": "place + thing: だいどころ → えき, コーヒー → コンビニ"
+    },
+    {
+      "words": [
+        {
+          "jp": "みせ",
+          "kana": "みせ",
+          "en": "shop",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "in (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "おいしい",
+          "kana": "おいしい",
+          "en": "delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is there delicious cake in the shop?",
+      "swap": "place: えき → みせ; thing: おいしい ケーキ; add か for a question"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "ばんごはん",
+      "kana": "ばんごはん",
+      "en": "dinner"
+    },
+    {
+      "jp": "やさい",
+      "kana": "やさい",
+      "en": "vegetables"
+    },
+    {
+      "jp": "れいぞうこ",
+      "kana": "れいぞうこ",
+      "en": "refrigerator"
+    },
+    {
+      "jp": "にく",
+      "kana": "にく",
+      "en": "meat"
+    },
+    {
+      "jp": "だいどころ",
+      "kana": "だいどころ",
+      "en": "kitchen"
+    },
+    {
+      "jp": "たまご",
+      "kana": "たまご",
+      "en": "egg"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "A ni B ga arimasu",
+    "pattern_jp": "AにBがあります",
+    "pattern_english": "There is B in A",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "a place or location: れいぞうこ (fridge), だいどころ (kitchen), かばん (bag), えき (station), へや (room)"
+      },
+      {
+        "slot": "B",
+        "fits": "a non-living thing: やさい (vegetables), にく (meat), パン (bread), ほん (book), with or without an adjective in front (きれいな やさい). For people and animals, use います instead of あります."
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Today's pattern answers the question: what is where? Here it is."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "AにBがあります"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It means: there is B in A. A is a place. B is a thing."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Notice the order. English says the thing first and the place last: there are vegetables in the fridge. Japanese flips it. The place comes first, then the thing, and the verb {あります} comes last."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Two little words hold it together. The particle {に} goes right after the place. Think of it as a pin on a map: this is where it is."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Then {が} goes right after the thing. You already know {が} from {があります}. It marks the thing that exists."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with the place, the fridge."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "れいぞうこ"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Add the pin, {に}: in the fridge."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "れいぞうこに"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now the thing, vegetables, with {が}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "れいぞうこにやさいが"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "And finish with the verb."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "れいぞうこにやさいがあります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There are vegetables in the fridge."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Another one. Start with the kitchen."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "だいどころ"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "だいどころに"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "In the kitchen. Now add bread, {パン}, with {が}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "だいどころにパンが"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "だいどころにパンがあります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There's bread in the kitchen."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "One more: a bag, {かばん}, and a book, {ほん}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "かばん"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "かばんに"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "かばんにほんが"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "かばんにほんがあります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There's a book in my bag."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a swap. Same skeleton, new thing: meat, {にく}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "れいぞうこににくがあります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There's meat in the fridge. Only one slot changed, and the sentence still works."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A common mistake: putting {に} on the thing instead of the place. Remember: the pin goes on the place. Also, for people and animals, switch {あります} to {います}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now let's connect it to what you know. Add {か} at the end and you get a question."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "れいぞうこにやさいがありますか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Are there vegetables in the fridge? Swap {が} for {も}, and it means also."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "だいどころにパンもあります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There's bread in the kitchen too. And you can put an adjective in front of the thing, like {きれいな やさい}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "れいぞうこにきれいなやさいがあります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There are nice-looking vegetables in the fridge. Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "れいぞうこ",
+            "romaji": "reizōko",
+            "en": "fridge"
+          },
+          {
+            "jp": "れいぞうこに",
+            "romaji": "reizōko ni",
+            "en": "in the fridge"
+          },
+          {
+            "jp": "れいぞうこにやさいが",
+            "romaji": "reizōko ni yasai ga",
+            "en": "in the fridge, vegetables..."
+          },
+          {
+            "jp": "れいぞうこにやさいがあります。",
+            "romaji": "reizōko ni yasai ga arimasu.",
+            "en": "There are vegetables in the fridge."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "だいどころ",
+            "romaji": "daidokoro",
+            "en": "kitchen"
+          },
+          {
+            "jp": "だいどころに",
+            "romaji": "daidokoro ni",
+            "en": "in the kitchen"
+          },
+          {
+            "jp": "だいどころにパンが",
+            "romaji": "daidokoro ni pan ga",
+            "en": "in the kitchen, bread..."
+          },
+          {
+            "jp": "だいどころにパンがあります。",
+            "romaji": "daidokoro ni pan ga arimasu.",
+            "en": "There's bread in the kitchen."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "かばん",
+            "romaji": "kaban",
+            "en": "bag"
+          },
+          {
+            "jp": "かばんに",
+            "romaji": "kaban ni",
+            "en": "in the bag"
+          },
+          {
+            "jp": "かばんにほんが",
+            "romaji": "kaban ni hon ga",
+            "en": "in the bag, a book..."
+          },
+          {
+            "jp": "かばんにほんがあります。",
+            "romaji": "kaban ni hon ga arimasu.",
+            "en": "There's a book in my bag."
+          }
+        ]
+      }
+    ],
+    "tip": "に goes on the PLACE, like a pin on a map, and が goes on the THING. Japanese says the place first and the verb last: れいぞうこに やさいが あります, not やさいに れいぞうこが. For people and animals, use います instead of あります.",
+    "real_world": {
+      "style": "local news line",
+      "sentence_jp": "駅の近くに新しい病院があります。",
+      "sentence_en": "There is a new hospital near the station.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Real Japanese time. On a local news segment about your neighborhood, you might hear this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "駅の近くに新しい病院があります。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's take it apart. First chunk:"
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "駅の近くに"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "{駅} is station, and {近く} is a new word that means the area near something. So with {の}, this means near the station. It ends in {に}, so this is the place slot."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "新しい病院が"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "{新しい} means new, and {病院} is a new word: hospital. So, a new hospital. It ends in {が}, so this is the thing slot."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "あります"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "And the verb comes last: there is. Here's the whole sentence again, at natural speed."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "駅の近くに新しい病院があります。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "There is a new hospital near the station. In real broadcasts, listen for a place that ends in {に}. When you hear it, a thing and {あります} are probably coming next."
+        }
+      ]
+    }
+  }
+}
