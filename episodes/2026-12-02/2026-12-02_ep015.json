@@ -1,0 +1,1140 @@
+{
+  "title_en": "Let's See a Movie Together",
+  "title_jp": "えいがを みますか",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "どようび",
+          "kana": "どようび",
+          "en": "Saturday",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いそがしい",
+          "kana": "いそがしい",
+          "en": "busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, are you busy on Saturday?",
+      "literal": "Ken, Saturday TOPIC busy is QUESTION?"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いそがしくない",
+          "kana": "いそがしくない",
+          "en": "not busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "やすみ",
+          "kana": "やすみ",
+          "en": "day off",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, I'm not busy. I have the day off work.",
+      "literal": "No, not-busy is. Work TOPIC day-off is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みます",
+          "kana": "みます",
+          "en": "watch (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, want to watch a movie together?",
+      "literal": "Well then, together movie OBJECT watch QUESTION?"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "みます",
+          "kana": "みます",
+          "en": "watch (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "！",
+          "kana": "！",
+          "en": "!",
+          "role": "punct"
+        },
+        {
+          "jp": "なん",
+          "kana": "なん",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "linking particle (of)",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yeah, I'll watch it! What kind of movie is it?",
+      "literal": "Yeah, watch! What OF movie is QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "たのしい",
+          "kana": "たのしい",
+          "en": "fun",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very",
+          "role": "adverb"
+        },
+        {
+          "jp": "むずかしくない",
+          "kana": "むずかしくない",
+          "en": "not difficult",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's a fun movie. It's not very difficult.",
+      "literal": "Fun movie is. Not-very not-difficult is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "ばんごはん",
+          "kana": "ばんごはん",
+          "en": "dinner",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべます",
+          "kana": "たべます",
+          "en": "eat (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Then shall we have dinner together too?",
+      "literal": "Well then, together dinner OBJECT eat QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "！",
+          "kana": "！",
+          "en": "!",
+          "role": "punct"
+        },
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "location marker (at/in)",
+          "role": "particle"
+        },
+        {
+          "jp": "きれいな",
+          "kana": "きれいな",
+          "en": "pretty",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "みせ",
+          "kana": "みせ",
+          "en": "restaurant",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes! There's a nice restaurant at the station.",
+      "literal": "Yes! Station AT pretty restaurant SUBJECT there-is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべます",
+          "kana": "たべます",
+          "en": "eat (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "！",
+          "kana": "！",
+          "en": "!",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? I'm going to eat cake!",
+      "literal": "Oh really. I TOPIC cake OBJECT eat!"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I'll drink coffee.",
+      "literal": "I TOPIC coffee OBJECT drink."
+    }
+  ],
+  "explanation": {
+    "summary": "Until now, almost every sentence ended in です, あります or います. Today the sentence ends in an action verb like たべます (eat), のみます (drink) or みます (watch). The thing that receives the action, the object, gets the particle を, which is read \"o\". Japanese puts the verb at the very end, so the order is: who, then what, then the action. わたしは コーヒーを のみます means \"I coffee drink\", which is the same as English \"I drink coffee\".",
+    "structure_notes": [
+      "Slot order: [Topic] は + [Object] を + [Verb]-ます. The verb always comes last.",
+      "を goes right after the object noun and marks it as \"the thing being eaten, drunk or watched\". It is written を but pronounced \"o\".",
+      "The -ます ending makes the verb polite. It can mean \"I do it\" (habit) or \"I will do it\" (plan), so ケーキを たべます can mean \"I'll eat cake.\"",
+      "Add か to the end to make a question: えいがを みますか = \"Will you watch a movie?\" Friends often use this to make a casual invitation.",
+      "If the topic is obvious it can be dropped, so B can just say みます！ (\"I'll watch it!\"). Words like いっしょに (together) go before the object."
+    ],
+    "connects_to": "Like 〜が あります, this pattern ends in a ます verb, but here を marks the object of an action instead of が marking what exists. The か question ending works exactly as it did with ですか."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drink tea.",
+      "swap": "object: コーヒー → おちゃ"
+    },
+    {
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken drinks tea.",
+      "swap": "topic: 私 → けん"
+    },
+    {
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たまご",
+          "kana": "たまご",
+          "en": "eggs",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべます",
+          "kana": "たべます",
+          "en": "eat (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken eats eggs.",
+      "swap": "object + verb: おちゃを のみます → たまごを たべます"
+    },
+    {
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ばんごはん",
+          "kana": "ばんごはん",
+          "en": "dinner",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべます",
+          "kana": "たべます",
+          "en": "eat (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is Ken going to eat dinner?",
+      "swap": "object: たまご → ばんごはん, + か to make a question"
+    },
+    {
+      "words": [
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also (replaces は)",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みます",
+          "kana": "みます",
+          "en": "watch (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yuki watches movies too.",
+      "swap": "topic: けんは → ゆきも; object + verb: えいがを みます"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "いっしょに",
+      "kana": "いっしょに",
+      "en": "together"
+    },
+    {
+      "jp": "みます",
+      "kana": "みます",
+      "en": "to watch / see (polite)"
+    },
+    {
+      "jp": "たべます",
+      "kana": "たべます",
+      "en": "to eat (polite)"
+    },
+    {
+      "jp": "のみます",
+      "kana": "のみます",
+      "en": "to drink (polite)"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "A wa B o C-masu",
+    "pattern_jp": "AはBをCます",
+    "pattern_english": "A Cs B (A does the action C to the thing B)",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "the topic: usually the person doing the action (わたし, けん, ゆき), or a time like きょう. It's often left out when it's obvious."
+      },
+      {
+        "slot": "B",
+        "fits": "the object: the thing the action is done to, e.g. food, a drink or a movie (コーヒー, ケーキ, えいが, ばんごはん). It can have an adjective in front: おいしいケーキ."
+      },
+      {
+        "slot": "C",
+        "fits": "an action verb in its polite ます form: たべます (eat), のみます (drink), みます (watch/see)"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Today's pattern is {AはBをCます}. It means: A does C to B. Or simply: A eats B, A drinks B, A watches B.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here it is with real words.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "わたしはコーヒーをのみます。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I drink coffee. Now let's go through the pieces. Slot A is the topic, usually the person doing the action, and it's followed by your old friend {は}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Slot B is the object, the thing the action happens to. Today's new little word, {を}, comes right after it. Think of {を} as an arrow pointing at the thing being eaten, drunk or watched.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Slot C is the verb, and in Japanese the verb comes LAST. English says: I drink coffee. Japanese says: I, coffee, drink. The polite ending {ます} closes the sentence, just like {です} did.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build one. Start with the topic.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "わたしは",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "As for me. Now add the thing, plus {を}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "わたしはコーヒーを",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "As for me, coffee is the target. Finish with the verb.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "わたしはコーヒーをのみます。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I drink coffee, or: I'll drink coffee. The {ます} form covers both now and the future.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here's another one. Start with Ken.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "けんは",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "As for Ken. Add cake, plus {を}.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "けんはケーキを",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Then the verb {たべます}, which means eat.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "けんはケーキをたべます。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Ken eats cake. One more, and this time it's a question. Start with the thing: a movie, {えいが}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "えいがを",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Add the verb {みます}, which means watch or see.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "えいがをみます。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I'll watch a movie. Notice there's no topic here. When it's obvious who's doing it, Japanese just leaves it out. Now add {いっしょに}, which means together, and {か} on the end.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "いっしょにえいがをみますか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Shall we watch a movie together? Now a swap: same skeleton, new words.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "わたしはばんごはんをたべます。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I eat dinner. Only the thing changed. Swap the verb too:",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ゆきはおちゃをのみます。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Yuki drinks green tea. Same pattern, different words.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "A common mistake is putting the verb in the middle, the way English does. Remember: the action waits until the very end. When you hear {を}, get ready, because the verb is coming next.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Your earlier patterns still fit. Add {か} for a question. Swap {は} for {も} to say 'also':",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "わたしもコーヒーをのみます。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I drink coffee too. And put an adjective before the thing:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "わたしはおいしいケーキをたべます。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I eat delicious cake. Now let's hear Yuki and Ken use it.",
+        "speaker": "A",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "わたしは",
+            "romaji": "watashi wa",
+            "en": "As for me"
+          },
+          {
+            "jp": "わたしはコーヒーを",
+            "romaji": "watashi wa koohii o",
+            "en": "As for me, coffee (is the object)"
+          },
+          {
+            "jp": "わたしはコーヒーをのみます。",
+            "romaji": "watashi wa koohii o nomimasu.",
+            "en": "I drink coffee. / I'll drink coffee."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "けんは",
+            "romaji": "Ken wa",
+            "en": "As for Ken"
+          },
+          {
+            "jp": "けんはケーキを",
+            "romaji": "Ken wa keeki o",
+            "en": "As for Ken, cake (is the object)"
+          },
+          {
+            "jp": "けんはケーキをたべます。",
+            "romaji": "Ken wa keeki o tabemasu.",
+            "en": "Ken eats cake."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "えいがを",
+            "romaji": "eiga o",
+            "en": "a movie (as the object)"
+          },
+          {
+            "jp": "えいがをみます。",
+            "romaji": "eiga o mimasu.",
+            "en": "I'll watch a movie."
+          },
+          {
+            "jp": "いっしょにえいがをみますか。",
+            "romaji": "issho ni eiga o mimasu ka.",
+            "en": "Shall we watch a movie together?"
+          }
+        ]
+      }
+    ],
+    "tip": "The verb always comes LAST, like です. English says \"I drink coffee,\" but Japanese says \"I, coffee, drink.\" When you hear を, the verb is coming next. Also, the topic (わたしは) is often dropped when it's obvious who's doing the action.",
+    "real_world": {
+      "style": "TV food show presenter",
+      "sentence_jp": "きょうは おいしい ケーキを たべます。",
+      "sentence_en": "Today, we're going to eat a delicious cake.",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "On a TV food show, the presenter might open the segment like this.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "きょうは おいしい ケーキを たべます。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Let's break it down.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "きょうは",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "{きょう} is a new word. It means today. With {は}, it fills the topic slot: as for today. Notice that nobody says who's eating. The presenter just means 'we'.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "おいしい ケーキを",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "A delicious cake, plus {を}. That's the object slot, with an adjective in front of the noun, a pattern you already know.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "たべます",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Eat. The verb goes last, in the verb slot. Here's the whole sentence again: Today, we're going to eat a delicious cake.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "きょうは おいしい ケーキを たべます。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "In real broadcasts, listen for {を}. It tells you the thing has just been named, and the action is coming right after it.",
+          "speaker": "A",
+          "speed": "teaching"
+        }
+      ]
+    }
+  }
+}

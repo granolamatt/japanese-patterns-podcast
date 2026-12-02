@@ -16,8 +16,9 @@
 | 12 | とても [adj] です。／ あまり [adj-negative] です。 | totemo [adj] desu / amari [adj-negative] desu | **It's very [adj]. / It's not very [adj].** | このコーヒーはとてもあついです。 — This coffee is very hot. |
 | 13 | Aが あります／Bが います | A ga arimasu / B ga imasu | **There is A / I have A (things) — There is B / I have B (people and animals)** | せきがあります。 — There are seats. |
 | 14 | AにBがあります | A ni B ga arimasu | **There is B in A** | れいぞうこにたまごがあります。 — There are eggs in the fridge. |
+| 15 | AはBをCます | A wa B o C-masu | **A Cs B (A does the action C to the thing B)** | 私(わたし)はおちゃをのみます。 — I drink tea. |
 
-# Roadmap: 14 of 800 patterns
+# Roadmap: 15 of 800 patterns
 
 
 ## N5
@@ -36,7 +37,7 @@
 - [x] 12. とても／あまり〜ない · totemo [adj] desu / amari [adj-negative] desu = It's very [adj] / It's not very [adj]
 - [x] 13. 〜が あります／います · [Thing] ga arimasu / [Person/animal] ga imasu = There is [Thing] / I have [Thing]
 - [x] 14. 〜に〜が あります · [Place] ni [Thing] ga arimasu = There is [Thing] in [Place]
-- [ ] 15. 〜を V-ます · [Topic] wa [Object] o [Verb]-masu = [Topic] [Verb]s [Object]
+- [x] 15. 〜を V-ます · [Topic] wa [Object] o [Verb]-masu = [Topic] [Verb]s [Object]
 - [ ] 16. V-ません · [Object] o [Verb]-masen = I don't [Verb] [Object]
 - [ ] 17. 〜に 行きます · [Place] ni ikimasu = I go to [Place]
 - [ ] 18. 〜で V-ます · [Place] de [Object] o [Verb]-masu = I [Verb] [Object] at [Place]
