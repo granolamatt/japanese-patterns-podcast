@@ -1,0 +1,1035 @@
+{
+  "title_en": "What Time Is It? — Saying \"I Don't…\" Politely",
+  "title_jp": "今 何時 ですか",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "何時",
+          "kana": "なんじ",
+          "en": "what time",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, what time is it now?",
+      "literal": "Ken, now what-time is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "number"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "あさごはん",
+          "kana": "あさごはん",
+          "en": "breakfast",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "じかん",
+          "kana": "じかん",
+          "en": "time",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's seven o'clock. It's breakfast time.",
+      "literal": "seven-o'clock is. breakfast OF time is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あさごはん",
+          "kana": "あさごはん",
+          "en": "breakfast",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべません",
+          "kana": "たべません",
+          "en": "don't eat (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I don't eat breakfast.",
+      "literal": "I TOPIC breakfast OBJECT don't-eat."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh really? Do you drink coffee?",
+      "literal": "oh-really. coffee OBJECT drink QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / either (replaces を)",
+          "role": "particle"
+        },
+        {
+          "jp": "のみません",
+          "kana": "のみません",
+          "en": "don't drink (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "number"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, I don't drink coffee either. Work is at eight.",
+      "literal": "no, coffee ALSO don't-drink. work TOPIC eight-o'clock is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "だいどころ",
+          "kana": "だいどころ",
+          "en": "kitchen",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "location marker (in/at)",
+          "role": "particle"
+        },
+        {
+          "jp": "たまご",
+          "kana": "たまご",
+          "en": "eggs",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there are (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There are eggs in the kitchen. There's meat too.",
+      "literal": "kitchen IN eggs SUBJECT there-are. meat ALSO there-is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "すみません",
+          "kana": "すみません",
+          "en": "sorry",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あさ",
+          "kana": "あさ",
+          "en": "morning",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべません",
+          "kana": "たべません",
+          "en": "don't eat (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Sorry, I don't eat meat in the morning.",
+      "literal": "sorry, morning TOPIC meat OBJECT don't-eat."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "たまご",
+          "kana": "たまご",
+          "en": "eggs",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべます",
+          "kana": "たべます",
+          "en": "eat (polite)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, we'll eat eggs together.",
+      "literal": "well-then, together eggs OBJECT eat."
+    }
+  ],
+  "explanation": {
+    "summary": "To say you DON'T do something, keep the whole sentence the same and change only the verb at the very end: -ます becomes -ません. たべます (eat) becomes たべません (don't eat), のみます (drink) becomes のみません, and みます (watch) becomes みません. The thing you don't eat or drink still goes before を, and the verb still comes last. Japanese tells you 'yes' or 'no' only at the end of the sentence, so you have to listen all the way to the last word.",
+    "structure_notes": [
+      "Slot order stays the same: [Topic] は + [Object] を + [Verb]-ません。 Only the ending of the last word changes.",
+      "-ます → -ません: たべます → たべません, のみます → のみません, みます → みません. Drop ます and add ません.",
+      "Time words like あさ (morning) can be the topic: あさ は にく を たべません = 'In the morning, I don't eat meat.' は sets the scene and the rest of the sentence follows.",
+      "も can take the place of を: コーヒー も のみません = 'I don't drink coffee either.' With a negative verb, も means 'either'.",
+      "Telling time: number + じ (o'clock). 何時 (なんじ) is the question word, and it sits where the answer goes: 今 何時 ですか → しちじ です."
+    ],
+    "connects_to": "This is the 〜を V-ます pattern from last time with a negative ending, the same way じゃないです makes a noun negative and くないです makes an い-adjective negative. In all three cases, the 'not' comes at the very end of the sentence."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべません",
+          "kana": "たべません",
+          "en": "don't eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I don't eat meat.",
+      "swap": "base sentence"
+    },
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たまご",
+          "kana": "たまご",
+          "en": "eggs",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべません",
+          "kana": "たべません",
+          "en": "don't eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I don't eat eggs.",
+      "swap": "object: にく → たまご"
+    },
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみません",
+          "kana": "のみません",
+          "en": "don't drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I don't drink coffee.",
+      "swap": "object + verb: たまご を たべません → コーヒー を のみません"
+    },
+    {
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみません",
+          "kana": "のみません",
+          "en": "doesn't drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken doesn't drink coffee.",
+      "swap": "topic: 私 → けん"
+    },
+    {
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movies",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みません",
+          "kana": "みません",
+          "en": "doesn't watch",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken doesn't watch movies.",
+      "swap": "object + verb: コーヒー を のみません → えいが を みません"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "今",
+      "kana": "いま",
+      "en": "now"
+    },
+    {
+      "jp": "何時",
+      "kana": "なんじ",
+      "en": "what time"
+    },
+    {
+      "jp": "しちじ",
+      "kana": "しちじ",
+      "en": "seven o'clock"
+    },
+    {
+      "jp": "はちじ",
+      "kana": "はちじ",
+      "en": "eight o'clock"
+    },
+    {
+      "jp": "じかん",
+      "kana": "じかん",
+      "en": "time"
+    },
+    {
+      "jp": "あさ",
+      "kana": "あさ",
+      "en": "morning"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "A o V-masen",
+    "pattern_jp": "AをVません",
+    "pattern_english": "I don't V A",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "the object: a thing you eat, drink, watch, buy or use (にく, コーヒー, たまご, あさごはん, テレビ)"
+      },
+      {
+        "slot": "V",
+        "fits": "a verb in its polite stem, with ません instead of ます (たべ, のみ, み, かい)"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Welcome back! Today's pattern is {AをVません}. It means: I don't V A. For example: I don't eat meat. I don't drink coffee."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Last time you learned verbs ending in {ます}, like {たべます}, I eat, and {のみます}, I drink. Today we change one ending. {ます} becomes {ません}, and yes becomes no."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's what goes where. Slot A is the thing, the object. Right after it comes the little marker {を}, which points at that object."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Slot V is the verb, and it comes last, with {ません} at the very end. In English, you hear 'don't' early: I don't eat meat. In Japanese, the 'no' only shows up in the last sound. So keep listening to the end."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with the thing."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "にく"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Meat. Now add the object marker."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "にくを"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Meat, marked as the object. Now add the verb with the negative ending."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "にくをたべません。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I don't eat meat. Now put a topic in front: {あさは}, which means 'as for mornings.'"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "あさは、にくをたべません。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I don't eat meat in the morning. Yuki says exactly that in today's dialogue."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a second one. Start with coffee."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "コーヒー"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Coffee. Add the object marker."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "コーヒーを"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "And finish with 'don't drink.'"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "コーヒーをのみません。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I don't drink coffee."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a swap. The skeleton stays the same, and we just change the words. Here's a new object with 'don't eat.'"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "あさごはんをたべません。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I don't eat breakfast. Now let's swap the verb too. {みます} means watch, so {みません} means don't watch."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "テレビをみません。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I don't watch TV. Same frame, new pieces."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A common mistake: using {じゃないです} with a verb. {じゃないです} is the 'no' for nouns. Verbs get {ません}. A memory trick: {ます} is yes, {ません} is no. They start the same, and only the ending changes."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now let's connect it to what you know. Remember {も}, meaning 'also,' which replaces {は}? It can replace {を} too. Listen."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "コーヒーものみません。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I don't drink coffee either. And when someone asks a question with {か}, like {コーヒーをのみますか}, 'Do you drink coffee?', you can answer like this."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "いいえ、のみません。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "No, I don't drink it. Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "にく",
+            "romaji": "niku",
+            "en": "meat"
+          },
+          {
+            "jp": "にくを",
+            "romaji": "niku o",
+            "en": "meat (as the object)"
+          },
+          {
+            "jp": "にくをたべません。",
+            "romaji": "niku o tabemasen.",
+            "en": "I don't eat meat."
+          },
+          {
+            "jp": "あさは、にくをたべません。",
+            "romaji": "asa wa, niku o tabemasen.",
+            "en": "I don't eat meat in the morning."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "コーヒー",
+            "romaji": "koohii",
+            "en": "coffee"
+          },
+          {
+            "jp": "コーヒーを",
+            "romaji": "koohii o",
+            "en": "coffee (as the object)"
+          },
+          {
+            "jp": "コーヒーをのみません。",
+            "romaji": "koohii o nomimasen.",
+            "en": "I don't drink coffee."
+          }
+        ]
+      }
+    ],
+    "tip": "ます = yes, ません = no. Verbs take ません, not じゃないです (that one is for nouns). And because the verb comes last, the \"no\" is the very last sound, so listen all the way to the end.",
+    "real_world": {
+      "style": "TV news report on a survey",
+      "sentence_jp": "若い人の三割は、朝ごはんを食べません。",
+      "sentence_en": "Thirty percent of young people don't eat breakfast.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "On a TV news report about a survey, you might hear this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "B",
+          "speed": "natural",
+          "text": "若い人の三割は、朝ごはんを食べません。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's break it into pieces."
+        },
+        {
+          "kind": "jp",
+          "speaker": "B",
+          "speed": "teaching",
+          "text": "若い人の"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "New word: {わかい} means young, and {ひと} means person. So that's young people, and {の} links it to the next word, like 'of.'"
+        },
+        {
+          "kind": "jp",
+          "speaker": "B",
+          "speed": "teaching",
+          "text": "三割は"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Another new word: {さんわり} means thirty percent, or three out of ten. With {は}, it's the topic: thirty percent of young people."
+        },
+        {
+          "kind": "jp",
+          "speaker": "B",
+          "speed": "teaching",
+          "text": "朝ごはんを"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Breakfast, plus {を}. That's slot A, the object."
+        },
+        {
+          "kind": "jp",
+          "speaker": "B",
+          "speed": "teaching",
+          "text": "食べません。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Slot V: don't eat. Altogether: Thirty percent of young people don't eat breakfast. Here it is once more at full speed."
+        },
+        {
+          "kind": "jp",
+          "speaker": "B",
+          "speed": "natural",
+          "text": "若い人の三割は、朝ごはんを食べません。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In real news, listen for {ません} at the very end of a sentence. That last sound turns the whole story into a 'no.'"
+        }
+      ]
+    }
+  }
+}
