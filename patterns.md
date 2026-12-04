@@ -18,8 +18,9 @@
 | 14 | AにBがあります | A ni B ga arimasu | **There is B in A** | れいぞうこにたまごがあります。 — There are eggs in the fridge. |
 | 15 | AはBをCます | A wa B o C-masu | **A Cs B (A does the action C to the thing B)** | 私(わたし)はおちゃをのみます。 — I drink tea. |
 | 16 | AをVません | A o V-masen | **I don't V A** | 私(わたし)はにくをたべません。 — I don't eat meat. |
+| 17 | AにB（行きます／来ます／帰ります） | A ni B (ikimasu / kimasu / kaerimasu) | **B (go / come / go home) to A** | あしたえきに行(い)きます。 — I'm going to the station tomorrow. |
 
-# Roadmap: 16 of 800 patterns
+# Roadmap: 17 of 800 patterns
 
 
 ## N5
@@ -40,7 +41,7 @@
 - [x] 14. 〜に〜が あります · [Place] ni [Thing] ga arimasu = There is [Thing] in [Place]
 - [x] 15. 〜を V-ます · [Topic] wa [Object] o [Verb]-masu = [Topic] [Verb]s [Object]
 - [x] 16. V-ません · [Object] o [Verb]-masen = I don't [Verb] [Object]
-- [ ] 17. 〜に 行きます · [Place] ni ikimasu = I go to [Place]
+- [x] 17. 〜に 行きます · [Place] ni ikimasu = I go to [Place]
 - [ ] 18. 〜で V-ます · [Place] de [Object] o [Verb]-masu = I [Verb] [Object] at [Place]
 - [ ] 19. time + に · [Time] ni [Verb]-masu = I [Verb] at [Time]
 - [ ] 20. V-ました／V-ませんでした · kinou [Object] o [Verb]-mashita = Yesterday I [Verb]-ed [Object]

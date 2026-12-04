@@ -1,0 +1,1249 @@
+{
+  "title_en": "Going to the Supermarket",
+  "title_jp": "スーパーに 行きます",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "こんにちは",
+          "kana": "こんにちは",
+          "en": "hello",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "スーパー",
+          "kana": "スーパー",
+          "en": "supermarket",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Hi, Ken. I'm going to the supermarket now.",
+      "literal": "hello, Ken. I TOPIC now supermarket TO go."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also (replaces は)",
+          "role": "particle"
+        },
+        {
+          "jp": "スーパー",
+          "kana": "スーパー",
+          "en": "supermarket",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? I'm going to the supermarket too.",
+      "literal": "oh really. I ALSO supermarket TO go."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "？",
+          "kana": "？",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, shall we go together?",
+      "literal": "well then, together go QUESTION?"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいます",
+          "kana": "かいます",
+          "en": "buy",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "？",
+          "kana": "？",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Sure. What are you buying, Yuki?",
+      "literal": "yeah. Yuki TOPIC what OBJECT buy QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "やさい",
+          "kana": "やさい",
+          "en": "vegetables",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいます",
+          "kana": "かいます",
+          "en": "buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker (contrast)",
+          "role": "particle"
+        },
+        {
+          "jp": "かいません",
+          "kana": "かいません",
+          "en": "don't buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I'm buying vegetables. I'm not buying meat.",
+      "literal": "vegetables OBJECT buy. meat TOPIC don't-buy."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たまご",
+          "kana": "たまご",
+          "en": "eggs",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいます",
+          "kana": "かいます",
+          "en": "buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "何時",
+          "kana": "なんじ",
+          "en": "what time",
+          "role": "question-word"
+        },
+        {
+          "jp": "ですか",
+          "kana": "ですか",
+          "en": "is it?",
+          "role": "copula"
+        },
+        {
+          "jp": "？",
+          "kana": "？",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "I'm buying eggs. What time is it now?",
+      "literal": "I TOPIC eggs OBJECT buy. now what-time is?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's seven o'clock.",
+      "literal": "seven-o'clock is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "ばんごはん",
+          "kana": "ばんごはん",
+          "en": "dinner",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "じかん",
+          "kana": "じかん",
+          "en": "time",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "帰ります",
+          "kana": "かえります",
+          "en": "go home / return",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, it's dinner time. I'm going home.",
+      "literal": "well then, dinner OF time is. I TOPIC home TO return."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "スーパー",
+          "kana": "スーパー",
+          "en": "supermarket",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "来ます",
+          "kana": "きます",
+          "en": "come",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "？",
+          "kana": "？",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "I see. Are you coming to this supermarket tomorrow too?",
+      "literal": "oh really. tomorrow ALSO this supermarket TO come QUESTION?"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "あさ",
+          "kana": "あさ",
+          "en": "morning",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "来ます",
+          "kana": "きます",
+          "en": "come",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, I'm coming tomorrow morning.",
+      "literal": "yes, tomorrow OF morning, come."
+    }
+  ],
+  "explanation": {
+    "summary": "To say where you are going, put the place first, add the particle に, and end with a motion verb: スーパー に 行きます = \"I go to the supermarket.\" Here に works like the English word \"to\". The big difference is that it comes AFTER the place, not before it. The verb is always last, as in every Japanese sentence you have learned. Three common motion verbs fill the verb slot: 行きます (go), 来ます (come), and 帰ります (go back home / return). Who is going and when are optional. You can add them at the front, for example 私 は 今 スーパー に 行きます.",
+    "structure_notes": [
+      "Basic order: [who は] [when] [place] に [motion verb]. Only 'place に verb' is required. The other parts are often dropped when they are obvious.",
+      "に marks the destination, the point you are moving toward. It comes right after the place word, like a tag meaning 'to'.",
+      "Pick the verb by direction: 行きます = go away from here, 来ます = come toward here (or toward the speaker), 帰ります = return to your own home or country. Example: うち に 帰ります.",
+      "Question and negative work just like other verbs. Add か for a question (スーパー に 来ますか？). Change ます to ません for the negative (行きません).",
+      "Compare with に in 〜に〜が あります: in both patterns に attaches to a place. With あります/います it marks where something IS. With motion verbs it marks where someone GOES."
+    ],
+    "connects_to": "In 〜に〜が あります you already used に after a place to say where something is. Now the same に after a place marks where you're heading. Like 〜を V-ます, it slots in before the verb, which still comes last."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I'm going to the station tomorrow.",
+      "swap": "place: スーパー → えき"
+    },
+    {
+      "words": [
+        {
+          "jp": "にちようび",
+          "kana": "にちようび",
+          "en": "Sunday",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "やま",
+          "kana": "やま",
+          "en": "mountain",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "On Sunday I'm going to the mountains.",
+      "swap": "place: えき → やま (time: あした → にちようび)"
+    },
+    {
+      "words": [
+        {
+          "jp": "ともだち",
+          "kana": "ともだち",
+          "en": "friend",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "来ます",
+          "kana": "きます",
+          "en": "come",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "My friend is coming to my house.",
+      "swap": "verb: 行きます → 来ます (place: 私 の うち)"
+    },
+    {
+      "words": [
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "帰ります",
+          "kana": "かえります",
+          "en": "go home / return",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Today I'm going home at eight.",
+      "swap": "verb: 来ます → 帰ります"
+    },
+    {
+      "words": [
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きません",
+          "kana": "いきません",
+          "en": "don't go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Tomorrow I'm not going to the convenience store.",
+      "swap": "verb form: 行きます → 行きません (place: コンビニ)"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "スーパー",
+      "kana": "スーパー",
+      "en": "supermarket"
+    },
+    {
+      "jp": "行きます",
+      "kana": "いきます",
+      "en": "go (polite)"
+    },
+    {
+      "jp": "来ます",
+      "kana": "きます",
+      "en": "come (polite)"
+    },
+    {
+      "jp": "帰ります",
+      "kana": "かえります",
+      "en": "go home / return (polite)"
+    },
+    {
+      "jp": "うち",
+      "kana": "うち",
+      "en": "home, house"
+    },
+    {
+      "jp": "かいます",
+      "kana": "かいます",
+      "en": "buy (polite)"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "A ni B (ikimasu / kimasu / kaerimasu)",
+    "pattern_jp": "AにB（行きます／来ます／帰ります）",
+    "pattern_english": "B (go / come / go home) to A",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "a place or destination: スーパー, うち, がっこう, えき, とうきょう, a country, a shop"
+      },
+      {
+        "slot": "B",
+        "fits": "a motion verb in polite form: 行きます (go), 来ます (come), 帰ります (go home / go back), also their negatives 行きません etc."
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Welcome back! Today's pattern is {Aに 行きます}. It means: I go to A."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A is a place. The little word {に} means 'to'. Think of it as an arrow pointing at where you're heading."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "After the arrow comes a motion verb. Three verbs fit here: {行きます}, go; {来ます}, come; and {帰ります}, go home, or go back."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Notice the order. English says 'I go to the supermarket.' Japanese says 'supermarket, to, go.' Place first, then {に}, and the verb comes last."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with the place: supermarket."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "スーパー"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Add the arrow, {に}. Now it means 'to the supermarket.'"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "スーパーに"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Finish with the verb, go."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "スーパーに 行きます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I'm going to the supermarket. Now put who and when in front: {私は}, I, and {今}, now."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "私は 今 スーパーに 行きます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I'm going to the supermarket now. That's Yuki's first line in today's dialogue."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Second sentence. Start with {うち}, home."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うち"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Add the arrow."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うちに"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Add {帰ります}, go home."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "私は うちに 帰ります。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I'm going home. That's Ken's line."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Third sentence, with 'come'. Start with {あした}, tomorrow, then {この スーパーに}, to this supermarket."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "あした この スーパーに"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Add {来ます}, come, and the question word {か}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "あした この スーパーに 来ますか？"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Are you coming to this supermarket tomorrow?"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a swap. Same skeleton, new place: {がっこう}, school."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "がっこうに 行きます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I go to school. And with {えき}, the station:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "えきに 行きます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I go to the station. Just change the place; the rest stays the same."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A common mistake: using {を} with the place, because you learned {を} goes before verbs. But {を} marks the thing you act on. A destination gets the arrow, {に}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "And a tip: {帰ります} already means going back to your own place, so it's perfect for home."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "This snaps onto what you know. You've seen {に} for where something is. Today it's where you're going. Swap {は} for {も}, and you get Ken's line:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "私も スーパーに 行きます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I'm going to the supermarket too. And put the question word {どこ} in the place slot:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "どこに 行きますか？"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Where are you going? Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "スーパー",
+            "romaji": "sūpā",
+            "en": "supermarket"
+          },
+          {
+            "jp": "スーパーに",
+            "romaji": "sūpā ni",
+            "en": "to the supermarket"
+          },
+          {
+            "jp": "スーパーに 行きます。",
+            "romaji": "sūpā ni ikimasu.",
+            "en": "I'm going to the supermarket."
+          },
+          {
+            "jp": "私は 今 スーパーに 行きます。",
+            "romaji": "watashi wa ima sūpā ni ikimasu.",
+            "en": "I'm going to the supermarket now."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "うち",
+            "romaji": "uchi",
+            "en": "home"
+          },
+          {
+            "jp": "うちに",
+            "romaji": "uchi ni",
+            "en": "to home"
+          },
+          {
+            "jp": "私は うちに 帰ります。",
+            "romaji": "watashi wa uchi ni kaerimasu.",
+            "en": "I'm going home."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "あした この スーパーに",
+            "romaji": "ashita kono sūpā ni",
+            "en": "tomorrow, to this supermarket"
+          },
+          {
+            "jp": "あした この スーパーに 来ますか？",
+            "romaji": "ashita kono sūpā ni kimasu ka?",
+            "en": "Are you coming to this supermarket tomorrow?"
+          }
+        ]
+      }
+    ],
+    "tip": "Don't put を after the place. を marks the thing you act on (やさいを かいます). A destination always gets に, the arrow that points where you're going: スーパーに 行きます, not スーパーを 行きます.",
+    "real_world": {
+      "style": "TV news weather report",
+      "sentence_jp": "あした、たいふうが きゅうしゅうに 来ます。",
+      "sentence_en": "Tomorrow, a typhoon will come to Kyushu.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "On the evening news weather report, you might hear a line like this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "あした、たいふうが きゅうしゅうに 来ます。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's take it apart. First chunk:"
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "あした、"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Tomorrow. The time comes first, just like in Ken's sentences."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "たいふうが"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "New word: {たいふう}, a typhoon, a big storm. {が} marks who is doing the moving."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "きゅうしゅうに"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Second new word: {きゅうしゅう}, Kyushu, a big island in southern Japan. This is the place slot, followed by the arrow {に}."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "来ます。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Will come. The motion verb comes last. So: tomorrow, a typhoon will come to Kyushu. Once more at full speed."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "あした、たいふうが きゅうしゅうに 来ます。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In real broadcasts, listen for a place name followed by {に}, and then a verb like {来ます} or {行きます}. When you catch it, you'll know where something is heading."
+        }
+      ]
+    }
+  }
+}
