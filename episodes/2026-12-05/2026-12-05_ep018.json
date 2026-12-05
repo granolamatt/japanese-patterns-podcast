@@ -1,0 +1,1203 @@
+{
+  "title_en": "Winter Break Plans: Where Do You Do Things?",
+  "title_jp": "ふゆの やすみ",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "ふゆ",
+          "kana": "ふゆ",
+          "en": "winter",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of / 's (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "やすみ",
+          "kana": "やすみ",
+          "en": "break / day off",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of / 's (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "よてい",
+          "kana": "よてい",
+          "en": "plan",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "なん",
+          "kana": "なん",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, what are your plans for winter break?",
+      "literal": "Ken, winter OF break OF plan TOPIC what is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "おしょうがつ",
+          "kana": "おしょうがつ",
+          "en": "New Year (holiday)",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (where the action happens)",
+          "role": "particle"
+        },
+        {
+          "jp": "おもち",
+          "kana": "おもち",
+          "en": "rice cakes",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべます",
+          "kana": "たべます",
+          "en": "eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "For New Year, I'll eat rice cakes at home.",
+      "literal": "New Year TOPIC home AT rice cakes OBJECT eat"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "やま",
+          "kana": "やま",
+          "en": "mountain(s)",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "to (destination)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh really? Are you going to the mountains?",
+      "literal": "oh really. mountain TO go QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "行きません",
+          "kana": "いきません",
+          "en": "don't go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ふゆ",
+          "kana": "ふゆ",
+          "en": "winter",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of / 's (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "やま",
+          "kana": "やま",
+          "en": "mountain(s)",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "さむい",
+          "kana": "さむい",
+          "en": "cold (weather)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, I'm not going. The mountains in winter are really cold.",
+      "literal": "no, don't go. winter OF mountain TOPIC very cold is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですね",
+          "kana": "そうですね",
+          "en": "that's right",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (where the action happens)",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie(s)",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みます",
+          "kana": "みます",
+          "en": "watch",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "True. I'm going to watch movies at home.",
+      "literal": "that's right. I TOPIC home AT movie OBJECT watch"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "なつ",
+          "kana": "なつ",
+          "en": "summer",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of / 's (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "やすみ",
+          "kana": "やすみ",
+          "en": "break / day off",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "うみ",
+          "kana": "うみ",
+          "en": "sea / beach",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "to (destination)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "For summer break, I'll go to the beach.",
+      "literal": "summer OF break TOPIC sea TO go"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "なつ",
+          "kana": "なつ",
+          "en": "summer",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of / 's (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "うみ",
+          "kana": "うみ",
+          "en": "sea / beach",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あつくない",
+          "kana": "あつくない",
+          "en": "not hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Isn't the beach hot in summer?",
+      "literal": "summer OF sea TOPIC not-hot is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "あつい",
+          "kana": "あつい",
+          "en": "hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "うみ",
+          "kana": "うみ",
+          "en": "sea / beach",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (where the action happens)",
+          "role": "particle"
+        },
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's hot. I drink cold tea at the beach.",
+      "literal": "hot is. sea AT cold tea OBJECT drink"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (where the action happens)",
+          "role": "particle"
+        },
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, I'll drink iced coffee at home.",
+      "literal": "well then, I TOPIC home AT cold coffee OBJECT drink"
+    }
+  ],
+  "explanation": {
+    "summary": "The particle で marks the place where an action happens. You put it right after the place: うちで means 'at home'. Then the sentence carries on the way you already know: the object, then を, then the verb at the very end. So the order is [Place] で [Object] を [Verb]-ます, which is like saying 'at home, cake, eat'. In English the place comes at the end ('I eat cake at home'), but in Japanese it usually comes before the object and the verb.",
+    "structure_notes": [
+      "で comes AFTER the place: うち で = 'at home', うみ で = 'at the beach'. Japanese particles always come after the word they mark.",
+      "Full order: (Topic は) + Place で + Object を + Verb-ます. The verb always comes last, as in all the verb sentences so far.",
+      "Compare に and で. に marks where you are going (うみに 行きます = I go to the beach). で marks where you do something (うみで おちゃを のみます = I drink tea at the beach).",
+      "Each piece stays tied to its own particle, so the place-で chunk and the object-を chunk can be long. For example, つめたい おちゃ を is one object chunk: an adjective + noun, followed by を.",
+      "The topic (私は, おしょうがつは) is often dropped or placed in front. The time or topic comes first, then the place, then the object, then the verb."
+    ],
+    "connects_to": "This adds one new slot to the 〜を V-ます sentence: put 'Place で' in front of the object. It's different from 〜に 行きます, where に marks where you're going. で marks where the action happens."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (action place)",
+          "role": "particle"
+        },
+        {
+          "jp": "おもち",
+          "kana": "おもち",
+          "en": "rice cakes",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべます",
+          "kana": "たべます",
+          "en": "eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I eat rice cakes at home.",
+      "swap": "object: ごはん → おもち"
+    },
+    {
+      "words": [
+        {
+          "jp": "みせ",
+          "kana": "みせ",
+          "en": "shop / restaurant",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (action place)",
+          "role": "particle"
+        },
+        {
+          "jp": "おもち",
+          "kana": "おもち",
+          "en": "rice cakes",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべます",
+          "kana": "たべます",
+          "en": "eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I eat rice cakes at a restaurant.",
+      "swap": "place: うち → みせ"
+    },
+    {
+      "words": [
+        {
+          "jp": "スーパー",
+          "kana": "スーパー",
+          "en": "supermarket",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (action place)",
+          "role": "particle"
+        },
+        {
+          "jp": "おもち",
+          "kana": "おもち",
+          "en": "rice cakes",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいます",
+          "kana": "かいます",
+          "en": "buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I buy rice cakes at the supermarket.",
+      "swap": "place + verb: みせ → スーパー, たべます → かいます"
+    },
+    {
+      "words": [
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (action place)",
+          "role": "particle"
+        },
+        {
+          "jp": "おもち",
+          "kana": "おもち",
+          "en": "rice cakes",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいません",
+          "kana": "かいません",
+          "en": "don't buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I don't buy rice cakes at the convenience store.",
+      "swap": "place + verb ending: スーパー → コンビニ, かいます → かいません"
+    },
+    {
+      "words": [
+        {
+          "jp": "うみ",
+          "kana": "うみ",
+          "en": "sea / beach",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (action place)",
+          "role": "particle"
+        },
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drink iced coffee at the beach.",
+      "swap": "place + object + verb: コンビニ → うみ, おもち → つめたい コーヒー, かいません → のみます"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "ふゆ",
+      "kana": "ふゆ",
+      "en": "winter"
+    },
+    {
+      "jp": "なつ",
+      "kana": "なつ",
+      "en": "summer"
+    },
+    {
+      "jp": "さむい",
+      "kana": "さむい",
+      "en": "cold (weather)"
+    },
+    {
+      "jp": "おしょうがつ",
+      "kana": "おしょうがつ",
+      "en": "New Year (holiday)"
+    },
+    {
+      "jp": "おもち",
+      "kana": "おもち",
+      "en": "rice cakes (mochi)"
+    },
+    {
+      "jp": "うみ",
+      "kana": "うみ",
+      "en": "sea / beach"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "A de B o V-masu",
+    "pattern_jp": "AでBをVます",
+    "pattern_english": "I V B at A (I do something to B at place A)",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "a place where the action happens: うち (home), うみ (beach), やま (mountains), がっこう (school), カフェ (café)"
+      },
+      {
+        "slot": "B",
+        "fits": "the object of the action: a thing, food or drink, often with an adjective in front (つめたいおちゃ, おもち, えいが)"
+      },
+      {
+        "slot": "V",
+        "fits": "an action verb in its polite ます form (たべます, のみます, みます), or ません for the negative"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Welcome back! Today's pattern tells you where an action happens. The formula is: a place, then {で}, then a thing, then {を}, then a verb ending in {ます}. In English: I do something at a place."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The star today is the little word {で}. It goes right after a place, and it means at or in: the place where you do something."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "So the order is: place first, then {で}. Next, the thing, then {を}. And the verb comes last, as always."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "English says: I eat rice cakes at home. Japanese goes: at home, rice cakes, eat. The action waits until the very end."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one of Ken's sentences. Start with the place, {うち}, which means home. Then add {で}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うちで"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "At home. Now add the thing, {おもち}, rice cakes, followed by {を}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うちでおもちを"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "At home, rice cakes. Now finish with the verb {たべます}, eat."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うちでおもちをたべます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I eat rice cakes at home."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Another one. Start with {うみ}, the beach or the sea, plus {で}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うみで"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "At the beach. Now the thing, {つめたいおちゃ}, cold tea, followed by {を}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うみでつめたいおちゃを"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "At the beach, cold tea. And the verb, {のみます}, drink."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うみでつめたいおちゃをのみます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I drink cold tea at the beach."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a swap. Same skeleton, different words. Here's Yuki."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "私はうちでえいがをみます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I watch movies at home. The place is still {うち}, but now the thing is {えいが}, movies, and the verb is {みます}, watch."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "私はうちでつめたいコーヒーをのみます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I drink iced coffee at home. Swap in any place, any thing, any action, and the frame still holds."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now the most common mistake. You already know {に} for where you go and where something is. Today, {で} marks where you do something."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's a memory trick. If you do something there, use {で}. If you just go there, or something just sits there, use {に}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うみに行きます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I go to the beach. That's moving toward it, so it takes {に}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "うみでおちゃをのみます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I drink tea at the beach. That's doing something there, so it takes {で}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Notice how this snaps onto what you already know. You had the thing, then {を}, then the verb. Today you just put a place with {で} in front of it."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The negative works the same way too. Just change {ます} to {ません}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "うちでえいがをみません。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I don't watch movies at home. And you can still put a topic with {は} at the very front, like Ken does."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "おしょうがつはうちでおもちをたべます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "For New Year, I eat rice cakes at home. Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "うちで",
+            "romaji": "uchi de",
+            "en": "at home"
+          },
+          {
+            "jp": "うちでおもちを",
+            "romaji": "uchi de omochi o",
+            "en": "at home, rice cakes (object)"
+          },
+          {
+            "jp": "うちでおもちをたべます。",
+            "romaji": "uchi de omochi o tabemasu.",
+            "en": "I eat rice cakes at home."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "うみで",
+            "romaji": "umi de",
+            "en": "at the beach"
+          },
+          {
+            "jp": "うみでつめたいおちゃを",
+            "romaji": "umi de tsumetai ocha o",
+            "en": "at the beach, cold tea (object)"
+          },
+          {
+            "jp": "うみでつめたいおちゃをのみます。",
+            "romaji": "umi de tsumetai ocha o nomimasu.",
+            "en": "I drink cold tea at the beach."
+          }
+        ]
+      }
+    ],
+    "tip": "Don't mix up で and に. Use で for the place where you DO something (うみでおちゃをのみます: I drink tea at the beach). Use に for where you GO or where something just IS (うみに行きます: I go to the beach). Memory trick: if something happens there, use で.",
+    "real_world": {
+      "style": "TV travel program presenter",
+      "sentence_jp": "きょうは北海道でおいしいさかなをたべます。",
+      "sentence_en": "Today, we're eating delicious fish in Hokkaido.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "On a Japanese TV travel show, the presenter often opens with a line like this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "きょうは北海道でおいしいさかなをたべます。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's break it down. First chunk:"
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "きょうは"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Today. It's the topic, marked with {は}, sitting in front of the whole pattern."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "北海道で"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In Hokkaido. That's a new word: Hokkaido is Japan's big northern island. With {で}, it fills the place slot."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "おいしいさかなを"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Delicious fish. {さかな} is the other new word: fish. With {を}, it fills the object slot."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "たべます"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Eat. The verb, last as always. Together: today, we're eating delicious fish in Hokkaido. Here it is again at full speed."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "きょうは北海道でおいしいさかなをたべます。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In real broadcasts, listen for a place name followed by {で}. It tells you where the action happens before you even hear the verb."
+        }
+      ]
+    }
+  }
+}
