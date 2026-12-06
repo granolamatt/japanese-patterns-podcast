@@ -20,8 +20,9 @@
 | 16 | AをVません | A o V-masen | **I don't V A** | 私(わたし)はにくをたべません。 — I don't eat meat. |
 | 17 | AにB（行きます／来ます／帰ります） | A ni B (ikimasu / kimasu / kaerimasu) | **B (go / come / go home) to A** | あしたえきに行(い)きます。 — I'm going to the station tomorrow. |
 | 18 | AでBをVます | A de B o V-masu | **I V B at A (I do something to B at place A)** | うちでおもちをたべます。 — I eat rice cakes at home. |
+| 19 | AにBます | A ni B-masu | **I B at A (or on A)** | 私(わたし)はしちじにコーヒーをのみます。 — I drink coffee at seven. |
 
-# Roadmap: 18 of 800 patterns
+# Roadmap: 19 of 800 patterns
 
 
 ## N5
@@ -44,7 +45,7 @@
 - [x] 16. V-ません · [Object] o [Verb]-masen = I don't [Verb] [Object]
 - [x] 17. 〜に 行きます · [Place] ni ikimasu = I go to [Place]
 - [x] 18. 〜で V-ます · [Place] de [Object] o [Verb]-masu = I [Verb] [Object] at [Place]
-- [ ] 19. time + に · [Time] ni [Verb]-masu = I [Verb] at [Time]
+- [x] 19. time + に · [Time] ni [Verb]-masu = I [Verb] at [Time]
 - [ ] 20. V-ました／V-ませんでした · kinou [Object] o [Verb]-mashita = Yesterday I [Verb]-ed [Object]
 - [ ] 21. 〜かったです／〜でした · [i-adj stem]-katta desu / [na-adj/Noun] deshita = It was [adj] / It was [Noun]
 - [ ] 22. 〜と · [Noun] to [Noun] / [Person] to [Verb]-masu = A and B / I [Verb] with [Person]

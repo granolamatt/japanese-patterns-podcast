@@ -1,0 +1,1179 @@
+{
+  "title_en": "What Time Do You Go? — Time + に at the Café",
+  "title_jp": "何時に 行きますか",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "おはようございます",
+          "kana": "おはようございます",
+          "en": "good morning",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "メニュー",
+          "kana": "メニュー",
+          "en": "menu",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "どうぞ",
+          "kana": "どうぞ",
+          "en": "here you go",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Good morning, Ken. Here's the menu.",
+      "literal": "good morning, Ken. menu is. here you go."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "さむい",
+          "kana": "さむい",
+          "en": "cold (weather)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あつい",
+          "kana": "あつい",
+          "en": "hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "ラテ",
+          "kana": "ラテ",
+          "en": "latte",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's cold today. I'll have a hot latte.",
+      "literal": "today TOPIC cold is. I TOPIC hot latte OBJECT drink."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "ラテ",
+          "kana": "ラテ",
+          "en": "latte",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何時",
+          "kana": "なんじ",
+          "en": "what time",
+          "role": "question-word"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (time marker)",
+          "role": "particle"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "to (destination)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I'll have a latte too. Ken, what time do you go to work?",
+      "literal": "I ALSO latte OBJECT drink. Ken TOPIC what-time AT work TO go QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "くじ",
+          "kana": "くじ",
+          "en": "nine o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (time marker)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "やすみ",
+          "kana": "やすみ",
+          "en": "day off",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I go at nine. Yuki, are you off today?",
+      "literal": "nine-o'clock AT go. Yuki TOPIC today day-off is QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (time marker)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, I go at eight.",
+      "literal": "no, I TOPIC eight-o'clock AT go."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "じかん",
+          "kana": "じかん",
+          "en": "time",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's seven now. We have time.",
+      "literal": "now TOPIC seven-o'clock is. time SUBJECT there-is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みます",
+          "kana": "みます",
+          "en": "watch",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, are you watching a movie tomorrow?",
+      "literal": "Ken TOPIC tomorrow movie OBJECT watch QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker (contrast)",
+          "role": "particle"
+        },
+        {
+          "jp": "みません",
+          "kana": "みません",
+          "en": "don't watch",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "にちようび",
+          "kana": "にちようび",
+          "en": "Sunday",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "on (time marker)",
+          "role": "particle"
+        },
+        {
+          "jp": "みます",
+          "kana": "みます",
+          "en": "watch",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, not tomorrow. I'll watch it on Sunday.",
+      "literal": "no, tomorrow TOPIC don't-watch. Sunday ON watch."
+    }
+  ],
+  "explanation": {
+    "summary": "To say WHEN you do something, put the time word first and stick に right after it: くじ に 行きます = 'I go at nine.' Here に works like a tag that says 'this is the point in time.' The time + に chunk goes before the verb, and the verb still comes last. Clock times (しちじ, くじ) and days of the week (どようび, にちようび) take に. Words whose time depends on today, like 今日, あした, and 今, take no に. You just say them: あした えいが を みます.",
+    "structure_notes": [
+      "Pattern: [Person] は [Time] に [Place/Object chunk] [Verb]-ます。 The time chunk usually comes right after the topic, but it always comes before the verb.",
+      "To ask 'what time?', put 何時 in the time slot and add か at the end: 何時 に 行きますか。 The answer uses the same slot: くじ に 行きます。",
+      "One sentence can have two に with two different jobs: 何時 に (at what time) しごと に (to work) 行きます. The word in front of each に tells you which job it's doing.",
+      "No に after 今日 / あした / 今. If you add は instead (あした は みません), it means 'tomorrow, as opposed to other days'.",
+      "Don't confuse 'It's seven' and 'at seven': 今 は しちじ です uses です, but しちじ に 行きます uses に plus a verb."
+    ],
+    "connects_to": "You already learned [Place] に 行きます, where に marks the destination. Now the same に can also mark a point in time, so it answers 'when?' as well as 'where to?'. Both kinds of に can show up in one sentence before the verb."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (time marker)",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drink coffee at seven.",
+      "swap": "base sentence"
+    },
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "くじ",
+          "kana": "くじ",
+          "en": "nine o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (time marker)",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drink coffee at nine.",
+      "swap": "time: しちじ → くじ"
+    },
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "くじ",
+          "kana": "くじ",
+          "en": "nine o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (time marker)",
+          "role": "particle"
+        },
+        {
+          "jp": "ラテ",
+          "kana": "ラテ",
+          "en": "latte",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみます",
+          "kana": "のみます",
+          "en": "drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drink a latte at nine.",
+      "swap": "object: コーヒー → ラテ"
+    },
+    {
+      "words": [
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "どようび",
+          "kana": "どようび",
+          "en": "Saturday",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "on (time marker)",
+          "role": "particle"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "to (destination)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yuki goes to the café on Saturday.",
+      "swap": "time: clock time → day of the week (どようび); verb phrase: カフェ に 行きます"
+    },
+    {
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何時",
+          "kana": "なんじ",
+          "en": "what time",
+          "role": "question-word"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (time marker)",
+          "role": "particle"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "to (destination)",
+          "role": "particle"
+        },
+        {
+          "jp": "来ます",
+          "kana": "きます",
+          "en": "come",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "What time does Ken come to the café?",
+      "swap": "time: どようび → 何時 (question word); verb: 行きます → 来ます + か"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "カフェ",
+      "kana": "カフェ",
+      "en": "café"
+    },
+    {
+      "jp": "ラテ",
+      "kana": "ラテ",
+      "en": "latte"
+    },
+    {
+      "jp": "くじ",
+      "kana": "くじ",
+      "en": "nine o'clock"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "A ni B-masu",
+    "pattern_jp": "AにBます",
+    "pattern_english": "I B at A (or on A)",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "A clock time or day: しちじ (7:00), くじ (9:00), どようび (Saturday), にちようび (Sunday), なんじ (what time?). Not used with きょう (today), あした (tomorrow) or いま (now), which take no に."
+      },
+      {
+        "slot": "B",
+        "fits": "An action verb in its polite ます form, often with its own pieces in front: しごとに行きます, えいがをみます, コーヒーをのみます, うちに帰ります"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Welcome back! Today's pattern is about time. Here it is:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "AにBます",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "It means: I do B at time A. Slot A is a time, like seven o'clock or Sunday. Slot B is an action verb ending in {ます}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "The little word {に} sits right after the time. Think of it as English 'at' or 'on', but it comes after the time, not before it. And as always, the verb comes last.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build one. Start with the time, nine o'clock:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "くじ",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Nine o'clock. Now add {に}:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "くじに",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "At nine. Now the action, going to work:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "くじにしごとに行きます。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I go to work at nine. Notice there are two {に} here. One marks the time, and one marks where you're going. Same little word, two jobs.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now a day of the week. Sunday:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "にちようび",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Add {に}, so it means on Sunday:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "にちようびに",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Then the action, watching a movie:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "にちようびにえいがをみます。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I'll watch a movie on Sunday. Time first, then the object with {を}, then the verb.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "To ask what time, put {なんじ} into the time slot, and add {か} at the end:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "なんじにしごとに行きますか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "What time do you go to work? Now a swap. Same skeleton, new pieces:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "どようびにコーヒーをのみます。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I drink coffee on Saturday. Change the time, change the verb, and the frame stays the same.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here's the common mistake. Some time words don't take {に}. The big three are {きょう}, today, {あした}, tomorrow, and {いま}, now. Just say them with no {に}:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あしたえいがをみます。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I'll watch a movie tomorrow. Here's a memory trick: if the time has a number or a day name, like seven o'clock or Saturday, use {に}. If it's relative to today, like tomorrow or now, skip it.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "This snaps onto patterns you already know. The time chunk just goes at the front of sentences like {しごとに行きます}, or {コーヒーをのみます}. You can even add {は} after a time word to make it the topic, like Ken does: not tomorrow.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あしたはみません。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I won't watch it tomorrow. Now let's hear Yuki and Ken use it.",
+        "speaker": "A",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "くじ",
+            "romaji": "kuji",
+            "en": "nine o'clock"
+          },
+          {
+            "jp": "くじに",
+            "romaji": "kuji ni",
+            "en": "at nine"
+          },
+          {
+            "jp": "くじにしごとに行きます。",
+            "romaji": "kuji ni shigoto ni ikimasu.",
+            "en": "I go to work at nine."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "にちようび",
+            "romaji": "nichiyoubi",
+            "en": "Sunday"
+          },
+          {
+            "jp": "にちようびに",
+            "romaji": "nichiyoubi ni",
+            "en": "on Sunday"
+          },
+          {
+            "jp": "にちようびにえいがをみます。",
+            "romaji": "nichiyoubi ni eiga o mimasu.",
+            "en": "I'll watch a movie on Sunday."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "なんじに",
+            "romaji": "nanji ni",
+            "en": "at what time"
+          },
+          {
+            "jp": "なんじにしごとに行きますか。",
+            "romaji": "nanji ni shigoto ni ikimasu ka.",
+            "en": "What time do you go to work?"
+          }
+        ]
+      }
+    ],
+    "tip": "With clock times and days of the week, use に: しちじに, どようびに. With words that are relative to today, skip it: きょう, あした, いま. Memory trick: if it has a number or a day name, use に. If it's relative to today, leave it out.",
+    "real_world": {
+      "style": "train station announcement",
+      "sentence_jp": "つぎのでんしゃは、はちじにきます。",
+      "sentence_en": "The next train will arrive at eight o'clock.",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "Time for real Japanese. On a train platform in Japan, you might hear an announcement like this:",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "つぎのでんしゃは、はちじにきます。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Let's break it down. First chunk:",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "つぎのでんしゃは",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Two new words here. {つぎ} means next, and {でんしゃ} means train. They're joined by {の}, so it's the next train. And {は} makes it the topic: as for the next train.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "はちじに",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "At eight o'clock. That's today's time slot, with {に} right after it.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "きます",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Comes. That's the verb slot, at the end as always. So the whole thing means: the next train comes at eight.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "つぎのでんしゃは、はちじにきます。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "In real announcements and news, listen for a number followed by {じに}. That's your time, and the verb at the end tells you what happens then.",
+          "speaker": "A",
+          "speed": "teaching"
+        }
+      ]
+    }
+  }
+}
