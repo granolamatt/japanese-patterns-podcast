@@ -1,0 +1,1143 @@
+{
+  "title_en": "Yesterday I Bought an Umbrella",
+  "title_jp": "きのう かさを かいました",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "おはようございます",
+          "kana": "おはようございます",
+          "en": "good morning",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "さむい",
+          "kana": "さむい",
+          "en": "cold (weather)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Good morning, Ken. It's really cold today.",
+      "literal": "good morning, Ken. today TOPIC very cold is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "おはようございます",
+          "kana": "おはようございます",
+          "en": "good morning",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "あめ",
+          "kana": "あめ",
+          "en": "rain",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Good morning. Is it raining?",
+      "literal": "good morning. rain is QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "くもり",
+          "kana": "くもり",
+          "en": "cloudy",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいました",
+          "kana": "かいました",
+          "en": "bought",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, it's cloudy. I bought an umbrella yesterday.",
+      "literal": "no, cloudy is. yesterday I TOPIC umbrella OBJECT bought."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいませんでした",
+          "kana": "かいませんでした",
+          "en": "didn't buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? I didn't buy an umbrella.",
+      "literal": "oh really. I TOPIC umbrella OBJECT didn't-buy."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "何時",
+          "kana": "なんじ",
+          "en": "what time",
+          "role": "question-word"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (time)",
+          "role": "particle"
+        },
+        {
+          "jp": "帰りました",
+          "kana": "かえりました",
+          "en": "went home",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "What time did you go home yesterday?",
+      "literal": "yesterday what-time AT went-home QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "くじ",
+          "kana": "くじ",
+          "en": "nine o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "at (time)",
+          "role": "particle"
+        },
+        {
+          "jp": "帰りました",
+          "kana": "かえりました",
+          "en": "went home",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "でんしゃ",
+          "kana": "でんしゃ",
+          "en": "train",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "in (location)",
+          "role": "particle"
+        },
+        {
+          "jp": "せき",
+          "kana": "せき",
+          "en": "seat",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ありませんでした",
+          "kana": "ありませんでした",
+          "en": "there wasn't",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I went home at nine. There were no seats on the train.",
+      "literal": "nine-o'clock AT went-home. train IN seat SUBJECT there-wasn't."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of / 's",
+          "role": "particle"
+        },
+        {
+          "jp": "あさ",
+          "kana": "あさ",
+          "en": "morning",
+          "role": "noun"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみました",
+          "kana": "のみました",
+          "en": "drank",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? What did you drink this morning?",
+      "literal": "oh really. today 'S morning what OBJECT drank QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "あつい",
+          "kana": "あつい",
+          "en": "hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみました",
+          "kana": "のみました",
+          "en": "drank",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drank hot coffee.",
+      "literal": "hot coffee OBJECT drank."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "あつい",
+          "kana": "あつい",
+          "en": "hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみました",
+          "kana": "のみました",
+          "en": "drank",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I had hot tea too.",
+      "literal": "I ALSO hot tea OBJECT drank."
+    }
+  ],
+  "explanation": {
+    "summary": "To say something happened in the past, you only change the END of the verb. The rest of the sentence keeps the same order you already know: time, topic, object + を, then the verb last. Change -ます to -ました for 'did', and -ません to -ませんでした for 'didn't'. Time words like きのう (yesterday) go near the front and don't need に, just like きょう and あした. To ask a question, add か after the verb: のみましたか = 'did you drink?'",
+    "structure_notes": [
+      "Order stays the same: [Time] [Topic は] [Object を] [Verb]. Only the verb ending changes to show the past.",
+      "かいます → かいました (bought). かいません → かいませんでした (didn't buy). The verb stem かい- never changes.",
+      "きのう works like きょう: no に after it. Clock times still take に: くじ に 帰りました.",
+      "Question words stay in the answer's slot: 何 を のみましたか → コーヒー を のみました.",
+      "あります also follows this rule: せき が ありませんでした = there were no seats."
+    ],
+    "connects_to": "This is the same を + verb pattern from earlier episodes (コーヒーを のみます) and the negative ません. You just add ました or でした to the end to move it into the past."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみました",
+          "kana": "のみました",
+          "en": "drank",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drank coffee yesterday.",
+      "swap": "base sentence"
+    },
+    {
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみました",
+          "kana": "のみました",
+          "en": "drank",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drank tea yesterday.",
+      "swap": "object: コーヒー → おちゃ"
+    },
+    {
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "パン",
+          "kana": "パン",
+          "en": "bread",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべました",
+          "kana": "たべました",
+          "en": "ate",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I ate bread yesterday.",
+      "swap": "object + verb: おちゃ を のみました → パン を たべました"
+    },
+    {
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいませんでした",
+          "kana": "かいませんでした",
+          "en": "didn't buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I didn't buy an umbrella yesterday.",
+      "swap": "verb ending: -ました → -ませんでした (didn't)"
+    },
+    {
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "at (action place)",
+          "role": "particle"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべました",
+          "kana": "たべました",
+          "en": "ate",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I ate cake at a café yesterday.",
+      "swap": "added place slot: カフェ で"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "きのう",
+      "kana": "きのう",
+      "en": "yesterday"
+    },
+    {
+      "jp": "かいました",
+      "kana": "かいました",
+      "en": "bought (polite past)"
+    },
+    {
+      "jp": "かいませんでした",
+      "kana": "かいませんでした",
+      "en": "didn't buy (polite past negative)"
+    },
+    {
+      "jp": "帰りました",
+      "kana": "かえりました",
+      "en": "went home (polite past)"
+    },
+    {
+      "jp": "のみました",
+      "kana": "のみました",
+      "en": "drank (polite past)"
+    },
+    {
+      "jp": "ありませんでした",
+      "kana": "ありませんでした",
+      "en": "there wasn't / there weren't"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "kinou A o V-mashita / kinou A o V-masen deshita",
+    "pattern_jp": "きのう Aを Vました ／ きのう Aを Vませんでした",
+    "pattern_english": "Yesterday I V-ed A / Yesterday I didn't V A",
+    "slots": [
+      {
+        "slot": "きのう (time)",
+        "fits": "a past time word: きのう (yesterday), けさ / きょうの あさ (this morning), せんしゅう (last week); clock times and days take に, e.g. くじに"
+      },
+      {
+        "slot": "A",
+        "fits": "the object, the thing you did something to: かさ, コーヒー, おちゃ, テレビ, パン"
+      },
+      {
+        "slot": "V",
+        "fits": "the verb stem, the part before ます: かい, のみ, たべ, み, かえり, いき"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Today we travel back in time. Today's pattern is {きのう Aを Vました}. It means: yesterday, I V-ed A. Like, yesterday I bought an umbrella.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "And the negative version ends in {ませんでした}. That means: yesterday, I didn't V A.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's walk through the slots. First, {きのう} means yesterday. It's a time word, so it goes up front, and like {きょう} and {あした}, it needs no {に}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Next, slot A is the object, the thing you did something to. You already know its tag: {を}. And the verb comes last, as always in Japanese.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "The only new thing is the ending. You know {ます} for 'do' and {ません} for 'don't'. For the past, {ます} becomes {ました}. For 'didn't', take {ません} and add {でした}: {ませんでした}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build one. Start with the verb 'buy'.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "かいます",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I buy. Now flip it to the past.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "かいました",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I bought. Put the object in front, with {を}. Umbrella is {かさ}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "かさを かいました",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I bought an umbrella. Finally, put yesterday at the very front.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "きのう かさを かいました。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Yesterday I bought an umbrella. Now Ken's answer. He didn't buy one.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "かいませんでした",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I didn't buy. Add the object.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "かさを かいませんでした",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I didn't buy an umbrella. And add 'as for me' at the front.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "わたしは かさを かいませんでした。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "As for me, I didn't buy an umbrella. One more. Start with 'drank'.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "のみました",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I drank. Add what you drank, with {を}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あつい コーヒーを のみました",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I drank hot coffee. Now add 'this morning' up front.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "きょうの あさ、あつい コーヒーを のみました。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "This morning, I drank hot coffee. Now a swap. Same skeleton, new words.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "きのう テレビを みました。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Yesterday I watched TV.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "きのう パンを たべませんでした。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Yesterday I didn't eat bread. Same frame each time; just change the object and the verb.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "A memory trick: the past is all in the last sound. Listen for {した} at the very end. If you hear {でした} after {ません}, that's 'didn't'.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "A common mistake is saying {きのう} and then the present {ます}. If it's yesterday, the ending must change too.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "This snaps onto everything you know. Clock times with {に}:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "くじに かえりました。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I went home at nine. Even {あります} works the same way:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "でんしゃに せきが ありませんでした。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "There were no seats on the train. And add {か} for a question:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "なにを のみましたか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "What did you drink? Now let's hear Yuki and Ken use it.",
+        "speaker": "A",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "かいます",
+            "romaji": "kaimasu",
+            "en": "I buy"
+          },
+          {
+            "jp": "かいました",
+            "romaji": "kaimashita",
+            "en": "I bought"
+          },
+          {
+            "jp": "かさを かいました",
+            "romaji": "kasa o kaimashita",
+            "en": "I bought an umbrella"
+          },
+          {
+            "jp": "きのう かさを かいました。",
+            "romaji": "kinou kasa o kaimashita.",
+            "en": "Yesterday I bought an umbrella."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "かいませんでした",
+            "romaji": "kaimasen deshita",
+            "en": "I didn't buy"
+          },
+          {
+            "jp": "かさを かいませんでした",
+            "romaji": "kasa o kaimasen deshita",
+            "en": "I didn't buy an umbrella"
+          },
+          {
+            "jp": "わたしは かさを かいませんでした。",
+            "romaji": "watashi wa kasa o kaimasen deshita.",
+            "en": "As for me, I didn't buy an umbrella."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "のみました",
+            "romaji": "nomimashita",
+            "en": "I drank"
+          },
+          {
+            "jp": "あつい コーヒーを のみました",
+            "romaji": "atsui koohii o nomimashita",
+            "en": "I drank hot coffee"
+          },
+          {
+            "jp": "きょうの あさ、あつい コーヒーを のみました。",
+            "romaji": "kyou no asa, atsui koohii o nomimashita.",
+            "en": "This morning, I drank hot coffee."
+          }
+        ]
+      }
+    ],
+    "tip": "The past lives in the last sound: listen for 'shita' at the end. ます becomes ました (did), and ません gets でした added to become ませんでした (didn't). A common mistake is saying きのう with a present ます ending. If it happened yesterday, the verb ending has to change too.",
+    "real_world": {
+      "style": "evening news line",
+      "sentence_jp": "きのう、とうきょうで たくさんの ひとが はなびを みました。",
+      "sentence_en": "Yesterday, in Tokyo, lots of people watched fireworks.",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "On the evening news, you might hear a line like this.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "きのう、とうきょうで たくさんの ひとが はなびを みました。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Let's break it down.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "きのう、とうきょうで",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Yesterday, in Tokyo. That's the time slot, plus {で} for where it happened. News stories almost always open like this: when, then where.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "たくさんの ひとが",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Lots of people. New word: {たくさん} means a lot. Here the people are the ones doing the action, marked with {が}.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "はなびを みました",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Watched fireworks. New word: {はなび}, fireworks. That fills the object slot with {を}, and {みました} is the past verb, last as always.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "きのう、とうきょうで たくさんの ひとが はなびを みました。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Yesterday, in Tokyo, lots of people watched fireworks. In real news, most stories are about the past, so keep your ears on the end of each sentence and listen for {ました}.",
+          "speaker": "A",
+          "speed": "teaching"
+        }
+      ]
+    }
+  }
+}
