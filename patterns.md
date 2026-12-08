@@ -22,8 +22,9 @@
 | 18 | AでBをVます | A de B o V-masu | **I V B at A (I do something to B at place A)** | うちでおもちをたべます。 — I eat rice cakes at home. |
 | 19 | AにBます | A ni B-masu | **I B at A (or on A)** | 私(わたし)はしちじにコーヒーをのみます。 — I drink coffee at seven. |
 | 20 | きのう Aを Vました ／ きのう Aを Vませんでした | kinou A o V-mashita / kinou A o V-masen deshita | **Yesterday I V-ed A / Yesterday I didn't V A** | きのうコーヒーをのみました。 — I drank coffee yesterday. |
+| 21 | Aかったです／Bでした | A-katta desu / B deshita | **It was A / It was B** | きのうはあつかったです。 — It was hot yesterday. |
 
-# Roadmap: 20 of 800 patterns
+# Roadmap: 21 of 800 patterns
 
 
 ## N5
@@ -48,7 +49,7 @@
 - [x] 18. 〜で V-ます · [Place] de [Object] o [Verb]-masu = I [Verb] [Object] at [Place]
 - [x] 19. time + に · [Time] ni [Verb]-masu = I [Verb] at [Time]
 - [x] 20. V-ました／V-ませんでした · kinou [Object] o [Verb]-mashita = Yesterday I [Verb]-ed [Object]
-- [ ] 21. 〜かったです／〜でした · [i-adj stem]-katta desu / [na-adj/Noun] deshita = It was [adj] / It was [Noun]
+- [x] 21. 〜かったです／〜でした · [i-adj stem]-katta desu / [na-adj/Noun] deshita = It was [adj] / It was [Noun]
 - [ ] 22. 〜と · [Noun] to [Noun] / [Person] to [Verb]-masu = A and B / I [Verb] with [Person]
 - [ ] 23. 〜が 好きです · [Topic] wa [Thing] ga suki desu / kirai desu = [Topic] likes / dislikes [Thing]
 - [ ] 24. V-ませんか／V-ましょう · issho ni [Verb]-masen ka / [Verb]-mashou = Won't you [Verb] with me? / Let's [Verb]

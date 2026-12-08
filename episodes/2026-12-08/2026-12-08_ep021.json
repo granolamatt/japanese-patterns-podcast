@@ -1,0 +1,1115 @@
+{
+  "title_en": "Back Then: Talking About Your Past",
+  "title_jp": "むかし の 私",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "むかし",
+          "kana": "むかし",
+          "en": "long ago / before",
+          "role": "noun"
+        },
+        {
+          "jp": "学生",
+          "kana": "がくせい",
+          "en": "student",
+          "role": "noun"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite past)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, were you a student before?",
+      "literal": "Ken TOPIC long-ago student was QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "だいがく",
+          "kana": "だいがく",
+          "en": "university",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "links nouns (of)",
+          "role": "particle"
+        },
+        {
+          "jp": "学生",
+          "kana": "がくせい",
+          "en": "student",
+          "role": "noun"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite past)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "たのしかったです",
+          "kana": "たのしかったです",
+          "en": "was fun",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, I was a university student. It was a lot of fun.",
+      "literal": "yes, university OF student was. very fun-was"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "しゅみ",
+          "kana": "しゅみ",
+          "en": "hobby",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "なん",
+          "kana": "なん",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite past)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? What was your hobby?",
+      "literal": "oh-really. hobby TOPIC what was QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "りょうり",
+          "kana": "りょうり",
+          "en": "cooking",
+          "role": "noun"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite past)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "りょうり",
+          "kana": "りょうり",
+          "en": "cooking",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It was cooking. It's still cooking now, too.",
+      "literal": "cooking was. now ALSO cooking is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "むかし",
+          "kana": "むかし",
+          "en": "long ago / before",
+          "role": "noun"
+        },
+        {
+          "jp": "かいしゃいん",
+          "kana": "かいしゃいん",
+          "en": "office worker",
+          "role": "noun"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite past)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "いそがしかったです",
+          "kana": "いそがしかったです",
+          "en": "was busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I used to be an office worker. The work was very busy.",
+      "literal": "I TOPIC long-ago office-worker was. work TOPIC very busy-was"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "むずかしかったです",
+          "kana": "むずかしかったです",
+          "en": "was difficult",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Was it difficult?",
+      "literal": "difficult-was QUESTION"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ふゆ",
+          "kana": "ふゆ",
+          "en": "winter",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "links nouns (of)",
+          "role": "particle"
+        },
+        {
+          "jp": "おしょうがつ",
+          "kana": "おしょうがつ",
+          "en": "New Year holiday",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work",
+          "role": "noun"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite past)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yeah. Even the New Year holiday in winter was work.",
+      "literal": "yeah. winter OF New-Year ALSO work was"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ひま",
+          "kana": "ひま",
+          "en": "free (not busy)",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? Are you free now?",
+      "literal": "oh-really. now TOPIC free is QUESTION"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいました",
+          "kana": "かいました",
+          "en": "bought",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "おいしかったです",
+          "kana": "おいしかったです",
+          "en": "was delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes. Yesterday I bought a cake. It was really delicious.",
+      "literal": "yes. yesterday TOPIC cake OBJECT bought. very delicious-was"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "スーパー",
+          "kana": "スーパー",
+          "en": "supermarket",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, I'll go to the supermarket too.",
+      "literal": "well-then, I ALSO supermarket TO go"
+    }
+  ],
+  "explanation": {
+    "summary": "To talk about the past with adjectives and nouns, change only the very end of the sentence. Everything before it (the topic with は, words like とても) stays the same. For い-adjectives, drop the final い and add かったです: たのしい → たのしかったです (was fun). For な-adjectives and nouns, change です to でした: 学生です → 学生でした (was a student), ひまです → ひまでした (was free). To ask a question, add か at the end as usual: むずかしかったですか (Was it difficult?).",
+    "structure_notes": [
+      "The past tense sits in the last slot of the sentence. Word order is the same as before: [Topic] は [adjective/noun + past ending].",
+      "い-adjectives: remove the final い, then add かったです. いそがしい → いそがし + かったです = いそがしかったです (was busy). Don't say いそがしいでした. That's a common mistake.",
+      "Nouns and な-adjectives: just swap です for でした. しごと です → しごと でした (was work). きれい です → きれい でした (was pretty).",
+      "Question words go in the answer's slot and the sentence ends in でしたか: しゅみ は なん でしたか (What was your hobby?).",
+      "とても goes in front of the adjective, the same as in the present tense: とても たのしかったです."
+    ],
+    "connects_to": "You already learned the verb past tense: のみます → のみました. Now adjectives and nouns get a past form too. です becomes でした, and い-adjectives use かったです. Compare this with the negative くないです: in both, you drop the final い and add a new ending."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あつかったです",
+          "kana": "あつかったです",
+          "en": "was hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It was hot yesterday.",
+      "swap": "い-adjective: さむかったです → あつかったです"
+    },
+    {
+      "words": [
+        {
+          "jp": "ふゆ",
+          "kana": "ふゆ",
+          "en": "winter",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "links nouns (of)",
+          "role": "particle"
+        },
+        {
+          "jp": "やすみ",
+          "kana": "やすみ",
+          "en": "day off / vacation",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たのしかったです",
+          "kana": "たのしかったです",
+          "en": "was fun",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "The winter vacation was fun.",
+      "swap": "topic: きのう → ふゆ の やすみ; adjective: たのしい"
+    },
+    {
+      "words": [
+        {
+          "jp": "おしょうがつ",
+          "kana": "おしょうがつ",
+          "en": "New Year holiday",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "links nouns (of)",
+          "role": "particle"
+        },
+        {
+          "jp": "おもち",
+          "kana": "おもち",
+          "en": "rice cakes",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "おいしかったです",
+          "kana": "おいしかったです",
+          "en": "was delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "The New Year rice cakes were delicious.",
+      "swap": "topic: おしょうがつ の おもち; adjective: おいしい"
+    },
+    {
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あめ",
+          "kana": "あめ",
+          "en": "rain",
+          "role": "noun"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite past)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It was rainy yesterday.",
+      "swap": "noun instead of adjective: さむかったです → あめ でした"
+    },
+    {
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "しずか",
+          "kana": "しずか",
+          "en": "quiet",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite past)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This café was quiet.",
+      "swap": "な-adjective: topic → この カフェ, predicate → しずか でした"
+    }
+  ],
+  "new_vocab": [
+    {
+      "jp": "むかし",
+      "kana": "むかし",
+      "en": "long ago / in the past / before"
+    },
+    {
+      "jp": "だいがく",
+      "kana": "だいがく",
+      "en": "university"
+    },
+    {
+      "jp": "ひま",
+      "kana": "ひま",
+      "en": "free (not busy) — な-adjective"
+    }
+  ],
+  "narration": {
+    "pattern_romaji": "A-katta desu / B deshita",
+    "pattern_jp": "Aかったです／Bでした",
+    "pattern_english": "It was A / It was B",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "an い-adjective with its final い removed (おいし, たのし, いそがし, むずかし); いい is special: よかったです"
+      },
+      {
+        "slot": "B",
+        "fits": "a な-adjective (ひま, しずか) or any noun (学生, りょうり, しごと)"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Today's pattern is the past tense for adjectives and nouns. It means: it was something. There are just two endings to learn."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "For {い} adjectives, drop the last {い} and add {かったです}. For {な} adjectives and nouns, change {です} to {でした}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Aかったです。Bでした。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "That means: it was A, it was B. Let's fill slot A. Take {たのしい}, fun. Drop the last {い} and you get {たのし}. Add {かったです}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "たのしかったです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It was fun. Now slot B. That's a {な} adjective or a noun. {ひま} means free, so {ひまです} becomes this:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "ひまでした。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I was free. Same as always, the ending comes last. In English, was comes early. In Japanese, the past is packed into the very end."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with the topic, {ケーキ}, cake, then add {は}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ケーキは"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "As for the cake. Now add {おいしかったです}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ケーキはおいしかったです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The cake was delicious. Add {とても}, very, before the adjective."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ケーキはとてもおいしかったです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The cake was really delicious. Now a noun. Start with {私は}, as for me. Add {むかし}, which means in the past, or used to."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "私はむかし"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "As for me, in the past. Finish with {学生でした}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "私はむかし学生でした。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I used to be a student. One more, with a {な} adjective. {まちは}, as for the town, plus {しずかでした}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "まちはしずかでした。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The town was quiet. Now a swap. Keep the cake sentence's skeleton, but use {しごと}, work, and {いそがしい}, busy."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "しごとはとてもいそがしかったです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The work was very busy. Same frame, new words."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's the classic mistake. Don't stick {でした} onto a full {い} adjective. Not this:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "おいしいでした。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "That's wrong. An {い} adjective carries its own past, so say {おいしかったです}. And watch out for {いい}, good. Its past is {よかったです}, it was good."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "This should feel familiar. Verbs went from {ます} to {ました}, and now {です} goes to {でした}. Add {か} at the end and it's a question, just like before."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "むずかしかったですか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Was it difficult? Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "ケーキは",
+            "romaji": "keeki wa",
+            "en": "As for the cake"
+          },
+          {
+            "jp": "ケーキはおいしかったです。",
+            "romaji": "keeki wa oishikatta desu.",
+            "en": "The cake was delicious."
+          },
+          {
+            "jp": "ケーキはとてもおいしかったです。",
+            "romaji": "keeki wa totemo oishikatta desu.",
+            "en": "The cake was really delicious."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "私は",
+            "romaji": "watashi wa",
+            "en": "As for me"
+          },
+          {
+            "jp": "私はむかし",
+            "romaji": "watashi wa mukashi",
+            "en": "As for me, in the past"
+          },
+          {
+            "jp": "私はむかし学生でした。",
+            "romaji": "watashi wa mukashi gakusei deshita.",
+            "en": "I used to be a student."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "まちは",
+            "romaji": "machi wa",
+            "en": "As for the town"
+          },
+          {
+            "jp": "まちはしずかでした。",
+            "romaji": "machi wa shizuka deshita.",
+            "en": "The town was quiet."
+          }
+        ]
+      }
+    ],
+    "tip": "Never say おいしいでした. An い-adjective carries its own past: drop the い and add かったです (おいしかったです). The one odd case is いい (good), which becomes よかったです. Only な-adjectives and nouns take でした.",
+    "real_world": {
+      "style": "TV weather report",
+      "sentence_jp": "きのうのとうきょうは、とてもさむかったです。",
+      "sentence_en": "Yesterday, Tokyo was very cold.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "On a TV weather report, looking back at yesterday, you might hear this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "きのうのとうきょうは、とてもさむかったです。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's take it apart."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "きのうの"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Yesterday's. That's {きのう}, yesterday, plus {の}, linking it to the next noun."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "とうきょうは"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "As for Tokyo. So together: as for yesterday's Tokyo. That's the topic."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "とてもさむかったです。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Was very cold. The new word is {さむい}, cold. Drop the {い}, add {かったです}, and that fills slot A."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "きのうのとうきょうは、とてもさむかったです。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Yesterday, Tokyo was very cold. In real broadcasts, listen at the very end of each sentence for {かった} or {でした}. That tells you they're talking about the past."
+        }
+      ]
+    }
+  }
+}
