@@ -61,6 +61,7 @@ DEFAULTS = {
     "english": "chat",
     "practice_active_days": "3",  # practiced within this many days -> new patterns only via /practice
     "fallback_new_every": "3",    # not practicing -> a new pattern every Nth episode, review otherwise
+    "target_minutes": "10.5",     # english=chat: top the Japanese up to about this length (commute)
 }
 KOKORO_PY = ROOT / "vendor" / "kokoro-venv" / "bin" / "python"
 PATTERNS_MD = ROOT / "patterns.md"
@@ -119,6 +120,7 @@ def rebuild_vocab(progress: dict) -> None:
             continue
         all_words = [w for ln in data["lines"] for w in ln["words"]]
         all_words += [w for ex in data["examples"] for w in ex["words"]]
+        all_words += [w for x in (data.get("story") or {}).get("sentences", []) for w in x["words"]]
         for w in all_words:
             if w["role"] in ("punct", "particle"):
                 continue
@@ -385,6 +387,19 @@ EPISODE_SCHEMA = {
                 "required": ["words", "en", "swap"],
             },
         },
+        "story": {
+            "type": "object",
+            "description": "a short spoken story/monologue by one speaker, for extra listening",
+            "properties": {
+                "speaker": {"type": "string", "enum": ["A", "B"]},
+                "title_jp": {"type": "string"},
+                "sentences": {"type": "array", "minItems": 5, "maxItems": 8,
+                              "items": {"type": "object",
+                                        "properties": {"words": SENTENCE, "en": {"type": "string"}},
+                                        "required": ["words", "en"]}},
+            },
+            "required": ["speaker", "title_jp", "sentences"],
+        },
         "new_vocab": {
             "type": "array",
             "items": {"type": "object",
@@ -392,7 +407,7 @@ EPISODE_SCHEMA = {
                       "required": ["jp", "kana", "en"]},
         },
     },
-    "required": ["title_en", "title_jp", "lines", "explanation", "examples", "new_vocab"],
+    "required": ["title_en", "title_jp", "lines", "explanation", "examples", "story", "new_vocab"],
 }
 
 
@@ -490,6 +505,11 @@ Rules:
   Write for someone with no linguistics background.
 - Examples are swap-in drills: keep the pattern, swap one slot each time (noun, adjective, place...), using
   known words where possible.
+- "story": a separate short monologue (5-8 short sentences) by ONE speaker, e.g. Ken describing his day or Yuki
+  telling about a trip, on the same topic. It is extra LISTENING practice for a learner driving a car, so: use
+  the episode's pattern(s) several times, only known grammar, mostly known words (no more than 2 words that are
+  not already in the dialogue or the known vocabulary), simple sentences that follow each other naturally.
+  Tokenize it exactly like the dialogue.
 """
 
 
@@ -724,6 +744,8 @@ def validate_episode(data: dict) -> list[str]:
         errs.append("both speakers A and B must talk")
     sentences = [("line", i + 1, ln["words"]) for i, ln in enumerate(lines)]
     sentences += [("example", i + 1, ex["words"]) for i, ex in enumerate(data.get("examples", []))]
+    sentences += [("story sentence", i + 1, x["words"])
+                  for i, x in enumerate((data.get("story") or {}).get("sentences", []))]
     for kind, n, words in sentences:
         if not words:
             errs.append(f"{kind} {n} has no words")
@@ -1002,6 +1024,8 @@ JP_CUES = {
     "real": "ほんものの にほんご。",
     "review": "れんしゅうした ぶん。くりかえして ください。",
     "shadow": "シャドーイング。いっしょに いって ください。",
+    "story": "おはなしを きいて ください。",
+    "slow": "ゆっくり もう いちど。",
     "again": "もう いちど きいて ください。",
     "outro": "きょうは ここまで。おつかれさまでした。",
 }
@@ -1012,6 +1036,8 @@ JP_CUES_EN = {  # for the transcript
     "ほんものの にほんご。": "Real Japanese.",
     "れんしゅうした ぶん。くりかえして ください。": "Sentences you practiced. Please repeat.",
     "シャドーイング。いっしょに いって ください。": "Shadowing. Please say it along with them.",
+    "おはなしを きいて ください。": "Please listen to the story.",
+    "ゆっくり もう いちど。": "Slowly, one more time.",
     "もう いちど きいて ください。": "Please listen one more time.",
     "きょうは ここまで。おつかれさまでした。": "That's all for today. Good work.",
 }
@@ -1102,6 +1128,23 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
         if real:
             a.chime(double=True); cue("real", 0.6)
             a.teach([s for s in real["segments"] if s["kind"] == "jp"] if jp_only else real["segments"])
+        # Story: natural -> sentence by sentence -> natural (Japanese-only mode)
+        story = data.get("story") if jp_only else None
+        story_jp = [line_jp(x["words"]) for x in (story or {}).get("sentences", [])]
+
+        def play_story() -> None:
+            for t in story_jp:
+                a.say(t, story["speaker"], 1.0); a.pause(0.5)
+
+        if story_jp:
+            a.chime(double=True); cue("story")
+            a.say(story["title_jp"], story["speaker"], 1.0); a.pause(1.0)
+            play_story(); a.pause(1.0)
+            a.chime(); cue("repeat")
+            for t in story_jp:
+                a.drill(t, story["speaker"])
+            a.chime(); cue("story")
+            play_story()
         # Sentences practiced in chat (chat mode) / review of earlier episodes
         if review:
             a.chime(); cue("review")
@@ -1112,14 +1155,44 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
                 a.say_en(r["en"], 0); a.pause(3.5)
                 d = a.say(r["jp"], "AB"[i % 2], 1.0)
                 a.pause(max(2.5, d * 1.4 + 1.0))
-        # Fit the 5-10 minute window: final listen costs ~dialogue length
         log(f"  running length {a.total / 60:.1f} min")
-        if a.total < min_s:
+        if jp_only:
+            # Japanese-only: top up to the commute length with more listening/speaking passes
+            target = float(cfg["target_minutes"]) * 60
+
+            def shadow():
+                a.chime(); cue("shadow")
+                for ln in lines:
+                    d = a.say(line_jp(ln["words"]), ln["speaker"], 1.0)
+                    a.pause(max(2.0, d + 0.8))
+
+            def slow_dialogue():
+                a.chime(); cue("slow")
+                for ln in lines:
+                    a.say(line_jp(ln["words"]), ln["speaker"], a.slow); a.pause(0.8)
+
+            def dialogue_again():
+                a.chime(); cue("again")
+                for ln in lines:
+                    a.say(line_jp(ln["words"]), ln["speaker"], 1.0); a.pause(0.7)
+
+            def story_again():
+                a.chime(); cue("story")
+                play_story()
+
+            fillers = [shadow, slow_dialogue, dialogue_again] + ([story_again] if story_jp else [])
+            for fill in fillers:
+                if a.total >= target - 20:
+                    break
+                fill()
+                log(f"  + {fill.__name__}: {a.total / 60:.1f} min")
+        # Fit the 5-10 minute window: final listen costs ~dialogue length
+        elif a.total < min_s:
             a.chime(); cue("shadow")
             for ln in lines:
                 d = a.say(line_jp(ln["words"]), ln["speaker"], 1.0)
                 a.pause(max(2.0, d + 0.8))
-        if a.total < max_s - 45:
+        if not jp_only and a.total < max_s - 45:
             a.chime(); cue("again")
             for ln in lines:
                 a.say(line_jp(ln["words"]), ln["speaker"], 1.0)
@@ -1169,8 +1242,9 @@ def audio_guide(data) -> list[str]:
             "2. Each line slow → normal → pause: **repeat it out loud**.",
             "3. Pattern drill: slow → normal → repeat.",
             "4. Real Japanese: one broadcast-style sentence, natural → in chunks → natural.",
-            "5. Sentences from your practice chat (or earlier episodes): slow → normal → repeat.",
-            "6. Shadowing / the dialogue again, if there's room.", "",
+            "5. Story: natural → sentence by sentence (slow → normal → repeat) → natural.",
+            "6. Sentences from your practice chat and earlier episodes: slow → normal → repeat.",
+            "7. Top-up to about 10 minutes: shadowing, the dialogue slowly, the dialogue and the story again.", "",
             "Spoken cues: " + " · ".join(f"{jp} = {en}" for jp, en in JP_CUES_EN.items())]
     return out
 
@@ -1210,6 +1284,11 @@ def render_markdown(data, meta) -> str:
         out += ["## New words", "", "| Word | Reading | Romaji | Meaning |", "|---|---|---|---|"]
         out += [f"| {v['jp']} | {v['kana']} | {kana_to_romaji(v['kana'])} | {v['en']} |" for v in data["new_vocab"]]
         out.append("")
+    st = data.get("story")
+    if st:
+        out += [f"## Story: {st['title_jp']} ({SPEAKERS[st['speaker']]['name']})", ""]
+        for x in st["sentences"]:
+            out += [f"{md_sentence(x['words'])}  ", f"*{line_romaji(x['words'])}*  ", f"{x['en']}", ""]
     if data.get("practice_sentences"):
         out += ["## From your practice chat", ""]
         out += [f"- {s['jp']} — {s['en']}" for s in data["practice_sentences"]] + [""]
@@ -1383,6 +1462,13 @@ def render_html(data, meta) -> str:
         h += [f"<tr><td>{e(v['jp'])}</td><td>{e(v['kana'])}</td><td>{e(kana_to_romaji(v['kana']))}</td><td>{e(v['en'])}</td></tr>"
               for v in data["new_vocab"]]
         h.append("</table>")
+    st = data.get("story")
+    if st:
+        h.append(f"<h2>Story: {e(st['title_jp'])} <span class='meta'>({e(SPEAKERS[st['speaker']]['name'])})</span></h2>")
+        h += [f"<div class='card'><div class='natural'>{html_sentence(x['words'], False)}</div>"
+              f"<div class='lit'>{e(line_romaji(x['words']))}</div><div class='en'>{e(x['en'])}</div>"
+              f"<details><summary>structure</summary><div class='chips'>{html_sentence(x['words'])}</div></details></div>"
+              for x in st["sentences"]]
     if data.get("practice_sentences"):
         h.append("<h2>From your practice chat</h2>")
         h += [f"<div class='card'><div class='natural'>{e(s['jp'])}</div><div class='en'>{e(s['en'])}</div></div>"
@@ -1465,7 +1551,8 @@ def main() -> None:
         try:
             log("Synthesizing audio...")
             build_audio(data, tts, cfg, mp3, number, args.keep_work,
-                        review=data.get("practice_sentences") or pick_review(progress, number, args.date))
+                        review=(data.get("practice_sentences") or [])
+                        + pick_review(progress, number, args.date, k=6 if cfg["english"] == "chat" else 4))
         finally:
             tts.stop()
 
