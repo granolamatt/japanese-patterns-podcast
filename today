@@ -6,6 +6,9 @@ DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
 export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:$PATH"
 mkdir -p "$DIR/logs"
 LOG="$DIR/logs/$(date +%F).log"
+# Get practice.json from the /practice chat (it may run on another machine, e.g. the Chromebook)
+python3 "$DIR/practice.py" sync-pull 2>&1 | tee -a "$LOG"
+[[ ${PIPESTATUS[0]} -eq 0 ]] || echo "sync: pull failed; building from the local practice state" | tee -a "$LOG"
 python3 "$DIR/podcast.py" "$@" 2>&1 | tee -a "$LOG"
 rc=${PIPESTATUS[0]}
 [[ $rc -eq 0 ]] && "$DIR/upload.sh" 2>&1 | tee -a "$LOG"

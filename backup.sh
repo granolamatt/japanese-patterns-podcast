@@ -18,4 +18,5 @@ Episode $latest: scripts, transcripts and progress
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01KJMeKZSBszfH9eZDJtSnKE
 MSG
-git push -q && echo "backup: pushed episode $latest to GitHub"
+# push; if the Chromebook pushed practice.json meanwhile, sync-push rebases (merging practice.json) and retries
+python3 practice.py sync-push >/dev/null && echo "backup: pushed episode $latest to GitHub"

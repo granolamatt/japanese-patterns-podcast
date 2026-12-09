@@ -1,6 +1,6 @@
 # Beginner Japanese Daily Podcast
 
-One new sentence pattern per day, in a 6–10 line dialogue between Yuki (female voice) and Ken (male voice).
+Sentence patterns in a 6–10 line dialogue between Yuki (female voice) and Ken (male voice), paced by a `/practice` chat.
 Each episode reuses earlier vocabulary and grammar.
 
 ## Commands
@@ -12,6 +12,22 @@ Each episode reuses earlier vocabulary and grammar.
 | `jp-podcast --topic "at the bakery"` | override the topic |
 | `./schedule.sh [HH:MM]` | run every morning (default 06:30); `./schedule.sh off` removes it |
 | `./setup.sh` | one-time install (VOICEVOX on x86_64, Google TTS on ARM) |
+
+## Practice chat → podcast
+English explanations and exercises live in a chat; the podcast is the Japanese listening that follows.
+1. Evening (or any time): `claude` in this folder, then `/practice` (optionally `/practice at the station`).
+   One question at a time, English feedback, every answer recorded (spaced repetition, `practice.json`).
+   When the newest patterns are solid, the tutor teaches the next pattern and unlocks it.
+2. 06:30: the episode is built from that session: the new pattern if one was unlocked, otherwise a
+   **review** episode recombining weak/recent patterns, and the sentences you practiced are drilled.
+
+Pacing (`config.env`, defaults in `podcast.py`):
+- `english=chat` (default): audio is Japanese with Japanese cues; the English teacher only plays for a pattern that
+  wasn't taught in chat. `english=full` restores the old English-teacher format.
+- New patterns arrive only via `/practice` while you've practiced in the last `practice_active_days` (3) days.
+  Not practicing → a new pattern every `fallback_new_every` (3) episodes, review otherwise.
+- `practice.json` → `review_episodes_left`: catch-up review episodes before the next new pattern (started at 6).
+- `python3 practice.py --help` for the commands the tutor uses.
 
 ## Listening (Pocket Casts)
 Feed: **https://granolamatt.github.io/japanese-patterns-daily/feed.xml**. In Pocket Casts, paste it into Search to subscribe.

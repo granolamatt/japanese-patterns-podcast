@@ -27,8 +27,8 @@ import podcast as P  # noqa: E402
 
 SITE = P.ROOT / "site"
 SHOW_TITLE = "Japanese Patterns Daily"
-SHOW_DESC = ("One Japanese sentence pattern a day, explained in English as a formula "
-             "(A wa B desu = A is B), built up piece by piece, then used in a short dialogue "
+SHOW_DESC = ("Japanese sentence patterns, learned in a practice chat and drilled here by ear "
+             "(early episodes: explained in English as formulas like A wa B desu = A is B), in a short dialogue "
              "with slow / normal / repeat drills and a real-Japanese news corner. "
              "Works entirely by ear. Voices: VOICEVOX:冥鳴ひまり, VOICEVOX:玄野武宏, Kokoro.")
 COMMIT_TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"

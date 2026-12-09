@@ -29,6 +29,8 @@ import urllib.request
 import wave
 from pathlib import Path
 
+import practice as pr
+
 ROOT = Path(__file__).resolve().parent
 EPISODES_DIR = ROOT / "episodes"
 PROGRESS_FILE = ROOT / "progress.json"
@@ -54,6 +56,11 @@ DEFAULTS = {
     "english_voice": "af_heart",  # Kokoro voice for the English teacher
     "english_speed": "0.95",
     "claude_model": "",           # empty = CLI default
+    # "chat": English lives in the /practice chat; audio is Japanese except a teacher intro for a
+    # pattern that was NOT taught in chat. "full": the original English-teacher format.
+    "english": "chat",
+    "practice_active_days": "3",  # practiced within this many days -> new patterns only via /practice
+    "fallback_new_every": "3",    # not practicing -> a new pattern every Nth episode, review otherwise
 }
 KOKORO_PY = ROOT / "vendor" / "kokoro-venv" / "bin" / "python"
 PATTERNS_MD = ROOT / "patterns.md"
@@ -130,6 +137,49 @@ def pick_pattern(progress: dict, syllabus: list) -> dict | None:
         if p["id"] not in done:
             return p
     return None  # syllabus finished -> review episodes
+
+
+def choose_pattern(progress: dict, syllabus: list, practice: dict, cfg: dict) -> tuple[dict | None, str, bool]:
+    """(pattern or None for a review episode, why, was the pattern taught in the /practice chat)."""
+    nxt = pick_pattern(progress, syllabus)
+    if not nxt:
+        return None, "syllabus finished", False
+    if nxt["id"] in practice.get("introduced", []):
+        return nxt, "introduced in /practice", True
+    if practice.get("review_episodes_left", 0) > 0:
+        return None, f"catch-up review ({practice['review_episodes_left']} left)", False
+    sessions = practice.get("sessions", [])
+    active = dt.timedelta(days=int(cfg["practice_active_days"]))
+    if sessions and dt.date.fromisoformat(sessions[-1]["date"]) >= dt.date.today() - active:
+        return None, "practicing: the next pattern unlocks in /practice", False
+    every = max(1, int(cfg["fallback_new_every"]))
+    trailing = 0
+    for ep in reversed(progress["episodes"]):
+        if ep["pattern_id"] != "review":
+            break
+        trailing += 1
+    if trailing >= every - 1:
+        return nxt, f"no recent practice: new pattern every {every} episodes", False
+    return None, f"no recent practice: review ({trailing + 1} of {every - 1})", False
+
+
+def review_focus(progress: dict, syllabus: list, practice: dict) -> list[dict]:
+    """Patterns a review episode recombines: the chat's focus, then weak ones, then the newest."""
+    by_id = {s["id"]: s for s in syllabus}
+    done = [ep["pattern_id"] for ep in progress["episodes"] if ep["pattern_id"] in by_id]
+    plan = practice.get("next_episode") or {}
+    ids = [i for i in plan.get("focus_patterns", []) if i in by_id]
+    acc: dict[str, list[int]] = {}
+    for a in practice.get("attempts", []):
+        kind, _, ident = a["item"].partition(":")
+        if kind == "pattern":
+            acc.setdefault(ident, []).append(a["grade"] != "miss")
+    weak = sorted((i for i, r in acc.items() if len(r) >= 2 and sum(r) / len(r) < 0.7 and i in by_id),
+                  key=lambda i: sum(acc[i]) / len(acc[i]))
+    for i in weak + list(reversed(done)):
+        if i not in ids:
+            ids.append(i)
+    return [by_id[i] for i in ids[:3]]
 
 
 def pick_topic(progress: dict, topics: list) -> str:
@@ -369,11 +419,15 @@ def level_of(pattern: dict | None) -> tuple[str, str | None]:
 
 
 def build_prompt(pattern: dict | None, covered: list[dict], topic: str,
-                 progress: dict, number: int) -> str:
+                 progress: dict, number: int, focus: list[dict] | None = None,
+                 plan: dict | None = None) -> str:
     vocab = progress.get("vocab", {})
     known = "\n".join(f"- {jp} ({v['kana']}) = {v['en']}" for jp, v in vocab.items()) or "(none yet — this is episode 1)"
     review = sorted(vocab.items(), key=lambda kv: (kv[1]["uses"], kv[1].get("last_episode", 0)))[:10]
-    review_txt = ", ".join(jp for jp, _ in review) or "(none)"
+    plan = plan or {}
+    review = [jp for jp in plan.get("focus_words", []) if jp in vocab] + [jp for jp, _ in review]
+    review_txt = ", ".join(dict.fromkeys(review)) or "(none)"
+    practiced = "\n".join(f"- {s['jp']} = {s['en']}" for s in plan.get("sentences", []))
     covered_txt = "\n".join(f"- {p['pattern']}: {p['name']}  e.g. {p['formula']}" for p in covered) or "(none — this is the first pattern)"
     plain_ok = any(p["id"] in ("dictionary-form", "plain-speech") for p in covered + ([pattern] if pattern else []))
 
@@ -384,9 +438,21 @@ def build_prompt(pattern: dict | None, covered: list[dict], topic: str,
                  + (f"   ({pattern['romaji']} = {pattern['english']})" if pattern.get("english") else "")
                  + (f"\nReference example: {pattern['example_jp']} = {pattern['example_en']}" if pattern.get("example_jp") else "")
                  + "\nUse the new pattern in at least 3 dialogue lines, and in every example sentence.")
+    elif focus:
+        focus = ("This is a REVIEW episode: NO new grammar. The learner is consolidating. Build the dialogue "
+                 "around these patterns they already learned, combining them naturally, and treat "
+                 "'combining them' as the pattern to explain:\n"
+                 + "\n".join(f"- {p['pattern']}: {p['name']}  e.g. {p['formula']}" for p in focus)
+                 + "\nUse each of them at least twice across the dialogue and examples. Introduce at most "
+                   "2 new words (prefer none).")
     else:
         focus = ("The syllabus is complete: this is a REVIEW episode. Pick 2-3 earlier patterns that "
                  "combine naturally and treat 'combining them' as the pattern to explain.")
+    if practiced:
+        focus += ("\n\nThe learner practiced these sentences in a chat lesson yesterday. Reuse 2-3 of them "
+                  "(exactly, or with one slot swapped) as dialogue lines or examples:\n" + practiced)
+    if plan.get("notes"):
+        focus += f"\nTutor's note from the chat lesson: {plan['notes']}"
 
     return f"""You are writing episode {number} of a daily podcast for an English-speaking adult who is
 {LEARNER[level]}. Their goal is to understand Japanese SENTENCE STRUCTURE (word order,
@@ -675,8 +741,8 @@ def validate_episode(data: dict) -> list[str]:
     return errs
 
 
-def write_episode(pattern, covered, topic, progress, number, cfg) -> dict:
-    prompt = build_prompt(pattern, covered, topic, progress, number)
+def write_episode(pattern, covered, topic, progress, number, cfg, focus=None, plan=None) -> dict:
+    prompt = build_prompt(pattern, covered, topic, progress, number, focus, plan)
     last_err = ""
     for attempt in range(1, 4):
         log(f"Writing dialogue with Claude (attempt {attempt})...")
@@ -928,6 +994,27 @@ CUES = {
     "again": "Last part. Listen to the whole conversation one more time. Notice the pattern each time it appears.",
     "outro": "That's it for today. Great work. See you tomorrow.",
 }
+# Spoken by Yuki in "chat" mode. The /practice chat teaches what they mean.
+JP_CUES = {
+    "listen": "かいわを きいて ください。",
+    "repeat": "ひとつずつ。くりかえして ください。",
+    "drill": "パターン れんしゅう。くりかえして ください。",
+    "real": "ほんものの にほんご。",
+    "review": "れんしゅうした ぶん。くりかえして ください。",
+    "shadow": "シャドーイング。いっしょに いって ください。",
+    "again": "もう いちど きいて ください。",
+    "outro": "きょうは ここまで。おつかれさまでした。",
+}
+JP_CUES_EN = {  # for the transcript
+    "かいわを きいて ください。": "Please listen to the conversation.",
+    "ひとつずつ。くりかえして ください。": "One at a time. Please repeat.",
+    "パターン れんしゅう。くりかえして ください。": "Pattern practice. Please repeat.",
+    "ほんものの にほんご。": "Real Japanese.",
+    "れんしゅうした ぶん。くりかえして ください。": "Sentences you practiced. Please repeat.",
+    "シャドーイング。いっしょに いって ください。": "Shadowing. Please say it along with them.",
+    "もう いちど きいて ください。": "Please listen one more time.",
+    "きょうは ここまで。おつかれさまでした。": "That's all for today. Good work.",
+}
 
 
 def pick_review(progress: dict, number: int, date: str, k: int = 4) -> list[dict]:
@@ -955,67 +1042,89 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
     lines, nar = data["lines"], data.get("narration")
     real = (nar or {}).get("real_world")
     review = review or []
+    fmt = data.get("format") or {"english": "full", "teacher": True}
+    jp_only = fmt["english"] == "chat"
+    teacher = bool(nar) and fmt.get("teacher", True)
     max_s, min_s = float(cfg.get("max_minutes", 10)) * 60, float(cfg.get("min_minutes", 5)) * 60
     en = EnglishTTS(cfg, work)
-    en.batch([t for s in (nar["segments"] if nar else []) if s["kind"] == "en"
-              for k, t in split_mixed(s["text"]) if k == "en"]
-             + [t for s in (real["segments"] if real else []) if s["kind"] == "en"
-                for k, t in split_mixed(s["text"]) if k == "en"]
-             + list(CUES.values())
-             + [f"Episode {number}."]
-             + [f"{SPEAKERS[ln['speaker']]['name']}: {ln['en']}" for ln in lines]
-             + [ex["en"] for ex in data["examples"]] + [r["en"] for r in review])
+    en_texts = [] if jp_only else list(CUES.values())
+    if teacher:
+        en_texts += [t for s in nar["segments"] if s["kind"] == "en" for k, t in split_mixed(s["text"]) if k == "en"]
+    if not jp_only:
+        en_texts += ([t for s in (real["segments"] if real else []) if s["kind"] == "en"
+                      for k, t in split_mixed(s["text"]) if k == "en"]
+                     + [f"Episode {number}."]
+                     + [f"{SPEAKERS[ln['speaker']]['name']}: {ln['en']}" for ln in lines]
+                     + [ex["en"] for ex in data["examples"]] + [r["en"] for r in review])
+    if en_texts:
+        en.batch(en_texts)
     a = Assembler(tts, work, float(cfg["slow_speed"]), en)
+
+    def cue(key: str, gap: float = 0.8) -> None:
+        if jp_only:
+            a.say(JP_CUES[key], "A", 0.9); a.pause(gap)
+        else:
+            a.say_en(CUES[key], gap)
+
     try:
-        # Intro + English teacher segment
+        # Intro (+ English teacher segment: always in "full" mode; in "chat" mode only for a
+        # pattern that was not taught in the chat)
         a.chime(double=True)
-        a.say_en(f"Episode {number}.", 0.3)
+        if jp_only:
+            a.say(f"だい{number}わ。", "A", 1.0); a.pause(0.3)
+        else:
+            a.say_en(f"Episode {number}.", 0.3)
         a.say(data["title_jp"], "A", 1.0)
         a.pause(1.0)
-        if nar:
+        if teacher:
             a.teach(nar["segments"])
             a.pause(0.8)
         # Part 1: listen to the whole dialogue
-        a.chime(); a.say_en(CUES["listen"], 0.8)
+        a.chime(); cue("listen")
         for ln in lines:
             a.say(line_jp(ln["words"]), ln["speaker"], 1.0)
             a.pause(0.7)
-        # Part 2: meaning -> slow -> normal -> repeat
-        a.pause(1.0); a.chime(double=True); a.say_en(CUES["repeat"], 0.8)
+        # Part 2: (meaning ->) slow -> normal -> repeat
+        a.pause(1.0); a.chime(double=True); cue("repeat")
         for ln in lines:
             log(f"  TTS: {line_jp(ln['words'])}")
-            a.say_en(f"{SPEAKERS[ln['speaker']]['name']}: {ln['en']}", 0.6)
+            if not jp_only:
+                a.say_en(f"{SPEAKERS[ln['speaker']]['name']}: {ln['en']}", 0.6)
             a.drill(line_jp(ln["words"]), ln["speaker"])
-        # Part 3: English prompt -> try it -> slow -> normal -> repeat
-        a.chime(double=True); a.say_en(CUES["drill"], 0.8)
+        # Part 3: (English prompt -> try it ->) slow -> normal -> repeat
+        a.chime(double=True); cue("drill")
         for i, ex in enumerate(data["examples"]):
-            a.say_en(ex["en"], 0)
-            a.pause(3.5)
+            if not jp_only:
+                a.say_en(ex["en"], 0)
+                a.pause(3.5)
             a.drill(line_jp(ex["words"]), "AB"[i % 2])
         # Real Japanese corner (news / announcement style)
         if real:
-            a.chime(double=True); a.say_en(CUES["real"], 0.6)
-            a.teach(real["segments"])
-        # Review of earlier episodes
+            a.chime(double=True); cue("real", 0.6)
+            a.teach([s for s in real["segments"] if s["kind"] == "jp"] if jp_only else real["segments"])
+        # Sentences practiced in chat (chat mode) / review of earlier episodes
         if review:
-            a.chime(); a.say_en(CUES["review"], 0.8)
+            a.chime(); cue("review")
             for i, r in enumerate(review):
+                if jp_only:
+                    a.drill(r["jp"], "AB"[i % 2])
+                    continue
                 a.say_en(r["en"], 0); a.pause(3.5)
                 d = a.say(r["jp"], "AB"[i % 2], 1.0)
                 a.pause(max(2.5, d * 1.4 + 1.0))
         # Fit the 5-10 minute window: final listen costs ~dialogue length
         log(f"  running length {a.total / 60:.1f} min")
         if a.total < min_s:
-            a.chime(); a.say_en(CUES["shadow"], 0.8)
+            a.chime(); cue("shadow")
             for ln in lines:
                 d = a.say(line_jp(ln["words"]), ln["speaker"], 1.0)
                 a.pause(max(2.0, d + 0.8))
         if a.total < max_s - 45:
-            a.chime(); a.say_en(CUES["again"], 0.8)
+            a.chime(); cue("again")
             for ln in lines:
                 a.say(line_jp(ln["words"]), ln["speaker"], 1.0)
                 a.pause(0.7)
-        a.pause(0.5); a.say_en(CUES["outro"], 0.3); a.say("またあした！", "A", 1.0)
+        a.pause(0.5); cue("outro", 0.3); a.say("またあした！", "A", 1.0)
         a.pause(0.5); a.chime(double=True)
         log("Joining clips with ffmpeg...")
         a.export(mp3, f"#{number} {data['title_jp']} — {data['title_en']}",
@@ -1043,6 +1152,27 @@ def md_breakdown(words):
             + "|" + "---|" * len(rows) + "\n"
             + "| " + " | ".join(word_romaji(w) for w in rows) + " |\n"
             + "| " + " | ".join(f"*{w['en']}*" for w in rows) + " |\n")
+
+
+def audio_guide(data) -> list[str]:
+    fmt = data.get("format") or {"english": "full", "teacher": True}
+    if fmt["english"] != "chat":
+        return ["0. English teacher explains the pattern and builds sentences with it.",
+                "1. The whole dialogue at normal speed — just listen.",
+                "2. Each line: English meaning → slow → normal → pause: **repeat it out loud**.",
+                "3. Pattern drill: hear the English, try saying it in Japanese, then slow → normal → repeat.",
+                "4. The whole dialogue again at normal speed."]
+    out = ["Japanese only. The English explanations are in the `/practice` chat."]
+    if fmt.get("teacher"):
+        out.append("0. Short English intro to the new pattern (it wasn't taught in a chat session first).")
+    out += ["1. The whole dialogue at normal speed: just listen.",
+            "2. Each line slow → normal → pause: **repeat it out loud**.",
+            "3. Pattern drill: slow → normal → repeat.",
+            "4. Real Japanese: one broadcast-style sentence, natural → in chunks → natural.",
+            "5. Sentences from your practice chat (or earlier episodes): slow → normal → repeat.",
+            "6. Shadowing / the dialogue again, if there's room.", "",
+            "Spoken cues: " + " · ".join(f"{jp} = {en}" for jp, en in JP_CUES_EN.items())]
+    return out
 
 
 def render_markdown(data, meta) -> str:
@@ -1080,12 +1210,10 @@ def render_markdown(data, meta) -> str:
         out += ["## New words", "", "| Word | Reading | Romaji | Meaning |", "|---|---|---|---|"]
         out += [f"| {v['jp']} | {v['kana']} | {kana_to_romaji(v['kana'])} | {v['en']} |" for v in data["new_vocab"]]
         out.append("")
-    out += ["## Audio guide", "",
-            "0. English teacher explains the pattern and builds sentences with it.",
-            "1. The whole dialogue at normal speed — just listen.",
-            "2. Each line: English meaning → slow → normal → pause: **repeat it out loud**.",
-            "3. Pattern drill: hear the English, try saying it in Japanese, then slow → normal → repeat.",
-            "4. The whole dialogue again at normal speed.", ""]
+    if data.get("practice_sentences"):
+        out += ["## From your practice chat", ""]
+        out += [f"- {s['jp']} — {s['en']}" for s in data["practice_sentences"]] + [""]
+    out += ["## Audio guide", ""] + audio_guide(data) + [""]
     if nar:
         out += ["## Teacher script", ""]
         out += [(INLINE_JP_RE.sub(r"**\1**", s["text"]) if s["kind"] == "en" else f"> 🔊 {s['text']}") + "  "
@@ -1099,7 +1227,7 @@ def update_cheat_sheet(progress: dict) -> None:
     rows = []
     for ep in progress["episodes"]:
         d = load_json(ROOT / ep["data_file"], None)
-        if not d:
+        if not d or ep["pattern_id"] == "review":
             continue
         n = d.get("narration") or {}
         first = d["examples"][0] if d["examples"] else None
@@ -1116,7 +1244,7 @@ def update_cheat_sheet(progress: dict) -> None:
           "| # | Pattern | Romaji | English | Example |", "|---|---|---|---|---|"]
     md += [f"| {r['ep']} | {r['jp']} | {r['romaji']} | **{r['en']}** | {r['ex_jp']} — {r['ex_en']} |" for r in rows]
     syllabus = load_json(SYLLABUS_FILE, [])
-    done = {ep["pattern_id"] for ep in progress["episodes"]}
+    done = {ep["pattern_id"] for ep in progress["episodes"]} - {"review"}
     md += ["", f"# Roadmap: {len(done)} of {len(syllabus)} patterns", ""]
     cur = None
     for i, sp in enumerate(syllabus, 1):
@@ -1255,6 +1383,12 @@ def render_html(data, meta) -> str:
         h += [f"<tr><td>{e(v['jp'])}</td><td>{e(v['kana'])}</td><td>{e(kana_to_romaji(v['kana']))}</td><td>{e(v['en'])}</td></tr>"
               for v in data["new_vocab"]]
         h.append("</table>")
+    if data.get("practice_sentences"):
+        h.append("<h2>From your practice chat</h2>")
+        h += [f"<div class='card'><div class='natural'>{e(s['jp'])}</div><div class='en'>{e(s['en'])}</div></div>"
+              for s in data["practice_sentences"]]
+    h.append("<h2>Audio guide</h2><ul>" + "".join(f"<li>{inline_html(x.lstrip('0123456789. ').replace('**', '').replace('`', ''))}</li>"
+                                                  for x in audio_guide(data) if x) + "</ul>")
     if nar:
         h.append("<h2>Teacher script</h2><details><summary>show</summary>")
         h += [f"<p>{inline_html(s['text'])}</p>" if s["kind"] == "en" else f"<p class='natural' style='font-size:1.1rem'>🔊 {e(s['text'])}</p>"
@@ -1290,17 +1424,31 @@ def main() -> None:
         progress["episodes"].remove(existing)
         rebuild_vocab(progress)
 
+    practice = pr.load_practice()
+    plan = practice.get("next_episode") or {}
     number = existing["number"] if existing else len(progress["episodes"]) + 1
-    pattern = by_id.get(existing["pattern_id"]) if existing else pick_pattern(progress, syllabus)
+    if existing:
+        pattern = by_id.get(existing["pattern_id"])
+        taught = bool(pattern) and pattern["id"] in practice.get("introduced", [])
+        why = "regenerating"
+    else:
+        pattern, why, taught = choose_pattern(progress, syllabus, practice, cfg)
     done_ids = [ep["pattern_id"] for ep in progress["episodes"]]
     covered = [p for p in syllabus if p["id"] in done_ids]
-    topic = args.topic or (existing["topic"] if existing else pick_topic(progress, topics))
-    log(f"Episode {number} · {args.date} · pattern: {pattern['pattern'] if pattern else 'REVIEW'} · topic: {topic}")
+    focus = None if pattern else review_focus(progress, syllabus, practice)
+    topic = args.topic or (existing["topic"] if existing else plan.get("topic") or pick_topic(progress, topics))
+    log(f"Episode {number} · {args.date} · "
+        f"{'pattern: ' + pattern['pattern'] if pattern else 'REVIEW: ' + ', '.join(p['pattern'] for p in focus or [])}"
+        f" ({why}) · topic: {topic}")
 
     if args.from_json:
         data = load_json(args.from_json, None)
     else:
-        data = write_episode(pattern, covered, topic, progress, number, cfg)
+        data = write_episode(pattern, covered, topic, progress, number, cfg, focus, plan)
+        data["format"] = {"english": cfg["english"],
+                          # chat mode: English teacher only when the chat didn't teach the new pattern
+                          "teacher": cfg["english"] != "chat" or (pattern is not None and not taught)}
+        data["practice_sentences"] = plan.get("sentences", [])
     if args.redo_narration or "real_world" not in data.get("narration", {}):
         data["narration"] = write_narration(data, pattern, covered, cfg)
 
@@ -1317,7 +1465,7 @@ def main() -> None:
         try:
             log("Synthesizing audio...")
             build_audio(data, tts, cfg, mp3, number, args.keep_work,
-                        review=pick_review(progress, number, args.date))
+                        review=data.get("practice_sentences") or pick_review(progress, number, args.date))
         finally:
             tts.stop()
 
@@ -1331,14 +1479,20 @@ def main() -> None:
     progress["episodes"].append({
         "number": number, "date": args.date, "topic": topic,
         "pattern_id": pattern["id"] if pattern else "review",
-        "pattern": pattern["pattern"] if pattern else "review",
+        "pattern": pattern["pattern"] if pattern else "Review: " + " · ".join(x["pattern"] for x in focus or []),
         "title": f"{data['title_jp']} — {data['title_en']}",
         "mp3": str(mp3.relative_to(ROOT)), "data_file": str(data_file.relative_to(ROOT)),
     })
     progress["episodes"].sort(key=lambda ep: ep["number"])
     rebuild_vocab(progress)
-    progress["patterns_covered"] = [ep["pattern"] for ep in progress["episodes"]]
+    progress["patterns_covered"] = [ep["pattern"] for ep in progress["episodes"] if ep["pattern_id"] != "review"]
     save_json(PROGRESS_FILE, progress)
+    if not existing:
+        practice = pr.load_practice()
+        if not pattern and practice.get("review_episodes_left", 0) > 0:
+            practice["review_episodes_left"] -= 1
+        practice["next_episode"] = None  # the chat's plan has been used
+        pr.save_practice(practice)
     update_cheat_sheet(progress)
     log(f"Done! {mp3}  ({wav_like_duration(mp3)})")
     log(f"Transcript: {out_dir / (stem + '.html')}")
