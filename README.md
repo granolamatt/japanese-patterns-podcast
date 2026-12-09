@@ -28,6 +28,10 @@ Pacing (`config.env`, defaults in `podcast.py`):
   Not practicing → a new pattern every `fallback_new_every` (3) episodes, review otherwise.
 - `practice.json` → `review_episodes_left`: catch-up review episodes before the next new pattern (started at 6).
 - `python3 practice.py --help` for the commands the tutor uses.
+- **Private:** `practice.json` (your answers, the tutor's notes) lives in the private repo `practice_repo`
+  (`granolamatt/japanese-patterns-practice`), cloned into `practice-state/` (ignored here). `/practice` can run on
+  another machine (e.g. the Chromebook): clone this repo there; `sync-pull` clones/pulls the private one, `sync-push`
+  pushes it, conflicts merge automatically. That machine only needs git, python3, Claude Code and access to both repos.
 
 ## Listening (Pocket Casts)
 Feed: **https://granolamatt.github.io/japanese-patterns-daily/feed.xml**. In Pocket Casts, paste it into Search to subscribe.

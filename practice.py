@@ -26,7 +26,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-PRACTICE_FILE = ROOT / "practice.json"
+# practice.json lives in its own PRIVATE git repo (config.env: practice_repo), cloned here.
+# It can hold personal things the learner typed, so it never goes in the public project repo.
+STATE_DIR = ROOT / "practice-state"
+PRACTICE_FILE = STATE_DIR / "practice.json"
 PROGRESS_FILE = ROOT / "progress.json"
 SYLLABUS_FILE = ROOT / "syllabus.json"
 
@@ -55,6 +58,7 @@ def load_practice() -> dict:
 
 
 def save_practice(p: dict) -> None:
+    STATE_DIR.mkdir(exist_ok=True)
     tmp = PRACTICE_FILE.with_suffix(".tmp")
     tmp.write_text(json.dumps(p, ensure_ascii=False, indent=2))
     tmp.replace(PRACTICE_FILE)
@@ -263,18 +267,45 @@ def cmd_end(args) -> None:
 
 
 # ---------------------------------------------------------------- git sync (chat on another machine)
-def git(*args: str) -> subprocess.CompletedProcess:
-    return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True)
-
-
-def git_identity() -> list[str]:
-    """Commit as the public-repo identity in config.env, never the machine's global git identity."""
+def read_config() -> dict:
     cfg = {}
     for line in (ROOT / "config.env").read_text().splitlines():
         k, sep, v = line.partition("=")
         if sep and not line.lstrip().startswith("#"):
             cfg[k.strip()] = v.strip()
+    return cfg
+
+
+def git(*args: str, repo: Path = STATE_DIR) -> subprocess.CompletedProcess:
+    return subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True)
+
+
+def git_identity() -> list[str]:
+    """Commit as the GitHub noreply identity in config.env, never the machine's global git identity."""
+    cfg = read_config()
     return ["-c", f"user.name={cfg['git_author_name']}", "-c", f"user.email={cfg['git_author_email']}"]
+
+
+def ensure_state_repo() -> None:
+    """Clone the private practice repo into practice-state/ on first use (same protocol as origin)."""
+    if (STATE_DIR / ".git").exists():
+        return
+    name = read_config().get("practice_repo")
+    if not name:
+        sys.exit("config.env has no practice_repo")
+    origin = git("remote", "get-url", "origin", repo=ROOT).stdout.strip()
+    url = f"git@github.com:{name}.git" if origin.startswith("git@") else f"https://github.com/{name}.git"
+    local = PRACTICE_FILE.read_bytes() if PRACTICE_FILE.exists() else None
+    if STATE_DIR.exists() and local is not None:
+        PRACTICE_FILE.unlink()
+    r = subprocess.run(["git", "clone", "-q", url, str(STATE_DIR)], capture_output=True, text=True)
+    if r.returncode != 0:
+        if local is not None:
+            PRACTICE_FILE.write_bytes(local)
+        sys.exit(f"could not clone the private practice repo {name}: {r.stderr.strip()}\n"
+                 "This machine needs GitHub access to it (SSH key or `gh auth login`).")
+    if local is not None and not PRACTICE_FILE.exists():
+        PRACTICE_FILE.write_bytes(local)
 
 
 def merge_practice(base: dict, upstream: dict, local: dict) -> dict:
@@ -325,11 +356,13 @@ def commit_practice(msg: str) -> None:
 
 def cmd_sync_pull(_args) -> None:
     """Start of a session (and of the 06:30 run): get the latest episodes/progress/practice state."""
-    if not (ROOT / ".git").exists():
-        print(json.dumps({"sync": "skipped (not a git clone)"}))
-        return
+    ensure_state_repo()
     commit_practice("Practice (not yet synced)")  # keep earlier unsynced practice on top
     r = pull_rebase()
+    # latest episodes/progress from the public repo (read-only on the practice machine)
+    pub = git("pull", "--ff-only", "-q", repo=ROOT)
+    if pub.returncode != 0:
+        print(json.dumps({"warning": "could not update episodes: " + pub.stderr.strip()[:300]}))
     if r.returncode != 0:
         sys.exit("sync-pull FAILED (offline?):\n" + (r.stderr.strip() or r.stdout.strip())
                  + "\nPractice still works; sync-push at the end retries.")
@@ -339,9 +372,7 @@ def cmd_sync_pull(_args) -> None:
 
 def cmd_sync_push(_args) -> None:
     """End of a session: send practice.json so the 06:30 run on the podcast machine uses it."""
-    if not (ROOT / ".git").exists():
-        print(json.dumps({"sync": "skipped (not a git clone)"}))
-        return
+    ensure_state_repo()
     s = (load_practice()["sessions"] or [{}])[-1]
     commit_practice(f"Practice {s.get('date', today())}: {s.get('correct', '?')}/{s.get('answers', '?')} correct")
     for _ in range(3):

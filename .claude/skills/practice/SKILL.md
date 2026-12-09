@@ -19,8 +19,15 @@ driving and want to follow real Japanese (news, everyday speech) eventually.
 
 Run from the repo root (`python3 practice.py ...`). Never edit `practice.json` or `progress.json`
 by hand, and never run git yourself: `sync-pull` / `sync-push` do all syncing. The chat may run on a
-different machine (the learner's Chromebook) than the one that builds the podcast at 06:30; git
-carries `practice.json` between them.
+different machine (the learner's Chromebook) than the one that builds the podcast at 06:30; a private
+git repo carries `practice.json` (in `practice-state/`) between them. It is private because the learner may
+type personal things.
+
+**Privacy rule:** the plan's `sentences` and `topic` are printed in the episode transcript, which is
+PUBLIC. Write them as generic textbook sentences (Yuki/Ken, generic places and things). Never put the
+learner's real name, family, workplace, address, plans, health or anything else personal they typed
+into `sentences` or `topic`: rewrite it generically ("my wife" → "ともだち"). `--note`, `notes` and
+the session summary stay private, but keep them about Japanese, not about the learner's life.
 
 | command | when |
 |---|---|

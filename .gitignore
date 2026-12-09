@@ -13,3 +13,6 @@ site/
 logs/
 __pycache__/
 *.tmp
+
+# private practice state: its own private repo (config.env practice_repo)
+practice-state/
