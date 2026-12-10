@@ -22,9 +22,11 @@ English explanations and exercises live in a chat; the podcast is the Japanese l
    **review** episode recombining weak/recent patterns, and the sentences you practiced are drilled.
 
 Pacing (`config.env`, defaults in `podcast.py`):
-- `english=full` (default): English teacher, English meanings before lines, English drill prompts, plus a short
-  story (when it fits) and the practiced sentences; topped up to `target_minutes` (10.5) with repeat passes.
-  `english=chat`: Japanese-only audio with Japanese cues (English only in the chat), for when you're ready.
+- `english=breakdown` (default): **Japanese first**: each line plays in Japanese, a pause to guess, then the English
+  meaning, then slow → normal → repeat. Short English cues; the English teacher only on new-pattern days.
+- `english=full`: English teacher every day and the English meaning *before* each line (the most English).
+- `english=chat`: Japanese-only audio with Japanese cues (English only in the chat), the end goal.
+- All modes: review days, the practiced sentences, a short story when it fits, topped up to `target_minutes` (10.5).
 - New patterns arrive only via `/practice` while you've practiced in the last `practice_active_days` (3) days.
   Not practicing → a new pattern every `fallback_new_every` (3) episodes, review otherwise.
 - `practice.json` → `review_episodes_left`: catch-up review episodes before the next new pattern (started at 6).

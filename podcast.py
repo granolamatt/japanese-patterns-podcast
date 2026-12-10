@@ -56,10 +56,11 @@ DEFAULTS = {
     "english_voice": "af_heart",  # Kokoro voice for the English teacher
     "english_speed": "0.95",
     "claude_model": "",           # empty = CLI default
-    # "full": English teacher + English meanings/prompts (default; the learner wants English support).
+    # "breakdown" (default): Japanese first, then the English meaning; short English cues; the English
+    # teacher only on new-pattern days. "full": English teacher + English meaning BEFORE each line.
     # "chat": Japanese-only audio, English lives in the /practice chat (teacher only for a pattern
     # that was NOT taught in chat). Story, practiced sentences and target_minutes apply to both.
-    "english": "full",
+    "english": "breakdown",
     "practice_active_days": "3",  # practiced within this many days -> new patterns only via /practice
     "fallback_new_every": "3",    # not practicing -> a new pattern every Nth episode, review otherwise
     "target_minutes": "10.5",     # top the episode up to about this length (commute)
@@ -1020,6 +1021,20 @@ CUES = {
     "again": "Last part. Listen to the whole conversation one more time. Notice the pattern each time it appears.",
     "outro": "That's it for today. Great work. See you tomorrow.",
 }
+# "breakdown" mode: short English cues (less English talk)
+SHORT_CUES = {
+    "listen": "Listen to the conversation.",
+    "repeat": "Line by line. Listen, guess the meaning, then repeat.",
+    "drill": "Pattern practice. Listen, guess, repeat.",
+    "real": "Real Japanese.",
+    "review": "Review. Hear the English, say it in Japanese.",
+    "story": "Story time. Just listen.",
+    "story_lines": "The story, line by line.",
+    "shadow": "Shadowing. Say it with them.",
+    "slow": "Slowly, once more.",
+    "again": "The whole conversation, one more time.",
+    "outro": "That's it for today. See you tomorrow.",
+}
 # Spoken by Yuki in "chat" mode. The /practice chat teaches what they mean.
 JP_CUES = {
     "listen": "かいわを きいて ください。",
@@ -1075,9 +1090,14 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
     review = review or []
     fmt = data.get("format") or {"english": "full", "teacher": True}
     jp_only = fmt["english"] == "chat"
+    jp_first = fmt["english"] == "breakdown"  # Japanese first, then the English meaning
     teacher = bool(nar) and fmt.get("teacher", True)
+    review_intro = (f"Today is a review day, with patterns you already know. {data['title_en']}."
+                    if jp_first and not teacher else None)
     en = EnglishTTS(cfg, work)
-    en_texts = [] if jp_only else list(CUES.values())
+    en_texts = [] if jp_only else list((SHORT_CUES if jp_first else CUES).values())
+    if review_intro:
+        en_texts.append(review_intro)
     if teacher:
         en_texts += [t for s in nar["segments"] if s["kind"] == "en" for k, t in split_mixed(s["text"]) if k == "en"]
     if not jp_only:
@@ -1085,6 +1105,7 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
                       for k, t in split_mixed(s["text"]) if k == "en"]
                      + [f"Episode {number}."]
                      + [f"{SPEAKERS[ln['speaker']]['name']}: {ln['en']}" for ln in lines]
+                     + [ln["en"] for ln in lines]
                      + [ex["en"] for ex in data["examples"]] + [r["en"] for r in review]
                      + [x["en"] for x in (data.get("story") or {}).get("sentences", [])])
     if en_texts:
@@ -1095,7 +1116,14 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
         if jp_only:
             a.say(JP_CUES[key], "A", 0.9); a.pause(gap)
         else:
-            a.say_en(CUES[key], gap)
+            a.say_en((SHORT_CUES if jp_first else CUES)[key], gap)
+
+    def japanese_first(text: str, meaning: str, speaker: str) -> None:
+        """normal -> think -> English meaning -> slow -> normal -> repeat"""
+        a.say(text, speaker, 1.0)
+        a.pause(2.5)
+        a.say_en(meaning, 0.5)
+        a.drill(text, speaker)
 
     try:
         # Intro (+ English teacher segment: always in "full" mode; in "chat" mode only for a
@@ -1110,6 +1138,8 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
         if teacher:
             a.teach(nar["segments"])
             a.pause(0.8)
+        elif review_intro:
+            a.say_en(review_intro, 0.8)
         # Part 1: listen to the whole dialogue
         a.chime(); cue("listen")
         for ln in lines:
@@ -1119,12 +1149,18 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
         a.pause(1.0); a.chime(double=True); cue("repeat")
         for ln in lines:
             log(f"  TTS: {line_jp(ln['words'])}")
+            if jp_first:
+                japanese_first(line_jp(ln["words"]), ln["en"], ln["speaker"])
+                continue
             if not jp_only:
                 a.say_en(f"{SPEAKERS[ln['speaker']]['name']}: {ln['en']}", 0.6)
             a.drill(line_jp(ln["words"]), ln["speaker"])
         # Part 3: (English prompt -> try it ->) slow -> normal -> repeat
         a.chime(double=True); cue("drill")
         for i, ex in enumerate(data["examples"]):
+            if jp_first:
+                japanese_first(line_jp(ex["words"]), ex["en"], "AB"[i % 2])
+                continue
             if not jp_only:
                 a.say_en(ex["en"], 0)
                 a.pause(3.5)
@@ -1153,7 +1189,7 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
                 d = a.say(r["jp"], "AB"[i % 2], 1.0)
                 a.pause(max(2.5, d * 1.4 + 1.0))
         # with English, the teacher + meanings take time: play the story only if it fits the target
-        est = len(story_jp) * (9 if jp_only else 15) + 30  # seconds, rough
+        est = len(story_jp) * (9 if jp_only else 20 if jp_first else 15) + 30  # seconds, rough
         if story_jp and (jp_only or a.total + est <= target + 30):
             log(f"  story ({len(story_jp)} sentences) at {a.total / 60:.1f} min")
             a.chime(double=True); cue("story")
@@ -1161,6 +1197,9 @@ def build_audio(data: dict, tts, cfg: dict, mp3: Path, number: int, keep_work: b
             play_story(); a.pause(1.0)
             a.chime(); cue("story_lines")
             for t, x in zip(story_jp, story["sentences"]):
+                if jp_first:
+                    japanese_first(t, x["en"], story["speaker"])
+                    continue
                 if not jp_only:
                     a.say_en(x["en"], 0.5)
                 a.drill(t, story["speaker"])
@@ -1231,6 +1270,15 @@ def md_breakdown(words):
 
 def audio_guide(data) -> list[str]:
     fmt = data.get("format") or {"english": "full", "teacher": True}
+    if fmt["english"] == "breakdown":
+        return (["0. English teacher explains the new pattern (new-pattern days only)."] if fmt.get("teacher") else [])\
+            + ["1. The whole dialogue at normal speed: just listen.",
+               "2. Each line: Japanese → pause, **guess the meaning** → English → slow → normal → **repeat**.",
+               "3. Pattern drill: the same, Japanese first.",
+               "4. Real Japanese: one broadcast-style sentence, broken down in English.",
+               "5. Review: sentences from your practice chat and earlier episodes: English → say it → Japanese.",
+               "6. Story (if there's room): the whole story, then each sentence Japanese first.",
+               "7. Top-up to about 10 minutes: the dialogue again, shadowing, slow pass."]
     if fmt["english"] != "chat":
         return ["0. English teacher explains the pattern and builds sentences with it.",
                 "1. The whole dialogue at normal speed — just listen.",
@@ -1537,9 +1585,11 @@ def main() -> None:
     else:
         data = write_episode(pattern, covered, topic, progress, number, cfg, focus, plan)
         data["practice_sentences"] = plan.get("sentences", [])
-    data["format"] = {"english": cfg["english"],
-                      # chat mode: English teacher only when the chat didn't teach the new pattern
-                      "teacher": cfg["english"] != "chat" or (pattern is not None and not taught)}
+    mode = cfg["english"]
+    data["format"] = {"english": mode,
+                      # full: always; breakdown: on new-pattern days; chat: only if the chat didn't teach it
+                      "teacher": (mode == "full" or (mode == "breakdown" and pattern is not None)
+                                  or (mode == "chat" and pattern is not None and not taught))}
     if args.redo_narration or "real_world" not in data.get("narration", {}):
         data["narration"] = write_narration(data, pattern, covered, cfg)
 
