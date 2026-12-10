@@ -1,0 +1,1531 @@
+{
+  "title_en": "Review: This shirt, that umbrella, and \"too\"",
+  "title_jp": "シャツと かさ",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "シャツ",
+          "kana": "シャツ",
+          "en": "shirt",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かわいい",
+          "kana": "かわいい",
+          "en": "cute",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, this shirt is cute.",
+      "literal": "Ken, this shirt TOPIC cute is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "そうですね",
+          "kana": "そうですね",
+          "en": "that's right",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "シャツ",
+          "kana": "シャツ",
+          "en": "shirt",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たかい",
+          "kana": "たかい",
+          "en": "expensive",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "That's right. Is this shirt expensive?",
+      "literal": "That's right. This shirt TOPIC expensive is QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "2000",
+          "kana": "にせん",
+          "en": "2000",
+          "role": "number"
+        },
+        {
+          "jp": "えん",
+          "kana": "えん",
+          "en": "yen",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "やすい",
+          "kana": "やすい",
+          "en": "cheap",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, it's 2000 yen. It's cheap.",
+      "literal": "No, 2000 yen is. Cheap is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あれ",
+          "kana": "あれ",
+          "en": "that (over there)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "なん",
+          "kana": "なん",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, what is that over there?",
+      "literal": "Well then, that-over-there TOPIC what is QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "あれ",
+          "kana": "あれ",
+          "en": "that (over there)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "あれ",
+          "kana": "あれ",
+          "en": "that (over there)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "かわいい",
+          "kana": "かわいい",
+          "en": "cute",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "That's an umbrella. That's cute too.",
+      "literal": "That-over-there TOPIC umbrella is. That-over-there ALSO cute is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "これ",
+          "kana": "これ",
+          "en": "this (thing)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is this an umbrella too?",
+      "literal": "This ALSO umbrella is QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "それ",
+          "kana": "それ",
+          "en": "that (near you)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, that's an umbrella too.",
+      "literal": "Yes, that-near-you ALSO umbrella is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "かわいい",
+          "kana": "かわいい",
+          "en": "cute",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いくら",
+          "kana": "いくら",
+          "en": "how much",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This umbrella is cute too. How much is it?",
+      "literal": "This umbrella ALSO cute is. How-much is QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "5000",
+          "kana": "ごせん",
+          "en": "5000",
+          "role": "number"
+        },
+        {
+          "jp": "えん",
+          "kana": "えん",
+          "en": "yen",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "たかい",
+          "kana": "たかい",
+          "en": "expensive",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's 5000 yen. It's expensive.",
+      "literal": "5000 yen is. Expensive is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "シャツ",
+          "kana": "シャツ",
+          "en": "shirt",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "やすい",
+          "kana": "やすい",
+          "en": "cheap",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たかい",
+          "kana": "たかい",
+          "en": "expensive",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? The shirt is cheap. The umbrella is expensive.",
+      "literal": "Oh really. Shirt TOPIC cheap is. Umbrella TOPIC expensive is."
+    }
+  ],
+  "explanation": {
+    "summary": "This episode brings three patterns you already know into one sentence frame: [pointing word] + [は or も] + [い-adjective or noun] + です. The first slot says WHICH thing: これ, それ and あれ stand alone, but この must have a noun right after it (この シャツ, この かさ). The second slot is the particle: は means 'as for this one', and も replaces は to mean 'this one too'. The last slot is the description, an い-adjective like かわいい or たかい, or a noun like かさ, always followed by です. Add か at the end and the sentence becomes a question.",
+    "structure_notes": [
+      "これ / それ / あれ stand alone: これは かさです。(This is an umbrella.) Nothing goes between これ and は.",
+      "この always needs a noun after it: この かさは かわいいです。(This umbrella is cute.) You can't say この by itself, and you can't say これ かさ.",
+      "も takes the place of は. It doesn't go next to it: あれは かわいいです → あれも かわいいです (That one is cute too). Never は and も together.",
+      "An い-adjective sits right before です: たかいです, やすいです, かわいいです. The order is always topic, then particle, then adjective, then です.",
+      "Question version: just add か: この シャツは たかいですか。 The order of the words stays the same."
+    ],
+    "connects_to": "In early episodes you learned これは [noun] です and この [noun] は. Here you add も (from the 'also' episode) and い-adjectives (from the shopping episode) to the same frame, so one pattern now covers pointing, comparing and describing."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "シャツ",
+          "kana": "シャツ",
+          "en": "shirt",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "やすい",
+          "kana": "やすい",
+          "en": "cheap",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This shirt is cheap.",
+      "swap": "adjective: たかい → やすい"
+    },
+    {
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "やすい",
+          "kana": "やすい",
+          "en": "cheap",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This umbrella is cheap too.",
+      "swap": "noun: シャツ → かさ, and は → も"
+    },
+    {
+      "words": [
+        {
+          "jp": "これ",
+          "kana": "これ",
+          "en": "this (thing)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "だれ",
+          "kana": "だれ",
+          "en": "who",
+          "role": "question-word"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "possessive ('s)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Whose umbrella is this?",
+      "swap": "noun: コーヒー → かさ"
+    },
+    {
+      "words": [
+        {
+          "jp": "それ",
+          "kana": "それ",
+          "en": "that (near you)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "シャツ",
+          "kana": "シャツ",
+          "en": "shirt",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is that a shirt too?",
+      "swap": "pointing word: これ → それ; noun: かさ → シャツ"
+    },
+    {
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / too",
+          "role": "particle"
+        },
+        {
+          "jp": "おいしい",
+          "kana": "おいしい",
+          "en": "delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This cake is delicious too.",
+      "swap": "noun: コーヒー → ケーキ, and は → も"
+    }
+  ],
+  "story": {
+    "speaker": "B",
+    "title_jp": "みせの シャツと かさ",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "今日",
+            "kana": "きょう",
+            "en": "today",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "やすみ",
+            "kana": "やすみ",
+            "en": "day off",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Today is my day off."
+      },
+      {
+        "words": [
+          {
+            "jp": "この",
+            "kana": "この",
+            "en": "this (+ noun)",
+            "role": "pronoun"
+          },
+          {
+            "jp": "みせ",
+            "kana": "みせ",
+            "en": "shop",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "たのしい",
+            "kana": "たのしい",
+            "en": "fun",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "This shop is fun."
+      },
+      {
+        "words": [
+          {
+            "jp": "この",
+            "kana": "この",
+            "en": "this (+ noun)",
+            "role": "pronoun"
+          },
+          {
+            "jp": "シャツ",
+            "kana": "シャツ",
+            "en": "shirt",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "かわいい",
+            "kana": "かわいい",
+            "en": "cute",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "This shirt is cute."
+      },
+      {
+        "words": [
+          {
+            "jp": "この",
+            "kana": "この",
+            "en": "this (+ noun)",
+            "role": "pronoun"
+          },
+          {
+            "jp": "シャツ",
+            "kana": "シャツ",
+            "en": "shirt",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "やすい",
+            "kana": "やすい",
+            "en": "cheap",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "This shirt is cheap."
+      },
+      {
+        "words": [
+          {
+            "jp": "あれ",
+            "kana": "あれ",
+            "en": "that (over there)",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "かさ",
+            "kana": "かさ",
+            "en": "umbrella",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "That over there is an umbrella."
+      },
+      {
+        "words": [
+          {
+            "jp": "あれ",
+            "kana": "あれ",
+            "en": "that (over there)",
+            "role": "pronoun"
+          },
+          {
+            "jp": "も",
+            "kana": "も",
+            "en": "also / too",
+            "role": "particle"
+          },
+          {
+            "jp": "かわいい",
+            "kana": "かわいい",
+            "en": "cute",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "That one is cute too."
+      },
+      {
+        "words": [
+          {
+            "jp": "かさ",
+            "kana": "かさ",
+            "en": "umbrella",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "5000",
+            "kana": "ごせん",
+            "en": "5000",
+            "role": "number"
+          },
+          {
+            "jp": "えん",
+            "kana": "えん",
+            "en": "yen",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "The umbrella is 5000 yen."
+      },
+      {
+        "words": [
+          {
+            "jp": "かさ",
+            "kana": "かさ",
+            "en": "umbrella",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "たかい",
+            "kana": "たかい",
+            "en": "expensive",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "The umbrella is expensive."
+      }
+    ]
+  },
+  "new_vocab": [],
+  "practice_sentences": [
+    {
+      "jp": "これは だれの コーヒーですか。",
+      "en": "Whose coffee is this?"
+    },
+    {
+      "jp": "わたしも コーヒーです。",
+      "en": "I'll have coffee too."
+    },
+    {
+      "jp": "ゆきも がくせいじゃないです。",
+      "en": "Yuki isn't a student either."
+    },
+    {
+      "jp": "この コーヒーは おいしいです。",
+      "en": "This coffee is delicious."
+    },
+    {
+      "jp": "この シャツは たかいですか。",
+      "en": "Is this shirt expensive?"
+    },
+    {
+      "jp": "この かさも かわいいです。",
+      "en": "This umbrella is cute too."
+    }
+  ],
+  "format": {
+    "english": "breakdown",
+    "teacher": false
+  },
+  "narration": {
+    "pattern_romaji": "A wa B desu (ka) / A mo B desu (ka)",
+    "pattern_jp": "AはBです（か）／AもBです（か）",
+    "pattern_english": "A is B (?) / A is B too (?)",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "A pointing word: これ / それ / あれ on their own (this one / that one / that one over there), or この / その / あの + a noun (この シャツ, この かさ)"
+      },
+      {
+        "slot": "は / も",
+        "fits": "は = 'as for this one' (topic); も = 'this one too' (replaces は, never use both)"
+      },
+      {
+        "slot": "B",
+        "fits": "An い-adjective (かわいい, たかい, やすい) or a noun (かさ, 2000えん), always followed by です; add か for a yes/no question"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Welcome back! Today is a review episode. Our pattern is {AはBです}, and its twin, {AもBです}. In English: A is B, and A is B too."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Think of it as three slots and a closing word. Slot one says WHICH thing. Slot two is a little particle. Slot three is the description. And {です} always comes last, at the very end."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Slot one, the pointing word. {これ} means this one, {それ} means that one near you, and {あれ} means that one over there. These stand alone."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "But {この} is different. It means this, and it must hold hands with a noun right after it, like {このシャツ}, this shirt, or {このかさ}, this umbrella."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Slot two, the particle. {は} means as for this one. Swap it for {も}, and it means this one too."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Slot three, the description: an adjective like {かわいい}, cute, or {たかい}, expensive, or a noun like {かさ}, umbrella. Then {です}. Notice: in English, is comes in the middle. In Japanese, {です} waits until the end."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with this shirt."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "このシャツ"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "This shirt. Now add the topic particle."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "このシャツは"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "As for this shirt. Now the description and the ending."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "このシャツはかわいいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "This shirt is cute."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Second one. Start with that one over there, then add {も}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "あれも"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "That one over there, too."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "あれもかわいいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "That one over there is cute too."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Third one. This umbrella, plus {も}, plus cute, plus {です}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "このかさもかわいいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "This umbrella is cute too. Now add {か} at the very end to make it a question."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "このかさもかわいいですか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Is this umbrella cute too? Nothing else moved. Just {か} on the end."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a swap. Same skeleton, new words. Instead of a shirt that's cute, an umbrella that's expensive."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "このかさはたかいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "This umbrella is expensive. And with a noun in the last slot:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "それもかさです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "That's an umbrella too."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's a memory trick. {これ} is complete, so it can stand alone. {この} is only half a word. It's always waiting for its noun. So if you point and say nothing else, it's {これ}. If you name the thing, it's {この} plus the thing."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "And one more: {も} replaces {は}. Never say both."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "This frame snaps onto things you already know. Put a question word in the last slot:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "あれはなんですか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "What is that over there? Or flip the adjective negative: {やすくないです}, not cheap. Same frame every time."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now let's hear Yuki and Ken use it, shopping for shirts and umbrellas."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "このシャツ",
+            "romaji": "kono shatsu",
+            "en": "this shirt"
+          },
+          {
+            "jp": "このシャツは",
+            "romaji": "kono shatsu wa",
+            "en": "as for this shirt"
+          },
+          {
+            "jp": "このシャツはかわいいです。",
+            "romaji": "kono shatsu wa kawaii desu.",
+            "en": "This shirt is cute."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "あれ",
+            "romaji": "are",
+            "en": "that one over there"
+          },
+          {
+            "jp": "あれも",
+            "romaji": "are mo",
+            "en": "that one over there, too"
+          },
+          {
+            "jp": "あれもかわいいです。",
+            "romaji": "are mo kawaii desu.",
+            "en": "That one over there is cute too."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "このかさ",
+            "romaji": "kono kasa",
+            "en": "this umbrella"
+          },
+          {
+            "jp": "このかさも",
+            "romaji": "kono kasa mo",
+            "en": "this umbrella, too"
+          },
+          {
+            "jp": "このかさもかわいいです。",
+            "romaji": "kono kasa mo kawaii desu.",
+            "en": "This umbrella is cute too."
+          },
+          {
+            "jp": "このかさもかわいいですか。",
+            "romaji": "kono kasa mo kawaii desu ka.",
+            "en": "Is this umbrella cute too?"
+          }
+        ]
+      }
+    ],
+    "tip": "これ is a complete word and stands alone; この is only half a word and must have a noun right after it (このシャツ, このかさ). Say これはかわいいです or このシャツはかわいいです, never このはかわいいです. Also, も replaces は: say これも, never これはも.",
+    "real_world": {
+      "style": "supermarket store announcement",
+      "sentence_jp": "ほんじつ、このパンも100えんです。",
+      "sentence_en": "Today, this bread is 100 yen too.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In a Japanese supermarket, a voice over the speakers might announce a sale like this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "ほんじつ、このパンも100えんです。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's break it down."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "ほんじつ"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "New word: {ほんじつ} is a formal way to say today. Stores and news broadcasts love it. It sits in front, setting the scene."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "このパンも"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Second new word: {パン} means bread. So {このパン} is this bread, our pointing slot, and {も} means too."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "100えんです。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "100 yen. That's the description slot, a price, with {です} at the end. So: today, this bread is 100 yen too."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "ほんじつ、このパンも100えんです。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In real broadcasts, listen for {も} right after a thing. It tells you this item joins the list from before."
+        }
+      ]
+    }
+  }
+}
