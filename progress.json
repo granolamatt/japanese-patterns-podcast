@@ -229,6 +229,16 @@
       "title": "シャツと かさ — Review: This shirt, that umbrella, and \"too\"",
       "mp3": "episodes/2026-12-10/2026-12-10_ep023.mp3",
       "data_file": "episodes/2026-12-10/2026-12-10_ep023.json"
+    },
+    {
+      "number": 24,
+      "date": "2026-12-11",
+      "topic": "a café and a lost umbrella",
+      "pattern_id": "review",
+      "pattern": "Review: なん／どこ／だれ · 〜も · これ／それ／あれ・この〜",
+      "title": "だれの かさですか — Whose Umbrella Is That? (Review)",
+      "mp3": "episodes/2026-12-11/2026-12-11_ep024.mp3",
+      "data_file": "episodes/2026-12-11/2026-12-11_ep024.json"
     }
   ],
   "vocab": {
@@ -245,48 +255,48 @@
       "en": "Ken (name)",
       "role": "noun",
       "first_episode": 1,
-      "uses": 44,
-      "last_episode": 23
+      "uses": 48,
+      "last_episode": 24
     },
     "ゆき": {
       "kana": "ゆき",
       "en": "Yuki (name)",
       "role": "noun",
       "first_episode": 1,
-      "uses": 20,
-      "last_episode": 22
+      "uses": 23,
+      "last_episode": 24
     },
     "私": {
       "kana": "わたし",
       "en": "I",
       "role": "pronoun",
       "first_episode": 1,
-      "uses": 62,
-      "last_episode": 22
+      "uses": 69,
+      "last_episode": 24
     },
     "コーヒー": {
       "kana": "コーヒー",
       "en": "coffee",
       "role": "noun",
       "first_episode": 1,
-      "uses": 35,
-      "last_episode": 22
+      "uses": 38,
+      "last_episode": 24
     },
     "です": {
       "kana": "です",
       "en": "is / am (polite)",
       "role": "copula",
       "first_episode": 1,
-      "uses": 253,
-      "last_episode": 23
+      "uses": 269,
+      "last_episode": 24
     },
     "じゃあ": {
       "kana": "じゃあ",
       "en": "well then",
       "role": "expression",
       "first_episode": 1,
-      "uses": 22,
-      "last_episode": 23
+      "uses": 23,
+      "last_episode": 24
     },
     "おちゃ": {
       "kana": "おちゃ",
@@ -301,8 +311,8 @@
       "en": "yes / here",
       "role": "expression",
       "first_episode": 1,
-      "uses": 17,
-      "last_episode": 23
+      "uses": 19,
+      "last_episode": 24
     },
     "どうぞ": {
       "kana": "どうぞ",
@@ -317,16 +327,16 @@
       "en": "this",
       "role": "pronoun",
       "first_episode": 1,
-      "uses": 28,
-      "last_episode": 23
+      "uses": 31,
+      "last_episode": 24
     },
     "ありがとうございます": {
       "kana": "ありがとうございます",
       "en": "thank you",
       "role": "expression",
       "first_episode": 1,
-      "uses": 12,
-      "last_episode": 11
+      "uses": 13,
+      "last_episode": 24
     },
     "いただきます": {
       "kana": "いただきます",
@@ -357,8 +367,8 @@
       "en": "today",
       "role": "noun",
       "first_episode": 2,
-      "uses": 18,
-      "last_episode": 23
+      "uses": 20,
+      "last_episode": 24
     },
     "あめ": {
       "kana": "あめ",
@@ -373,8 +383,8 @@
       "en": "no",
       "role": "expression",
       "first_episode": 2,
-      "uses": 22,
-      "last_episode": 23
+      "uses": 23,
+      "last_episode": 24
     },
     "くもり": {
       "kana": "くもり",
@@ -413,8 +423,8 @@
       "en": "am not",
       "role": "copula",
       "first_episode": 3,
-      "uses": 19,
-      "last_episode": 22
+      "uses": 20,
+      "last_episode": 24
     },
     "かいしゃいん": {
       "kana": "かいしゃいん",
@@ -429,8 +439,8 @@
       "en": "teacher",
       "role": "noun",
       "first_episode": 3,
-      "uses": 5,
-      "last_episode": 6
+      "uses": 8,
+      "last_episode": 24
     },
     "日本人": {
       "kana": "にほんじん",
@@ -477,8 +487,8 @@
       "en": "cake",
       "role": "noun",
       "first_episode": 4,
-      "uses": 22,
-      "last_episode": 23
+      "uses": 26,
+      "last_episode": 24
     },
     "おはようございます": {
       "kana": "おはようございます",
@@ -509,8 +519,8 @@
       "en": "this (+ noun)",
       "role": "pronoun",
       "first_episode": 5,
-      "uses": 36,
-      "last_episode": 23
+      "uses": 44,
+      "last_episode": 24
     },
     "パン": {
       "kana": "パン",
@@ -525,16 +535,16 @@
       "en": "that (over there)",
       "role": "pronoun",
       "first_episode": 5,
-      "uses": 19,
-      "last_episode": 23
+      "uses": 23,
+      "last_episode": 24
     },
     "かさ": {
       "kana": "かさ",
       "en": "umbrella",
       "role": "noun",
       "first_episode": 5,
-      "uses": 35,
-      "last_episode": 23
+      "uses": 50,
+      "last_episode": 24
     },
     "トイレ": {
       "kana": "トイレ",
@@ -549,8 +559,8 @@
       "en": "where",
       "role": "question-word",
       "first_episode": 6,
-      "uses": 8,
-      "last_episode": 22
+      "uses": 10,
+      "last_episode": 24
     },
     "何": {
       "kana": "なん",
@@ -581,8 +591,8 @@
       "en": "who",
       "role": "question-word",
       "first_episode": 6,
-      "uses": 8,
-      "last_episode": 23
+      "uses": 10,
+      "last_episode": 24
     },
     "しゅうまつ": {
       "kana": "しゅうまつ",
@@ -733,8 +743,8 @@
       "en": "delicious",
       "role": "i-adjective",
       "first_episode": 9,
-      "uses": 11,
-      "last_episode": 23
+      "uses": 16,
+      "last_episode": 24
     },
     "たかくない": {
       "kana": "たかくない",
@@ -877,8 +887,8 @@
       "en": "very",
       "role": "adverb",
       "first_episode": 12,
-      "uses": 14,
-      "last_episode": 21
+      "uses": 15,
+      "last_episode": 24
     },
     "しごと": {
       "kana": "しごと",
@@ -973,8 +983,8 @@
       "en": "there is (living beings)",
       "role": "verb",
       "first_episode": 13,
-      "uses": 5,
-      "last_episode": 13
+      "uses": 6,
+      "last_episode": 24
     },
     "いぬ": {
       "kana": "いぬ",
@@ -1285,16 +1295,16 @@
       "en": "café",
       "role": "noun",
       "first_episode": 19,
-      "uses": 7,
-      "last_episode": 22
+      "uses": 12,
+      "last_episode": 24
     },
     "きのう": {
       "kana": "きのう",
       "en": "yesterday",
       "role": "noun",
       "first_episode": 20,
-      "uses": 11,
-      "last_episode": 22
+      "uses": 13,
+      "last_episode": 24
     },
     "かいました": {
       "kana": "かいました",
@@ -1333,16 +1343,16 @@
       "en": "drank",
       "role": "verb",
       "first_episode": 20,
-      "uses": 6,
-      "last_episode": 22
+      "uses": 7,
+      "last_episode": 24
     },
     "たべました": {
       "kana": "たべました",
       "en": "ate",
       "role": "verb",
       "first_episode": 20,
-      "uses": 2,
-      "last_episode": 20
+      "uses": 3,
+      "last_episode": 24
     },
     "むかし": {
       "kana": "むかし",
@@ -1429,16 +1439,48 @@
       "en": "went",
       "role": "verb",
       "first_episode": 22,
-      "uses": 1,
-      "last_episode": 22
+      "uses": 2,
+      "last_episode": 24
     },
     "ありました": {
       "kana": "ありました",
       "en": "there was",
       "role": "verb",
       "first_episode": 22,
+      "uses": 3,
+      "last_episode": 24
+    },
+    "ここ": {
+      "kana": "ここ",
+      "en": "here",
+      "role": "pronoun",
+      "first_episode": 24,
       "uses": 1,
-      "last_episode": 22
+      "last_episode": 24
+    },
+    "その": {
+      "kana": "その",
+      "en": "that (+ noun, near you)",
+      "role": "pronoun",
+      "first_episode": 24,
+      "uses": 1,
+      "last_episode": 24
+    },
+    "ありません": {
+      "kana": "ありません",
+      "en": "there isn't",
+      "role": "verb",
+      "first_episode": 24,
+      "uses": 1,
+      "last_episode": 24
+    },
+    "来ました": {
+      "kana": "きました",
+      "en": "came",
+      "role": "verb",
+      "first_episode": 24,
+      "uses": 1,
+      "last_episode": 24
     }
   },
   "patterns_covered": [

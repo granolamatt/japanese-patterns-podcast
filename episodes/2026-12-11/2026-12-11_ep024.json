@@ -1,0 +1,1651 @@
+{
+  "title_en": "Whose Umbrella Is That? (Review)",
+  "title_jp": "だれの かさですか",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "どこ",
+          "kana": "どこ",
+          "en": "where",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, where is your umbrella?",
+      "literal": "Ken 'S umbrella TOPIC where is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "location marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ありました",
+          "kana": "ありました",
+          "en": "there was",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yesterday, my umbrella was here at this café.",
+      "literal": "yesterday , this café AT umbrella SUBJECT there-was"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "あれ",
+          "kana": "あれ",
+          "en": "that (over there)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is that one over there your umbrella?",
+      "literal": "that-over-there TOPIC Ken 'S umbrella is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あれ",
+          "kana": "あれ",
+          "en": "that (over there)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "じゃないです",
+          "kana": "じゃないです",
+          "en": "is not",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, that's not my umbrella.",
+      "literal": "no , that-over-there TOPIC I 'S umbrella is-not"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "これ",
+          "kana": "これ",
+          "en": "this (one)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, is this your umbrella?",
+      "literal": "well-then , this TOPIC Ken 'S umbrella is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ありがとうございます",
+          "kana": "ありがとうございます",
+          "en": "thank you",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, this umbrella is mine. Thank you!",
+      "literal": "yes , this umbrella TOPIC I 'S umbrella is . thank-you"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "あれ",
+          "kana": "あれ",
+          "en": "that (over there)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "だれ",
+          "kana": "だれ",
+          "en": "who",
+          "role": "question-word"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Whose umbrella is that one over there?",
+      "literal": "that-over-there TOPIC who 'S umbrella is QUESTION"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "あれ",
+          "kana": "あれ",
+          "en": "that (over there)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "せんせい",
+          "kana": "せんせい",
+          "en": "teacher",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "せんせい",
+          "kana": "せんせい",
+          "en": "teacher",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also (replaces は)",
+          "role": "particle"
+        },
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "location marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "います",
+          "kana": "います",
+          "en": "is (living beings)",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "That's the teacher's umbrella. The teacher is at this café too.",
+      "literal": "that-over-there TOPIC teacher 'S umbrella is . teacher ALSO this café AT is-there"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "おいしい",
+          "kana": "おいしい",
+          "en": "delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also (replaces は)",
+          "role": "particle"
+        },
+        {
+          "jp": "おいしい",
+          "kana": "おいしい",
+          "en": "delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This cake is delicious. Is your coffee delicious too, Yuki?",
+      "literal": "this cake TOPIC delicious is . Yuki 'S coffee ALSO delicious is QUESTION"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also (replaces は)",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "おいしい",
+          "kana": "おいしい",
+          "en": "delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, my coffee is very delicious too.",
+      "literal": "yes , I 'S coffee ALSO very delicious is"
+    }
+  ],
+  "explanation": {
+    "summary": "There's no new grammar today. This episode combines three patterns you already know in the same short sentences. First, a question word (どこ, だれ, なん) goes in the exact spot where the answer will go, so a question and its answer have the same shape. Second, これ／あれ stand alone as 'this one / that one', while この has to sit right in front of a noun (この かさ, この カフェ). Third, も takes the place of は to say 'also', and it attaches to the end of the whole topic, even a long one like けんの コーヒー.",
+    "structure_notes": [
+      "Question = answer shape: けんの かさは どこですか。 → けんの かさは ここです。 Only the どこ slot changes. You don't move any words around to make a question.",
+      "だれ can go before の just like a name: あれは だれの かさですか。 → あれは せんせいの かさです。 だれ fills the same slot as せんせい.",
+      "これ vs この: これは けんの かさですか (これ is the whole topic, followed directly by は). この かさは 私の かさです (この can't stand alone; it needs a noun after it).",
+      "も replaces は and never sits next to it: せんせいは… → せんせいも… Don't say せんせいはも.",
+      "With a long topic, も comes at the very end of the whole chunk: ゆきの コーヒー + も. The の phrase stays together, and も closes it off."
+    ],
+    "connects_to": "These are the same building blocks from earlier episodes: は…です, か for questions, and の linking nouns. Today you're just stacking them. For example, あれは だれの かさですか uses あれ, は, a question word, の, です, and か all in one line."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ここ",
+          "kana": "ここ",
+          "en": "here",
+          "role": "pronoun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken's umbrella is here.",
+      "swap": "question word: どこ → ここ (the answer goes in the same slot)"
+    },
+    {
+      "words": [
+        {
+          "jp": "せんせい",
+          "kana": "せんせい",
+          "en": "teacher",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "だれ",
+          "kana": "だれ",
+          "en": "who",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Who is the teacher?",
+      "swap": "topic: けんの かさ → せんせい; question word: どこ → だれ"
+    },
+    {
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "おいしい",
+          "kana": "おいしい",
+          "en": "delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This cake is delicious.",
+      "swap": "noun after この: かさ → ケーキ"
+    },
+    {
+      "words": [
+        {
+          "jp": "その",
+          "kana": "その",
+          "en": "that (+ noun, near you)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also (replaces は)",
+          "role": "particle"
+        },
+        {
+          "jp": "おいしい",
+          "kana": "おいしい",
+          "en": "delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "That cake is delicious too.",
+      "swap": "この → その; は → も"
+    },
+    {
+      "words": [
+        {
+          "jp": "これ",
+          "kana": "これ",
+          "en": "this (one)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This is Yuki's umbrella.",
+      "swap": "この かさ → これ (alone, no noun after it)"
+    }
+  ],
+  "story": {
+    "speaker": "B",
+    "title_jp": "私の かさ",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "きのう",
+            "kana": "きのう",
+            "en": "yesterday",
+            "role": "noun"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "この",
+            "kana": "この",
+            "en": "this (+ noun)",
+            "role": "pronoun"
+          },
+          {
+            "jp": "カフェ",
+            "kana": "カフェ",
+            "en": "café",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker (to)",
+            "role": "particle"
+          },
+          {
+            "jp": "行きました",
+            "kana": "いきました",
+            "en": "went",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Yesterday, I went to this café."
+      },
+      {
+        "words": [
+          {
+            "jp": "コーヒー",
+            "kana": "コーヒー",
+            "en": "coffee",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "のみました",
+            "kana": "のみました",
+            "en": "drank",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I drank coffee."
+      },
+      {
+        "words": [
+          {
+            "jp": "ケーキ",
+            "kana": "ケーキ",
+            "en": "cake",
+            "role": "noun"
+          },
+          {
+            "jp": "も",
+            "kana": "も",
+            "en": "also (replaces を)",
+            "role": "particle"
+          },
+          {
+            "jp": "たべました",
+            "kana": "たべました",
+            "en": "ate",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I ate cake too."
+      },
+      {
+        "words": [
+          {
+            "jp": "今日",
+            "kana": "きょう",
+            "en": "today",
+            "role": "noun"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "'s (links nouns)",
+            "role": "particle"
+          },
+          {
+            "jp": "かさ",
+            "kana": "かさ",
+            "en": "umbrella",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "subject marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ありません",
+            "kana": "ありません",
+            "en": "there isn't",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Today, I don't have my umbrella."
+      },
+      {
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "'s (links nouns)",
+            "role": "particle"
+          },
+          {
+            "jp": "かさ",
+            "kana": "かさ",
+            "en": "umbrella",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "どこ",
+            "kana": "どこ",
+            "en": "where",
+            "role": "question-word"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "か",
+            "kana": "か",
+            "en": "question marker",
+            "role": "particle"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Where is my umbrella?"
+      },
+      {
+        "words": [
+          {
+            "jp": "この",
+            "kana": "この",
+            "en": "this (+ noun)",
+            "role": "pronoun"
+          },
+          {
+            "jp": "カフェ",
+            "kana": "カフェ",
+            "en": "café",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "location marker (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "かさ",
+            "kana": "かさ",
+            "en": "umbrella",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "subject marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ありました",
+            "kana": "ありました",
+            "en": "there was",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "There was an umbrella at this café."
+      },
+      {
+        "words": [
+          {
+            "jp": "これ",
+            "kana": "これ",
+            "en": "this (one)",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "'s (links nouns)",
+            "role": "particle"
+          },
+          {
+            "jp": "かさ",
+            "kana": "かさ",
+            "en": "umbrella",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "This is my umbrella."
+      },
+      {
+        "words": [
+          {
+            "jp": "今日",
+            "kana": "きょう",
+            "en": "today",
+            "role": "noun"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki",
+            "role": "noun"
+          },
+          {
+            "jp": "も",
+            "kana": "も",
+            "en": "also (replaces は)",
+            "role": "particle"
+          },
+          {
+            "jp": "この",
+            "kana": "この",
+            "en": "this (+ noun)",
+            "role": "pronoun"
+          },
+          {
+            "jp": "カフェ",
+            "kana": "カフェ",
+            "en": "café",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker (to)",
+            "role": "particle"
+          },
+          {
+            "jp": "来ました",
+            "kana": "きました",
+            "en": "came",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Today, Yuki came to this café too."
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "ここ",
+      "kana": "ここ",
+      "en": "here"
+    },
+    {
+      "jp": "その",
+      "kana": "その",
+      "en": "that (+ noun, near you)"
+    }
+  ],
+  "practice_sentences": [
+    {
+      "jp": "この ケーキは おいしいです。",
+      "en": "This cake is delicious."
+    },
+    {
+      "jp": "その ケーキも おいしいです。",
+      "en": "That cake is delicious too."
+    },
+    {
+      "jp": "けんの かさは どこですか。",
+      "en": "Where is Ken's umbrella?"
+    },
+    {
+      "jp": "せんせいは だれですか。",
+      "en": "Who is the teacher?"
+    },
+    {
+      "jp": "けんの コーヒーも おいしいですか。",
+      "en": "Is Ken's coffee delicious too?"
+    },
+    {
+      "jp": "いいえ、わたしは ケーキじゃないです。",
+      "en": "No, I'm not having cake."
+    }
+  ],
+  "format": {
+    "english": "breakdown",
+    "teacher": false
+  },
+  "narration": {
+    "pattern_romaji": "(kono) A wa / mo B desu (ka)",
+    "pattern_jp": "（この）A は／も B です（か）",
+    "pattern_english": "(This) A is / A is also B (?)",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "The topic: これ／あれ on their own, or この／あの + a noun (このかさ), or a long topic like けんのコーヒー. Follow it with は for the plain topic or も for 'also'."
+      },
+      {
+        "slot": "B",
+        "fits": "The answer: a noun (かさ, せんせいのかさ), an adjective (おいしい), or a question word placed right where the answer will go (どこ, だれの, なん)."
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Welcome back! Today is a review day, so there's no new grammar. We're putting together three patterns you already know, and using them in the same short sentences.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "The skeleton is the one you know best: {AはBです}. A is B. Add {か} on the end and it becomes a question: is A B?",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here's piece one. A question word sits exactly where the answer will go. So {どこ}, meaning where, goes in the B slot, and the answer goes in that same slot later.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build one. Start with umbrella: {かさ}. Make it Ken's umbrella: {けんのかさ}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Put {は} after it, and the whole thing becomes the topic. Then put where in the B slot, and finish with {ですか}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "けんのかさはどこですか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Ken, where is your umbrella? In English, where jumps to the front. In Japanese it stays in the answer's spot, near the end.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Piece two. {これ} means this one, and it stands alone. {この} also means this, but it always needs a noun right after it.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "これはけんのかさですか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Is this one your umbrella? Here {これ} is the whole topic. Now Ken answers using {この} with a noun after it.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "このかさは私のかさです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "This umbrella is mine. Notice {このかさ}, this umbrella. The word {この} never stands alone.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Piece three. To say also, swap {は} for {も}. It goes at the end of the whole topic, however long the topic is.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Start with coffee, {コーヒー}. Make it Yuki's coffee, {ゆきのコーヒー}. Add also: {ゆきのコーヒーも}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ゆきのコーヒーもおいしいですか。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Is your coffee delicious too, Yuki? The word {も} sits after the whole phrase, Yuki's coffee, not after Yuki.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now a swap. Same skeleton, but with whose, {だれの}, in the answer slot.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あれはだれのかさですか。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Whose umbrella is that one over there? And the answer has the same shape. Just replace whose with the teacher's.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あれはせんせいのかさです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "That's the teacher's umbrella. You change one piece and keep everything else.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Two common mistakes. First, never use {この} on its own. If no noun follows, use {これ}. Second, {も} replaces {は}, so you never say both together.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "These pieces fit with the other patterns you know too. The teacher is here too: {せんせいもいます}. My coffee is very delicious too: {私のコーヒーもとてもおいしいです}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now let's hear Yuki and Ken use all three together.",
+        "speaker": "A",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "かさ",
+            "romaji": "kasa",
+            "en": "umbrella"
+          },
+          {
+            "jp": "けんのかさ",
+            "romaji": "Ken no kasa",
+            "en": "Ken's umbrella"
+          },
+          {
+            "jp": "けんのかさは",
+            "romaji": "Ken no kasa wa",
+            "en": "As for Ken's umbrella..."
+          },
+          {
+            "jp": "けんのかさはどこですか。",
+            "romaji": "Ken no kasa wa doko desu ka.",
+            "en": "Where is Ken's umbrella?"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "これはけんのかさですか。",
+            "romaji": "Kore wa Ken no kasa desu ka.",
+            "en": "Is this one Ken's umbrella?"
+          },
+          {
+            "jp": "このかさ",
+            "romaji": "kono kasa",
+            "en": "this umbrella"
+          },
+          {
+            "jp": "このかさは私のかさです。",
+            "romaji": "Kono kasa wa watashi no kasa desu.",
+            "en": "This umbrella is mine."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "コーヒー",
+            "romaji": "koohii",
+            "en": "coffee"
+          },
+          {
+            "jp": "ゆきのコーヒー",
+            "romaji": "Yuki no koohii",
+            "en": "Yuki's coffee"
+          },
+          {
+            "jp": "ゆきのコーヒーも",
+            "romaji": "Yuki no koohii mo",
+            "en": "Yuki's coffee, too..."
+          },
+          {
+            "jp": "ゆきのコーヒーもおいしいですか。",
+            "romaji": "Yuki no koohii mo oishii desu ka.",
+            "en": "Is Yuki's coffee delicious too?"
+          }
+        ]
+      }
+    ],
+    "tip": "この always needs a noun right after it (このかさ). If there's no noun, use これ. And も replaces は, so never say はも. Put も after the whole topic: けんのコーヒーも.",
+    "real_world": {
+      "style": "TV weather report",
+      "sentence_jp": "このあとは、おおさかもあめです。",
+      "sentence_en": "Later on, it will rain in Osaka too.",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "At the end of a TV weather report, the presenter often says something like this.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "このあとは、おおさかもあめです。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Let's take it apart.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "このあとは",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Here's the word {この} with a noun right after it. The noun is new: {あと}, meaning after. Together they mean after this, or later on. With {は}, that time becomes the topic.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "おおさかも",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Osaka also. Here {も} means Osaka too, not just the cities mentioned before.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "あめです",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "The second new word is {あめ}, meaning rain. It fills the B slot, and {です} comes last, as always.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "このあとは、おおさかもあめです。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Later on, it will rain in Osaka too. On the news, listen for {このあと}. Presenters say it all the time to mean coming up next.",
+          "speaker": "A",
+          "speed": "teaching"
+        }
+      ]
+    }
+  }
+}
