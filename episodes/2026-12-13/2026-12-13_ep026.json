@@ -1,0 +1,1540 @@
+{
+  "title_en": "Review: A Busy Morning",
+  "title_jp": "いそがしい あさ",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "おはようございます",
+          "kana": "おはようございます",
+          "en": "good morning",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "links nouns ('s)",
+          "role": "particle"
+        },
+        {
+          "jp": "あさ",
+          "kana": "あさ",
+          "en": "morning",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いそがしかった",
+          "kana": "いそがしかった",
+          "en": "was busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Good morning. Were you busy this morning?",
+      "literal": "Good morning. Today 'S morning TOPIC was-busy (polite) QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "いそがしかった",
+          "kana": "いそがしかった",
+          "en": "was busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yeah, I was very busy.",
+      "literal": "Yeah, very was-busy (polite)"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "何時",
+          "kana": "なんじ",
+          "en": "what time",
+          "role": "question-word"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "おきました",
+          "kana": "おきました",
+          "en": "got up",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "What time did you get up?",
+      "literal": "What-time AT got-up QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "おきました",
+          "kana": "おきました",
+          "en": "got up",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "くじ",
+          "kana": "くじ",
+          "en": "nine o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ありました",
+          "kana": "ありました",
+          "en": "there was / had",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I got up at eight. I had work at nine.",
+      "literal": "Eight-o'clock AT got-up. Nine-o'clock AT work SUBJECT there-was"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "あさごはん",
+          "kana": "あさごはん",
+          "en": "breakfast",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべました",
+          "kana": "たべました",
+          "en": "ate",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Did you eat breakfast?",
+      "literal": "Breakfast OBJECT ate QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "たべませんでした",
+          "kana": "たべませんでした",
+          "en": "didn't eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also / either",
+          "role": "particle"
+        },
+        {
+          "jp": "のみませんでした",
+          "kana": "のみませんでした",
+          "en": "didn't drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, I didn't. I didn't drink coffee either.",
+      "literal": "No, didn't-eat. Coffee ALSO didn't-drink"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "おきました",
+          "kana": "おきました",
+          "en": "got up",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "あさごはん",
+          "kana": "あさごはん",
+          "en": "breakfast",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべました",
+          "kana": "たべました",
+          "en": "ate",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I got up at seven. I ate breakfast at home.",
+      "literal": "I TOPIC seven-o'clock AT got-up. Home AT breakfast OBJECT ate"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "あさごはん",
+          "kana": "あさごはん",
+          "en": "breakfast",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "なん",
+          "kana": "なん",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "What was breakfast?",
+      "literal": "Breakfast TOPIC what was QUESTION"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "おにぎり",
+          "kana": "おにぎり",
+          "en": "rice ball",
+          "role": "noun"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "おいしかった",
+          "kana": "おいしかった",
+          "en": "was delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It was rice balls. They were very good.",
+      "literal": "Rice-ball was. Very was-delicious (polite)"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "おきます",
+          "kana": "おきます",
+          "en": "get up / will get up",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, tomorrow I'll get up at seven too.",
+      "literal": "Well then, tomorrow, I ALSO seven-o'clock AT get-up"
+    }
+  ],
+  "explanation": {
+    "summary": "Today you combine three things you already know to tell a small story about the past. First say what happened: the time comes early, marked with に, and the verb comes last, as in しちじに おきました, 'seven o'clock at got-up'. Then say how it was, using a past adjective such as おいしかったです, or a past noun such as おにぎりでした. In every case the past tense shows up at the very end of the sentence, so listen to the ending to know whether something happened, didn't happen, or was a certain way.",
+    "structure_notes": [
+      "A common order for an action is: [topic] は + [time] に + [place] で + [thing] を + [past verb]. You can leave out any slot that is already clear, but the verb stays at the end.",
+      "に sits right after a clock time: はちじに means 'at eight'. Words like きょう, きのう and あした take no に, so one sentence can have あした without に and しちじ with に.",
+      "Verbs show the past in their ending: たべました is 'ate' and たべませんでした is 'didn't eat'. Adding か after either one makes a question, and nothing else moves.",
+      "い-adjectives change themselves: いそがしい becomes いそがしかった, and です stays the same after it. Don't say いそがしいでした.",
+      "Nouns and な-adjectives don't change. Instead, です becomes でした: おにぎりでした, しずかでした."
+    ],
+    "connects_to": "These are the same sentence frames you learned for the present, such as パンを たべます and コーヒーは おいしいです, with only the ending changed. The particles は, を, に, で and も do exactly the same jobs in the past."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみました",
+          "kana": "のみました",
+          "en": "drank",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "おいしかった",
+          "kana": "おいしかった",
+          "en": "was delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drank coffee at seven. It was delicious.",
+      "swap": "base sentence"
+    },
+    {
+      "words": [
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみました",
+          "kana": "のみました",
+          "en": "drank",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "おいしかった",
+          "kana": "おいしかった",
+          "en": "was delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drank coffee at eight. It was delicious.",
+      "swap": "time: しちじ → はちじ"
+    },
+    {
+      "words": [
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみました",
+          "kana": "のみました",
+          "en": "drank",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "おいしかった",
+          "kana": "おいしかった",
+          "en": "was delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drank tea at eight. It was delicious.",
+      "swap": "noun: コーヒー → おちゃ"
+    },
+    {
+      "words": [
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみました",
+          "kana": "のみました",
+          "en": "drank",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "あつかった",
+          "kana": "あつかった",
+          "en": "was hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I drank tea at eight. It was hot.",
+      "swap": "adjective: おいしかった → あつかった"
+    }
+  ],
+  "story": {
+    "speaker": "B",
+    "title_jp": "だいがくの あさ",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "むかし",
+            "kana": "むかし",
+            "en": "long ago / before",
+            "role": "noun"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "学生",
+            "kana": "がくせい",
+            "en": "student",
+            "role": "noun"
+          },
+          {
+            "jp": "でした",
+            "kana": "でした",
+            "en": "was (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "A long time ago, I was a student."
+      },
+      {
+        "words": [
+          {
+            "jp": "あさ",
+            "kana": "あさ",
+            "en": "morning",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "いそがしかった",
+            "kana": "いそがしかった",
+            "en": "was busy",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Mornings were very busy."
+      },
+      {
+        "words": [
+          {
+            "jp": "まいあさ",
+            "kana": "まいあさ",
+            "en": "every morning",
+            "role": "noun"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "しちじ",
+            "kana": "しちじ",
+            "en": "seven o'clock",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "time marker (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "おきました",
+            "kana": "おきました",
+            "en": "got up",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Every morning, I got up at seven."
+      },
+      {
+        "words": [
+          {
+            "jp": "うち",
+            "kana": "うち",
+            "en": "home",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "place of action (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "あさごはん",
+            "kana": "あさごはん",
+            "en": "breakfast",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "たべませんでした",
+            "kana": "たべませんでした",
+            "en": "didn't eat",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I didn't eat breakfast at home."
+      },
+      {
+        "words": [
+          {
+            "jp": "コンビニ",
+            "kana": "コンビニ",
+            "en": "convenience store",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "place of action (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "パン",
+            "kana": "パン",
+            "en": "bread",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "かいました",
+            "kana": "かいました",
+            "en": "bought",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I bought bread at the convenience store."
+      },
+      {
+        "words": [
+          {
+            "jp": "はちじ",
+            "kana": "はちじ",
+            "en": "eight o'clock",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "time marker (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "だいがく",
+            "kana": "だいがく",
+            "en": "university",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker (to)",
+            "role": "particle"
+          },
+          {
+            "jp": "行きました",
+            "kana": "いきました",
+            "en": "went",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "At eight, I went to the university."
+      },
+      {
+        "words": [
+          {
+            "jp": "だいがく",
+            "kana": "だいがく",
+            "en": "university",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "むずかしかった",
+            "kana": "むずかしかった",
+            "en": "was difficult",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "University was difficult."
+      },
+      {
+        "words": [
+          {
+            "jp": "ともだち",
+            "kana": "ともだち",
+            "en": "friend",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "たのしかった",
+            "kana": "たのしかった",
+            "en": "was fun",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "My friends were a lot of fun."
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "おきます",
+      "kana": "おきます",
+      "en": "get up, wake up (past: おきました)"
+    },
+    {
+      "jp": "まいあさ",
+      "kana": "まいあさ",
+      "en": "every morning (no に needed)"
+    }
+  ],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": false
+  },
+  "narration": {
+    "pattern_romaji": "A ni B o V-mashita. C wa D-katta desu / N deshita.",
+    "pattern_jp": "AにBをV-ました。CはD-かったです／Nでした。",
+    "pattern_english": "At A, (I) did V to B. C was D / C was N.",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "a time: seven o'clock, eight o'clock, Saturday (words like yesterday and this morning need no に)"
+      },
+      {
+        "slot": "B",
+        "fits": "the thing the action is done to: breakfast, coffee, a newspaper (leave this slot out with verbs like 'get up')"
+      },
+      {
+        "slot": "V",
+        "fits": "an action verb with a past ending: ました for did, ませんでした for didn't"
+      },
+      {
+        "slot": "C",
+        "fits": "the topic you are describing: breakfast, this morning, the movie (often dropped when it is obvious)"
+      },
+      {
+        "slot": "D",
+        "fits": "an い-adjective with its final い swapped for かった: おいしかった, いそがしかった"
+      },
+      {
+        "slot": "N",
+        "fits": "a noun or a な-adjective, followed by でした: おにぎりでした, しずかでした"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Today is a review episode, and you're going to tell a small story about the past. It takes two sentences. First, what happened: at this time, I did this. Second, how it was: it was good, or it was rice balls.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here is the first half, what happened.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "しちじに おきました。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I got up at seven. Piece by piece, that's: seven o'clock, at, got up. The time comes early, {に} comes right after it, and the verb comes last.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now the second half, how it was.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "おいしかったです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "It was delicious. The describing word itself changes: {おいしい} becomes {おいしかった}. Then {です} stays the same.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "If you're naming a thing instead, the noun stays the same and {です} becomes {でした}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "おにぎりでした。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "It was rice balls. So English tells you about the past in the middle of the sentence, with got, ate or was. Japanese saves it for the very end.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build a story. Start with a time: seven o'clock.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "しちじ",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Add {に}, and you have: at seven o'clock.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "しちじに",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Next, what you ate. Breakfast, marked with {を}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "しちじに あさごはんを",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "At seven, breakfast... and we're still waiting for the verb. Finish with: ate.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "しちじに あさごはんを たべました。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I ate breakfast at seven. Now, how was it? Start with the topic: as for breakfast.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あさごはんは",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Then finish with: was delicious.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あさごはんは おいしかったです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Breakfast was delicious. To make it very delicious, slip {とても} in front of the describing word.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あさごはんは とても おいしかったです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Breakfast was very delicious. That's a complete little story: what happened, then how it was.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now keep the skeleton and swap the words. Ken got up at eight, and Ken's morning was not so relaxed.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "はちじに おきました。とても いそがしかったです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I got up at eight. I was very busy. New words, same two endings.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "And what if something didn't happen? Only the ending changes.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あさごはんを たべませんでした。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I didn't eat breakfast. Until you hear {ませんでした}, you don't know whether Ken ate or not. So wait for the ending.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here's a common mistake. Learners take {おいしい} and simply add {でした}. Don't. Words like {おいしい} carry the past inside themselves, so it's always {おいしかったです}. Save {でした} for nouns, and for words like {しずか}, meaning quiet.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Your earlier patterns still snap right on. Add {か} to the end, and the story becomes a question.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "なんじに おきましたか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "What time did you get up? The question word sits exactly where the answer will go. And {も} still means also, or either when the sentence is negative.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "コーヒーも のみませんでした。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I didn't drink coffee either. As you listen, catch each ending: did, didn't, or was. Now let's hear Yuki and Ken use it.",
+        "speaker": "A",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "しちじ",
+            "romaji": "shichiji",
+            "en": "seven o'clock"
+          },
+          {
+            "jp": "しちじに",
+            "romaji": "shichiji ni",
+            "en": "at seven o'clock"
+          },
+          {
+            "jp": "しちじに あさごはんを",
+            "romaji": "shichiji ni asagohan o",
+            "en": "at seven, breakfast (object)..."
+          },
+          {
+            "jp": "しちじに あさごはんを たべました。",
+            "romaji": "Shichiji ni asagohan o tabemashita.",
+            "en": "I ate breakfast at seven."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "あさごはんは",
+            "romaji": "asagohan wa",
+            "en": "as for breakfast"
+          },
+          {
+            "jp": "あさごはんは おいしかったです。",
+            "romaji": "Asagohan wa oishikatta desu.",
+            "en": "Breakfast was delicious."
+          },
+          {
+            "jp": "あさごはんは とても おいしかったです。",
+            "romaji": "Asagohan wa totemo oishikatta desu.",
+            "en": "Breakfast was very delicious."
+          }
+        ]
+      }
+    ],
+    "tip": "Don't add でした to an い-adjective. おいしい carries the past inside itself: おいしかったです, never おいしいでした. Save でした for nouns and な-adjectives, as in おにぎりでした and しずかでした.",
+    "real_world": {
+      "style": "radio news line",
+      "sentence_jp": "けさ 7じに じしんが ありました。",
+      "sentence_en": "There was an earthquake at seven o'clock this morning.",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "On a Japanese radio news bulletin, you might hear a short line like this.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "けさ 7じに じしんが ありました。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "It means: there was an earthquake at seven o'clock this morning. Let's take it apart.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "けさ",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "This is a new word. It means this morning, and it's the news-style way to say it. Like yesterday and tomorrow, it needs no {に}.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "7じに",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "At seven o'clock. That's your time slot, early in the sentence and marked with {に}.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "じしんが",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "The second new word: {じしん} means earthquake. The {が} marks it as the thing that there was.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "ありました。",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "There was. It's {あります} with the past ending, in the verb slot, right at the end. Ken uses the same verb to say there was work at nine. Here's the whole line again.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "けさ 7じに じしんが ありました。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "In real broadcasts, catch the time before {に} near the start, then wait for {ました} at the end: that tells you it already happened.",
+          "speaker": "A",
+          "speed": "teaching"
+        }
+      ]
+    }
+  }
+}
