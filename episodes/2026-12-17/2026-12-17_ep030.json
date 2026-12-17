@@ -1,0 +1,1712 @@
+{
+  "title_en": "Review: What Did You Buy Yesterday?",
+  "title_jp": "コンビニで きのうの はなし",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "こんにちは",
+          "kana": "こんにちは",
+          "en": "hello",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きました",
+          "kana": "いきました",
+          "en": "went",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, hi. Did you go to the convenience store yesterday?",
+      "literal": "Ken, hello. yesterday convenience-store TO went QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "行きませんでした",
+          "kana": "いきませんでした",
+          "en": "didn't go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ともだち",
+          "kana": "ともだち",
+          "en": "friend",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "with (a person)",
+          "role": "particle"
+        },
+        {
+          "jp": "スーパー",
+          "kana": "スーパー",
+          "en": "supermarket",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きました",
+          "kana": "いきました",
+          "en": "went",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, I didn't. I went to the supermarket with a friend.",
+      "literal": "no, didn't-go. friend WITH supermarket TO went."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "スーパー",
+          "kana": "スーパー",
+          "en": "supermarket",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいました",
+          "kana": "かいました",
+          "en": "bought",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh really? What did you buy at the supermarket?",
+      "literal": "oh-really. supermarket AT what OBJECT bought QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "パン",
+          "kana": "パン",
+          "en": "bread",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "and (between nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "たまご",
+          "kana": "たまご",
+          "en": "eggs",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいました",
+          "kana": "かいました",
+          "en": "bought",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "やすかった",
+          "kana": "やすかった",
+          "en": "was cheap",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I bought bread and eggs. They were really cheap.",
+      "literal": "bread AND eggs OBJECT bought. very was-cheap (polite)."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work",
+          "role": "noun"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ここ",
+          "kana": "ここ",
+          "en": "here",
+          "role": "pronoun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "おにぎり",
+          "kana": "おにぎり",
+          "en": "rice ball",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "and (between nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいました",
+          "kana": "かいました",
+          "en": "bought",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I had work yesterday. I bought a rice ball and tea here.",
+      "literal": "I TOPIC yesterday work was. here AT rice-ball AND tea OBJECT bought."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "おにぎり",
+          "kana": "おにぎり",
+          "en": "rice ball",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "おいしかった",
+          "kana": "おいしかった",
+          "en": "was delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Was the rice ball good?",
+      "literal": "rice-ball TOPIC was-delicious (polite) QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "おいしかった",
+          "kana": "おいしかった",
+          "en": "was delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "つめたかった",
+          "kana": "つめたかった",
+          "en": "was cold",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, it was really good. The tea was nice and cold, too.",
+      "literal": "yes, very was-delicious (polite). tea ALSO was-cold (polite)."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "おにぎり",
+          "kana": "おにぎり",
+          "en": "rice ball",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいます",
+          "kana": "かいます",
+          "en": "buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいます",
+          "kana": "かいます",
+          "en": "buy",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, I'll buy a rice ball today too. What are you buying, Yuki?",
+      "literal": "well-then, today TOPIC I ALSO rice-ball OBJECT buy. Yuki TOPIC what OBJECT buy QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいます",
+          "kana": "かいます",
+          "en": "buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker (contrast)",
+          "role": "particle"
+        },
+        {
+          "jp": "かいません",
+          "kana": "かいません",
+          "en": "don't buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I'm buying coffee. No cake for me.",
+      "literal": "I TOPIC coffee OBJECT buy. cake TOPIC don't-buy."
+    }
+  ],
+  "explanation": {
+    "summary": "This review episode puts three patterns together: と (\"and\" / \"with\"), past-tense adjectives and nouns (〜かったです / でした), and past-tense verbs (〜ました / 〜ませんでした). The sentence order stays the same as always: the verb or description comes last, and particles come right AFTER the word they mark. To talk about yesterday, the only thing that changes is the ending. Verbs switch from ます to ました, い-adjectives switch from い to かったです, and nouns switch from です to でした. と is a link you can drop in anywhere: between two nouns it means \"and\", and after a person it means \"with\".",
+    "structure_notes": [
+      "Two ways to use と: [Noun] と [Noun] を かいました = bought A and B (it joins items into one object slot). [Person] と [Place] に 行きました = went somewhere WITH a person (it marks who you were with).",
+      "Past verbs: only the end changes. かいます → かいました (bought), 行きません → 行きませんでした (didn't go). Everything before the verb stays the same.",
+      "Past い-adjectives: drop the い and add かったです. おいしい → おいしかったです, やすい → やすかったです. です stays at the end and does not change.",
+      "Past nouns: swap です for でした. しごと です → しごと でした (it was a work day). な-adjectives work the same way: ひま でした.",
+      "A common pair: first say what you did (verb past), then how it was (adjective past). パン と たまご を かいました。やすかったです。"
+    ],
+    "connects_to": "You already know the basic sentence frames: [Place] に 行きます, [Place] で [Object] を [Verb], and [Topic] は [adj] です. This episode keeps those exact frames, adds と to fill a slot with two things or a companion, and switches the ending to past tense."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "ともだち",
+          "kana": "ともだち",
+          "en": "friend",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "with (a person)",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みました",
+          "kana": "みました",
+          "en": "watched",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "たのしかった",
+          "kana": "たのしかった",
+          "en": "was fun",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I watched a movie with a friend. It was fun.",
+      "swap": "base pattern: [Person] と [Object] を V-ました。[adj]かったです。"
+    },
+    {
+      "words": [
+        {
+          "jp": "いもうと",
+          "kana": "いもうと",
+          "en": "younger sister",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "with (a person)",
+          "role": "particle"
+        },
+        {
+          "jp": "ふく",
+          "kana": "ふく",
+          "en": "clothes",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいました",
+          "kana": "かいました",
+          "en": "bought",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "やすかった",
+          "kana": "やすかった",
+          "en": "was cheap",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I bought clothes with my younger sister. They were cheap.",
+      "swap": "person: ともだち → いもうと; verb: みました → かいました; adjective: たのしかった → やすかった"
+    },
+    {
+      "words": [
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "and (between nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいました",
+          "kana": "かいました",
+          "en": "bought",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "たかかった",
+          "kana": "たかかった",
+          "en": "was expensive",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I bought coffee and cake. It was expensive.",
+      "swap": "と use: with a person → and between nouns (コーヒー と ケーキ); adjective: やすかった → たかかった"
+    },
+    {
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "やすみ",
+          "kana": "やすみ",
+          "en": "day off",
+          "role": "noun"
+        },
+        {
+          "jp": "でした",
+          "kana": "でした",
+          "en": "was",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きませんでした",
+          "kana": "いきませんでした",
+          "en": "didn't go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yesterday was my day off. I didn't go to the convenience store.",
+      "swap": "adjective past → noun past (やすみ でした); verb: positive → negative past (行きませんでした)"
+    },
+    {
+      "words": [
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s / of",
+          "role": "particle"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "むずかしかった",
+          "kana": "むずかしかった",
+          "en": "was difficult",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yesterday's work was difficult.",
+      "swap": "topic: きのう → きのう の しごと; predicate: やすみ でした → むずかしかったです"
+    }
+  ],
+  "story": {
+    "speaker": "B",
+    "title_jp": "けん の きのう",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "きのう",
+            "kana": "きのう",
+            "en": "yesterday",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "しごと",
+            "kana": "しごと",
+            "en": "work",
+            "role": "noun"
+          },
+          {
+            "jp": "でした",
+            "kana": "でした",
+            "en": "was",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Yesterday I had work."
+      },
+      {
+        "words": [
+          {
+            "jp": "しごと",
+            "kana": "しごと",
+            "en": "work",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "むずかしかった",
+            "kana": "むずかしかった",
+            "en": "was difficult",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Work was very difficult."
+      },
+      {
+        "words": [
+          {
+            "jp": "はちじ",
+            "kana": "はちじ",
+            "en": "eight o'clock",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "time marker (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "コンビニ",
+            "kana": "コンビニ",
+            "en": "convenience store",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker (to)",
+            "role": "particle"
+          },
+          {
+            "jp": "行きました",
+            "kana": "いきました",
+            "en": "went",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "At eight o'clock I went to the convenience store."
+      },
+      {
+        "words": [
+          {
+            "jp": "おにぎり",
+            "kana": "おにぎり",
+            "en": "rice ball",
+            "role": "noun"
+          },
+          {
+            "jp": "と",
+            "kana": "と",
+            "en": "and (between nouns)",
+            "role": "particle"
+          },
+          {
+            "jp": "おちゃ",
+            "kana": "おちゃ",
+            "en": "tea",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "かいました",
+            "kana": "かいました",
+            "en": "bought",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I bought a rice ball and tea."
+      },
+      {
+        "words": [
+          {
+            "jp": "ケーキ",
+            "kana": "ケーキ",
+            "en": "cake",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker (contrast)",
+            "role": "particle"
+          },
+          {
+            "jp": "かいませんでした",
+            "kana": "かいませんでした",
+            "en": "didn't buy",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I didn't buy cake."
+      },
+      {
+        "words": [
+          {
+            "jp": "うち",
+            "kana": "うち",
+            "en": "home",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "place of action (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "ねこ",
+            "kana": "ねこ",
+            "en": "cat",
+            "role": "noun"
+          },
+          {
+            "jp": "と",
+            "kana": "と",
+            "en": "with",
+            "role": "particle"
+          },
+          {
+            "jp": "ばんごはん",
+            "kana": "ばんごはん",
+            "en": "dinner",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "たべました",
+            "kana": "たべました",
+            "en": "ate",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "At home I ate dinner with my cat."
+      },
+      {
+        "words": [
+          {
+            "jp": "おにぎり",
+            "kana": "おにぎり",
+            "en": "rice ball",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "おいしかった",
+            "kana": "おいしかった",
+            "en": "was delicious",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "The rice ball was delicious."
+      },
+      {
+        "words": [
+          {
+            "jp": "えいが",
+            "kana": "えいが",
+            "en": "movie",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker (contrast)",
+            "role": "particle"
+          },
+          {
+            "jp": "みませんでした",
+            "kana": "みませんでした",
+            "en": "didn't watch",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I didn't watch a movie."
+      }
+    ]
+  },
+  "new_vocab": [],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": false
+  },
+  "narration": {
+    "pattern_romaji": "A to B o V-mashita. C-katta desu.",
+    "pattern_jp": "AとBをVました。Cかったです。",
+    "pattern_english": "I V-ed A and B. It was C.",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "a noun: a thing (pan, onigiri) or a person (tomodachi). After a person, to means 'with'."
+      },
+      {
+        "slot": "B",
+        "fits": "a second noun joined to A by to ('and'), or a place followed by ni / de"
+      },
+      {
+        "slot": "V",
+        "fits": "a verb in polite past: -mashita (did) or -masen deshita (didn't), e.g. kaimashita, ikimashita"
+      },
+      {
+        "slot": "C",
+        "fits": "an i-adjective with the final i dropped (yasu-, oishi-, tsumeta-) + katta desu; or a noun / na-adjective + deshita (shigoto deshita, shizuka deshita)"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Welcome back! Today is a review episode. We're snapping three patterns together into one sentence. Here's today's formula."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "AとBをVました。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "That means: I did V to A and B. Then we add how it was."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Cかったです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "That means: it was C. So the whole idea is: yesterday I did something with A and B, and it was C."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's walk through the slots. A and B are nouns, like bread and eggs. The little word {と} sits between them and means 'and'."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "After a person, {と} means 'with'. So {ともだちと} means 'with a friend'."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Next comes a particle like {を} to mark the object, and the verb comes last, as always. In English the verb comes early. In Japanese, it waits until the very end."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "To talk about the past, only the ending changes. Verbs switch {ます} to {ました}. The negative {ません} becomes {ませんでした}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "With {い} adjectives, drop the final {い} and add {かったです}. So {やすい}, cheap, becomes {やすかったです}, was cheap. And nouns switch {です} to {でした}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with bread."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "パン"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Add {と} and eggs."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "パンとたまご"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Bread and eggs. Now add {を} to mark them as the thing you bought."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "パンとたまごを"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Finish with the past-tense verb for 'bought'."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "パンとたまごをかいました。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I bought bread and eggs."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now {と} as 'with'. Start with friend."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ともだち"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Add {と}: with a friend."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ともだちと"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Add the place, and {に} for the destination: to the supermarket."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ともだちとスーパーに"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "And finish with 'went'."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ともだちとスーパーに行きました。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I went to the supermarket with a friend."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a description. Start with the adjective for cheap."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "やすい"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "For the past, drop the {い} and add {かったです}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "やすかったです"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It was cheap. Put {とても} in front for 'very'."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "とてもやすかったです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It was very cheap."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a swap: same skeleton, new words."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "おにぎりとおちゃをかいました。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I bought a rice ball and tea. And here's a noun, with {です} swapped for {でした}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "私はきのうしごとでした。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I had work yesterday. Word for word: as for me, yesterday was work."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A common mistake is putting {でした} after an {い} adjective. 'Was delicious' is not {おいしいでした}. It's {おいしかったです}."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Memory trick: {い} adjectives carry their own past tense, the {かった} part, and {です} just adds politeness. Nouns and {な} adjectives can't do that, so they borrow {でした}, as in {しずかでした}, it was quiet."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Everything you already know still works: {で} for where it happens, {に} for where you go, {は} for the topic, {も} for 'also'. Only the ending moves into the past."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "スーパーで何をかいましたか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "What did you buy at the supermarket? There's a place with {で}, a question word right where the answer goes, and {か} at the end. All old pieces, with a past-tense ending."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "パン",
+            "romaji": "pan",
+            "en": "bread"
+          },
+          {
+            "jp": "パンとたまご",
+            "romaji": "pan to tamago",
+            "en": "bread and eggs"
+          },
+          {
+            "jp": "パンとたまごを",
+            "romaji": "pan to tamago o",
+            "en": "bread and eggs (as the object)"
+          },
+          {
+            "jp": "パンとたまごをかいました。",
+            "romaji": "Pan to tamago o kaimashita.",
+            "en": "I bought bread and eggs."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "ともだち",
+            "romaji": "tomodachi",
+            "en": "friend"
+          },
+          {
+            "jp": "ともだちと",
+            "romaji": "tomodachi to",
+            "en": "with a friend"
+          },
+          {
+            "jp": "ともだちとスーパーに",
+            "romaji": "tomodachi to suupaa ni",
+            "en": "to the supermarket with a friend"
+          },
+          {
+            "jp": "ともだちとスーパーに行きました。",
+            "romaji": "Tomodachi to suupaa ni ikimashita.",
+            "en": "I went to the supermarket with a friend."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "やすい",
+            "romaji": "yasui",
+            "en": "cheap"
+          },
+          {
+            "jp": "やすかったです",
+            "romaji": "yasukatta desu",
+            "en": "it was cheap"
+          },
+          {
+            "jp": "とてもやすかったです。",
+            "romaji": "Totemo yasukatta desu.",
+            "en": "It was very cheap."
+          }
+        ]
+      }
+    ],
+    "tip": "Don't put deshita after an i-adjective. 'Was delicious' is oishikatta desu, not oishii deshita. I-adjectives carry their own past tense (-katta), and desu only adds politeness. Nouns and na-adjectives can't do that, so they use deshita: shigoto deshita, shizuka deshita.",
+    "real_world": {
+      "style": "TV weather report (looking back at yesterday)",
+      "sentence_jp": "きのう、とうきょうとおおさかはあめでした。",
+      "sentence_en": "Yesterday, it rained in Tokyo and Osaka.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "On a TV weather report that looks back at yesterday, you might hear this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "きのう、とうきょうとおおさかはあめでした。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's break it down."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "きのう"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "{きのう} means yesterday. Like {きょう}, it doesn't need {に}. It sets the time, which tells you a past ending is coming."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "とうきょうとおおさかは"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Tokyo and Osaka. {と} joins the two cities, and {は} makes them the topic."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "あめでした"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Here's one new word: {あめ} means rain. It's a noun, so its past is {でした}. 'Was rain' means it rained."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "きのう、とうきょうとおおさかはあめでした。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Yesterday, it rained in Tokyo and Osaka. In real broadcasts, listen for {でした} and {かったです} at the end of a sentence. They tell you the speaker is talking about the past."
+        }
+      ]
+    }
+  }
+}
