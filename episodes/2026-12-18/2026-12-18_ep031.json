@@ -1,0 +1,1913 @@
+{
+  "title_en": "What Does Your Family Like?",
+  "title_jp": "かぞくの 好きな もの",
+  "lines": [
+    {
+      "speaker": "A",
+      "en": "Ken, what does your mother like?",
+      "literal": "Ken, mother TOPIC what SUBJECT liked is QUESTION?",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "おかあさん",
+          "kana": "おかあさん",
+          "en": "mother",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "en": "My mother really likes cooking.",
+      "literal": "I OF mother TOPIC cooking SUBJECT very liked is.",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s / of",
+          "role": "particle"
+        },
+        {
+          "jp": "おかあさん",
+          "kana": "おかあさん",
+          "en": "mother",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "りょうり",
+          "kana": "りょうり",
+          "en": "cooking",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "en": "Really? Does your father like cooking too?",
+      "literal": "Really? Father ALSO cooking SUBJECT liked is QUESTION?",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "おとうさん",
+          "kana": "おとうさん",
+          "en": "father",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "りょうり",
+          "kana": "りょうり",
+          "en": "cooking",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "en": "No, my father doesn't really like cooking. He likes movies.",
+      "literal": "No, father TOPIC cooking SUBJECT not-very liked is-not. Movie SUBJECT liked is.",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "おとうさん",
+          "kana": "おとうさん",
+          "en": "father",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "りょうり",
+          "kana": "りょうり",
+          "en": "cooking",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very",
+          "role": "adverb"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "じゃないです",
+          "kana": "じゃないです",
+          "en": "is not",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "en": "My older brother dislikes movies. He doesn't go to the movie theater.",
+      "literal": "I OF older-brother TOPIC movie SUBJECT disliked is. Movie-theater TO don't-go.",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s / of",
+          "role": "particle"
+        },
+        {
+          "jp": "あに",
+          "kana": "あに",
+          "en": "older brother",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing disliked",
+          "role": "particle"
+        },
+        {
+          "jp": "きらい",
+          "kana": "きらい",
+          "en": "disliked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "えいがかん",
+          "kana": "えいがかん",
+          "en": "movie theater",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker",
+          "role": "particle"
+        },
+        {
+          "jp": "行きません",
+          "kana": "いきません",
+          "en": "don't go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "en": "Really? Does your family like fish?",
+      "literal": "Really? Yuki OF family TOPIC fish SUBJECT liked is QUESTION?",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s / of",
+          "role": "particle"
+        },
+        {
+          "jp": "かぞく",
+          "kana": "かぞく",
+          "en": "family",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "さかな",
+          "kana": "さかな",
+          "en": "fish",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "en": "Yes, I like fish. Yesterday I ate fish at home. It was delicious.",
+      "literal": "Yes, I TOPIC fish SUBJECT liked is. Yesterday home AT fish OBJECT ate. Was-delicious.",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "さかな",
+          "kana": "さかな",
+          "en": "fish",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "en": "yesterday",
+          "role": "noun"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action",
+          "role": "particle"
+        },
+        {
+          "jp": "さかな",
+          "kana": "さかな",
+          "en": "fish",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべました",
+          "kana": "たべました",
+          "en": "ate",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "おいしかったです",
+          "kana": "おいしかったです",
+          "en": "was delicious",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "en": "I dislike fish. I like meat.",
+      "literal": "I TOPIC fish SUBJECT disliked is. Meat SUBJECT liked is.",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "さかな",
+          "kana": "さかな",
+          "en": "fish",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing disliked",
+          "role": "particle"
+        },
+        {
+          "jp": "きらい",
+          "kana": "きらい",
+          "en": "disliked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "en": "Well then, tomorrow let's eat dinner together at my house. There's meat too.",
+      "literal": "Well-then, tomorrow I OF home AT together dinner OBJECT eat. Meat ALSO there-is.",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "'s / of",
+          "role": "particle"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "en": "home",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action",
+          "role": "particle"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "ばんごはん",
+          "kana": "ばんごはん",
+          "en": "dinner",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべます",
+          "kana": "たべます",
+          "en": "eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "en": "Thank you! I'll go at seven o'clock.",
+      "literal": "Thank-you! Seven-o'clock AT go.",
+      "words": [
+        {
+          "jp": "ありがとうございます",
+          "kana": "ありがとうございます",
+          "en": "thank you",
+          "role": "expression"
+        },
+        {
+          "jp": "！",
+          "kana": "！",
+          "en": "!",
+          "role": "punct"
+        },
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "summary": "To say someone likes something, Japanese uses the frame [Person] は [Thing] が 好きです. The person goes in the は slot (the topic: 'as for this person...'), the thing they like goes in the が slot, and 好きです closes the sentence. 好き is a な-adjective that means 'liked' or 'pleasing', so the sentence is literally 'As for me, sushi is liked.' That's why the thing you like takes が and not を: it isn't the object of an action. For dislikes, put きらい where 好き goes: [Person] は [Thing] が きらいです.",
+    "structure_notes": [
+      "Slot order: [Person] は → [Thing] が → 好き／きらい → です. The verb-like part comes last, like every Japanese sentence you've seen so far.",
+      "が marks the thing liked or disliked. Don't use を here. 好き is an adjective, not an action verb.",
+      "好き and きらい are な-adjectives, so the negative works the usual way: 好きじゃないです = don't like. Add あまり for 'don't really like': あまり 好きじゃないです.",
+      "To ask what someone likes, put 何 in the thing slot: おかあさんは 何が 好きですか。 Then answer by swapping 何 for the real thing.",
+      "You can leave out the は part when it's obvious who you mean: にくが 好きです。 = (I) like meat."
+    ],
+    "connects_to": "This is the same な-adjective + です pattern as しずかです or きれいです. The only new piece is the が slot in front, telling you WHAT is liked. You saw が before with あります／います, where it marks the thing that exists. Here it marks the thing being liked."
+  },
+  "examples": [
+    {
+      "en": "I like cats.",
+      "swap": "noun: すし → ねこ",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ねこ",
+          "kana": "ねこ",
+          "en": "cat",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "en": "My younger sister likes cake.",
+      "swap": "topic: 私 → いもうと; noun: ねこ → ケーキ",
+      "words": [
+        {
+          "jp": "いもうと",
+          "kana": "いもうと",
+          "en": "younger sister",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "en": "My older brother dislikes coffee.",
+      "swap": "adjective: 好き → きらい",
+      "words": [
+        {
+          "jp": "あに",
+          "kana": "あに",
+          "en": "older brother",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing disliked",
+          "role": "particle"
+        },
+        {
+          "jp": "きらい",
+          "kana": "きらい",
+          "en": "disliked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "en": "My father doesn't really like vegetables.",
+      "swap": "ending: 好きです → あまり 好きじゃないです",
+      "words": [
+        {
+          "jp": "おとうさん",
+          "kana": "おとうさん",
+          "en": "father",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "やさい",
+          "kana": "やさい",
+          "en": "vegetables",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very",
+          "role": "adverb"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "じゃないです",
+          "kana": "じゃないです",
+          "en": "is not",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    },
+    {
+      "en": "What does your mother like?",
+      "swap": "noun → question word 何",
+      "words": [
+        {
+          "jp": "おかあさん",
+          "kana": "おかあさん",
+          "en": "mother",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "speaker": "A",
+    "title_jp": "私の かぞく",
+    "sentences": [
+      {
+        "en": "My mother likes cooking.",
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "'s / of",
+            "role": "particle"
+          },
+          {
+            "jp": "おかあさん",
+            "kana": "おかあさん",
+            "en": "mother",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "りょうり",
+            "kana": "りょうり",
+            "en": "cooking",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing liked",
+            "role": "particle"
+          },
+          {
+            "jp": "好き",
+            "kana": "すき",
+            "en": "liked",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "My mother's cooking is very delicious.",
+        "words": [
+          {
+            "jp": "おかあさん",
+            "kana": "おかあさん",
+            "en": "mother",
+            "role": "noun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "'s / of",
+            "role": "particle"
+          },
+          {
+            "jp": "りょうり",
+            "kana": "りょうり",
+            "en": "cooking",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "おいしい",
+            "kana": "おいしい",
+            "en": "delicious",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "My father likes dogs.",
+        "words": [
+          {
+            "jp": "おとうさん",
+            "kana": "おとうさん",
+            "en": "father",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "いぬ",
+            "kana": "いぬ",
+            "en": "dog",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing liked",
+            "role": "particle"
+          },
+          {
+            "jp": "好き",
+            "kana": "すき",
+            "en": "liked",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "My older brother is very busy. He comes home on Sundays.",
+        "words": [
+          {
+            "jp": "あに",
+            "kana": "あに",
+            "en": "older brother",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "いそがしい",
+            "kana": "いそがしい",
+            "en": "busy",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          },
+          {
+            "jp": "にちようび",
+            "kana": "にちようび",
+            "en": "Sunday",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "time marker",
+            "role": "particle"
+          },
+          {
+            "jp": "うち",
+            "kana": "うち",
+            "en": "home",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker",
+            "role": "particle"
+          },
+          {
+            "jp": "帰ります",
+            "kana": "かえります",
+            "en": "returns home",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "My younger sister dislikes fish.",
+        "words": [
+          {
+            "jp": "いもうと",
+            "kana": "いもうと",
+            "en": "younger sister",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "さかな",
+            "kana": "さかな",
+            "en": "fish",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing disliked",
+            "role": "particle"
+          },
+          {
+            "jp": "きらい",
+            "kana": "きらい",
+            "en": "disliked",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "I like cooking too.",
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "も",
+            "kana": "も",
+            "en": "also",
+            "role": "particle"
+          },
+          {
+            "jp": "りょうり",
+            "kana": "りょうり",
+            "en": "cooking",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing liked",
+            "role": "particle"
+          },
+          {
+            "jp": "好き",
+            "kana": "すき",
+            "en": "liked",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "But cooking is very difficult!",
+        "words": [
+          {
+            "jp": "りょうり",
+            "kana": "りょうり",
+            "en": "cooking",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "むずかしい",
+            "kana": "むずかしい",
+            "en": "difficult",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "好き",
+      "kana": "すき",
+      "en": "liked / to like (な-adjective)"
+    },
+    {
+      "jp": "きらい",
+      "kana": "きらい",
+      "en": "disliked / to dislike (な-adjective)"
+    },
+    {
+      "jp": "あに",
+      "kana": "あに",
+      "en": "(my) older brother"
+    },
+    {
+      "jp": "さかな",
+      "kana": "さかな",
+      "en": "fish"
+    }
+  ],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": true
+  },
+  "narration": {
+    "pattern_romaji": "A wa B ga suki desu / kirai desu",
+    "pattern_jp": "AはBが好きです／きらいです",
+    "pattern_english": "A likes B / A dislikes B",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "The topic: the person who likes or dislikes something (私, おかあさん, あに, ゆき). Marked with は (or も for 'too'). Often dropped when obvious."
+      },
+      {
+        "slot": "B",
+        "fits": "The thing liked or disliked: a food, drink, activity, hobby, or person (さかな, にく, えいが, りょうり, コーヒー). Marked with が. A question word like 何 can go here too."
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Welcome back! Today we learn to say what you like and what you don't. Here's the pattern: {AはBが好きです}. It means: A likes B.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "For dislikes, just swap the ending: {AはBがきらいです}. It means: A dislikes B.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's walk through the slots. A is the topic, the person doing the liking, marked with {は}, just like you already know. B is the thing they like: a food, a hobby, an activity.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here's the new part. B gets the little word {が}, not {を}. Then at the very end comes {好きです} for like, or {きらいです} for dislike.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Notice the order. English says: I like fish. Japanese says: as for me, fish, liked. The liking comes last.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build one. Start with the thing: fish.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "さかな",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Add {が} to mark it as the thing liked.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "さかなが",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now add the ending.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "さかなが好きです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "That already means: I like fish. Japanese often drops the topic when it's obvious. But let's add it: {私は}, as for me.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "私はさかなが好きです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I like fish. Yuki says exactly that in today's dialogue.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Next, a dislike. Start with movies.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "えいが",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Add {が}. You'll hear the same sound twice: the word itself ends that way, and then comes the particle.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "えいがが",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Finish with dislike.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "えいががきらいです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now add the topic: my older brother, {あに}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あにはえいががきらいです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "My older brother dislikes movies.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now a question. Put the question word {何} right where the answer would go: in slot B.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "何が",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "What, as the thing liked. Add the ending, plus {か} for a question.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "何が好きですか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "What do you like? Now add the topic: mother.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "おかあさんは何が好きですか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "What does your mother like?",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now a swap. Same skeleton, new words. Ken says:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "私はにくが好きです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I like meat. One more:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "私はコーヒーがきらいです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I dislike coffee. Same frame every time: topic, {は}, thing, {が}, then like or dislike.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "The most common mistake is using {を}, because in English, like is a verb that takes an object. But {好き} isn't a verb. It's a {な}-adjective, a description. Think of it as: as for me, fish is likeable. That's why it takes {が}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "And because it's a {な}-adjective, you already know the negative: {好きじゃないです}, don't like.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "おとうさんはりょうりがあまり好きじゃないです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "My father doesn't really like cooking. That's {あまり} with a negative: not very. And {とても} works too:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "私のおかあさんはりょうりがとても好きです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "My mother really likes cooking. Tip: {きらいです} sounds strong, so people often soften it to {あまり好きじゃないです}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "This snaps right onto what you know. Swap {は} for {も} to say too:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "おとうさんもりょうりが好きですか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Does your father like cooking too? And {が} is the same particle you met in {があります}, there is. Same job: it points at the thing.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now let's hear Yuki and Ken use it.",
+        "speaker": "A",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "さかな",
+            "romaji": "sakana",
+            "en": "fish"
+          },
+          {
+            "jp": "さかなが",
+            "romaji": "sakana ga",
+            "en": "fish (as the thing liked)"
+          },
+          {
+            "jp": "さかなが好きです。",
+            "romaji": "sakana ga suki desu.",
+            "en": "(I) like fish."
+          },
+          {
+            "jp": "私はさかなが好きです。",
+            "romaji": "watashi wa sakana ga suki desu.",
+            "en": "I like fish."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "えいが",
+            "romaji": "eiga",
+            "en": "movies"
+          },
+          {
+            "jp": "えいがが",
+            "romaji": "eiga ga",
+            "en": "movies (as the thing disliked)"
+          },
+          {
+            "jp": "えいががきらいです。",
+            "romaji": "eiga ga kirai desu.",
+            "en": "(He) dislikes movies."
+          },
+          {
+            "jp": "あにはえいががきらいです。",
+            "romaji": "ani wa eiga ga kirai desu.",
+            "en": "My older brother dislikes movies."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "何が",
+            "romaji": "nani ga",
+            "en": "what (as the thing liked)"
+          },
+          {
+            "jp": "何が好きですか。",
+            "romaji": "nani ga suki desu ka.",
+            "en": "What do (you) like?"
+          },
+          {
+            "jp": "おかあさんは何が好きですか。",
+            "romaji": "okaasan wa nani ga suki desu ka.",
+            "en": "What does (your) mother like?"
+          }
+        ]
+      }
+    ],
+    "tip": "Don't say さかなを好きです. 好き is not a verb, it's a な-adjective (\"likeable\"), so the thing liked takes が. Think \"As for me, fish is likeable.\" Since it's a な-adjective, the negative is 好きじゃないです, and the softer, more polite way to say you dislike something is あまり好きじゃないです instead of the blunt きらいです.",
+    "real_world": {
+      "style": "TV news segment about a survey",
+      "sentence_jp": "日本の子どもは、カレーがとても好きです。",
+      "sentence_en": "Japanese children really like curry.",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "Now, real Japanese. In a TV news segment about a survey, you might hear the presenter say:",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "日本の子どもは、カレーがとても好きです。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Let's break it down.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "日本の子どもは",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Japan's children. {子ども} is a new word: children. {の} links Japan and children, and {は} marks the topic. This is slot A, the people who do the liking.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "カレーが",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Curry, marked with {が}. {カレー} is the English word curry, borrowed and said the Japanese way. This is slot B, the thing liked.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "とても好きです。",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Really like. {とても} adds very, and the liking comes last, just like always.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Once more, at full speed: Japanese children really like curry.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "日本の子どもは、カレーがとても好きです。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "In real broadcasts, listen for {が好き} near the end of a sentence. Whatever comes just before {が} is the thing people like.",
+          "speaker": "A",
+          "speed": "teaching"
+        }
+      ]
+    }
+  }
+}
