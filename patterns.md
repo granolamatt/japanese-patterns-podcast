@@ -25,8 +25,9 @@
 | 21 | Aかったです／Bでした | A-katta desu / B deshita | **It was A / It was B** | きのうはあつかったです。 — It was hot yesterday. |
 | 28 | AとB ／ [ひと]と V-ます | A to B / [Person] to V-masu | **A and B / I do V with [Person]** | 私(わたし)はともだちとえいがをみました。 — I watched a movie with a friend. |
 | 31 | AはBが好きです／きらいです | A wa B ga suki desu / kirai desu | **A likes B / A dislikes B** | 私(わたし)はねこが好(す)きです。 — I like cats. |
+| 37 | いっしょに Vませんか。／ Vましょう。 | issho ni V-masen ka. / V-mashou. | **Won't you V with me? / Let's V.** | いっしょにおちゃをのみませんか。 — Would you like to have some tea together? |
 
-# Roadmap: 23 of 800 patterns
+# Roadmap: 24 of 800 patterns
 
 
 ## N5
@@ -54,7 +55,7 @@
 - [x] 21. 〜かったです／〜でした · [i-adj stem]-katta desu / [na-adj/Noun] deshita = It was [adj] / It was [Noun]
 - [x] 22. 〜と · [Noun] to [Noun] / [Person] to [Verb]-masu = A and B / I [Verb] with [Person]
 - [x] 23. 〜が 好きです · [Topic] wa [Thing] ga suki desu / kirai desu = [Topic] likes / dislikes [Thing]
-- [ ] 24. V-ませんか／V-ましょう · issho ni [Verb]-masen ka / [Verb]-mashou = Won't you [Verb] with me? / Let's [Verb]
+- [x] 24. V-ませんか／V-ましょう · issho ni [Verb]-masen ka / [Verb]-mashou = Won't you [Verb] with me? / Let's [Verb]
 - [ ] 25. V-たいです · [Object] o/ga [Verb stem]-tai desu = I want to [Verb] [Object]
 - [ ] 26. 〜が ほしいです · [Thing] ga hoshii desu = I want [Thing]
 - [ ] 27. 〜から · [Reason] kara, [Result] = Because [Reason], [Result]

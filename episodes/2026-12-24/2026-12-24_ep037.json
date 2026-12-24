@@ -1,0 +1,1605 @@
+{
+  "title_en": "Won't You Watch a Movie With Me?",
+  "title_jp": "いっしょに 行きませんか",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Mr./Ms.",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "しゅうまつ",
+          "kana": "しゅうまつ",
+          "en": "weekend",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "ひま",
+          "kana": "ひま",
+          "en": "free (not busy)",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "？",
+          "kana": "？",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, are you free this weekend?",
+      "literal": "Ken Mr., weekend TOPIC free is QUESTION?"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "どようび",
+          "kana": "どようび",
+          "en": "Saturday",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いそがしくないです",
+          "kana": "いそがしくないです",
+          "en": "am not busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yeah, I'm not busy on Saturday.",
+      "literal": "yeah, Saturday TOPIC not-busy-am."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みません",
+          "kana": "みません",
+          "en": "not watch",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "？",
+          "kana": "？",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, would you like to watch a movie together?",
+      "literal": "well then, together movie OBJECT not-watch QUESTION?"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いい",
+          "kana": "いい",
+          "en": "good",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "ね",
+          "kana": "ね",
+          "en": "isn't it (agreement)",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "どこ",
+          "kana": "どこ",
+          "en": "where",
+          "role": "question-word"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action",
+          "role": "particle"
+        },
+        {
+          "jp": "みます",
+          "kana": "みます",
+          "en": "watch",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "？",
+          "kana": "？",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Sounds good. Where should we watch it?",
+      "literal": "good is NE. where AT watch QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of / 's",
+          "role": "particle"
+        },
+        {
+          "jp": "えいがかん",
+          "kana": "えいがかん",
+          "en": "movie theater",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action",
+          "role": "particle"
+        },
+        {
+          "jp": "みましょう",
+          "kana": "みましょう",
+          "en": "let's watch",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Let's watch it at the movie theater by the station.",
+      "literal": "station OF movie-theater AT let's-watch."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "ひるごはん",
+          "kana": "ひるごはん",
+          "en": "lunch",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "たべません",
+          "kana": "たべません",
+          "en": "not eat",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "？",
+          "kana": "？",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Then how about having lunch together too?",
+      "literal": "well then, lunch ALSO together not-eat QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いい",
+          "kana": "いい",
+          "en": "good",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "ね",
+          "kana": "ね",
+          "en": "isn't it (agreement)",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "location marker",
+          "role": "particle"
+        },
+        {
+          "jp": "しずかな",
+          "kana": "しずかな",
+          "en": "quiet",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Good idea. There's a quiet café at the station.",
+      "literal": "good is NE. station AT quiet café SUBJECT there-is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "その",
+          "kana": "その",
+          "en": "that",
+          "role": "pronoun"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たかい",
+          "kana": "たかい",
+          "en": "expensive",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "？",
+          "kana": "？",
+          "en": "?",
+          "role": "punct"
+        }
+      ],
+      "en": "Is that café expensive?",
+      "literal": "that café TOPIC expensive is QUESTION?"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "たかくないです",
+          "kana": "たかくないです",
+          "en": "is not expensive",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "くじ",
+          "kana": "くじ",
+          "en": "nine o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker",
+          "role": "particle"
+        },
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action",
+          "role": "particle"
+        },
+        {
+          "jp": "あいましょう",
+          "kana": "あいましょう",
+          "en": "let's meet",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, it's not expensive. So, let's meet at the station at nine.",
+      "literal": "no, not-expensive-is. well then, nine-o'clock AT station AT let's-meet."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "くじ",
+          "kana": "くじ",
+          "en": "nine o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker",
+          "role": "particle"
+        },
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker",
+          "role": "particle"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Okay, I'll go to the station at nine.",
+      "literal": "yes, nine-o'clock AT station TO go."
+    }
+  ],
+  "explanation": {
+    "summary": "To invite someone, take the polite negative verb you already know (みません, たべません, 行きません) and add the question marker か: みませんか literally means 'won't you watch?', and it works as a soft, polite 'would you like to watch?'. To suggest something, or to say yes to an invitation, change -ます to -ましょう: みましょう = 'let's watch'. The rest of the sentence stays the same: the object goes before を, the place before で or に, and the verb always comes last. いっしょに ('together') usually goes near the front, before the object.",
+    "structure_notes": [
+      "Invitation: いっしょに + [Object] を + [Verb-stem]ません + か。 → えいが を みませんか。 = 'Won't you watch a movie (with me)?'",
+      "Suggestion: [Object] を + [Verb-stem]ましょう。 → えいがかん で みましょう。 = 'Let's watch it at the theater.' -ましょう simply replaces -ます.",
+      "Only the ending of the verb changes. Particles stay the same: time に, place で, destination に, object を, all before the verb.",
+      "ませんか is the polite way to invite someone, because it leaves them room to say no. ましょう is for when you're both already on board, and it's a common way to accept: 'Yes, let's!'",
+      "Natural flow: A invites with 〜ませんか → B says いいですね ('sounds good') → someone fixes the details with 〜ましょう."
+    ],
+    "connects_to": "〜ませんか is built from two pieces you already know: the polite negative V-ません plus the question marker か from 〜ですか. The places and times inside the invitation use the same に, で and を slots from the 〜に 行きます and 〜で V-ます episodes."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみません",
+          "kana": "のみません",
+          "en": "not drink",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Would you like to have some tea together?",
+      "swap": "base: object おちゃ + verb のみませんか"
+    },
+    {
+      "words": [
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "のみません",
+          "kana": "のみません",
+          "en": "not drink",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Would you like to have some coffee together?",
+      "swap": "noun: おちゃ → コーヒー"
+    },
+    {
+      "words": [
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker",
+          "role": "particle"
+        },
+        {
+          "jp": "行きません",
+          "kana": "いきません",
+          "en": "not go",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Would you like to go to a café together?",
+      "swap": "verb phrase: コーヒー を のみません → カフェ に 行きません"
+    },
+    {
+      "words": [
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべましょう",
+          "kana": "たべましょう",
+          "en": "let's eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Let's eat cake together.",
+      "swap": "ending: 〜ませんか → 〜ましょう (invitation → suggestion)"
+    },
+    {
+      "words": [
+        {
+          "jp": "どようび",
+          "kana": "どようび",
+          "en": "Saturday",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "うみ",
+          "kana": "うみ",
+          "en": "beach",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker",
+          "role": "particle"
+        },
+        {
+          "jp": "行きましょう",
+          "kana": "いきましょう",
+          "en": "let's go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Let's go to the beach together on Saturday.",
+      "swap": "added time slot: どようび に, at the front"
+    }
+  ],
+  "story": {
+    "speaker": "A",
+    "title_jp": "どようび の よてい",
+    "sentences": [
+      {
+        "en": "Hi Ken, it's Yuki.",
+        "words": [
+          {
+            "jp": "けん",
+            "kana": "けん",
+            "en": "Ken",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "Mr./Ms.",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "こんにちは",
+            "kana": "こんにちは",
+            "en": "hello",
+            "role": "expression"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          },
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "am",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "Yesterday was very busy.",
+        "words": [
+          {
+            "jp": "きのう",
+            "kana": "きのう",
+            "en": "yesterday",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "いそがしかったです",
+            "kana": "いそがしかったです",
+            "en": "was busy",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "But I'm free on Saturday.",
+        "words": [
+          {
+            "jp": "どようび",
+            "kana": "どようび",
+            "en": "Saturday",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ひま",
+            "kana": "ひま",
+            "en": "free",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "am",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "Would you like to go to the beach together?",
+        "words": [
+          {
+            "jp": "いっしょに",
+            "kana": "いっしょに",
+            "en": "together",
+            "role": "adverb"
+          },
+          {
+            "jp": "うみ",
+            "kana": "うみ",
+            "en": "beach",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker",
+            "role": "particle"
+          },
+          {
+            "jp": "行きません",
+            "kana": "いきません",
+            "en": "not go",
+            "role": "verb"
+          },
+          {
+            "jp": "か",
+            "kana": "か",
+            "en": "question marker",
+            "role": "particle"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "There's a pretty restaurant at the beach.",
+        "words": [
+          {
+            "jp": "うみ",
+            "kana": "うみ",
+            "en": "beach",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "location marker",
+            "role": "particle"
+          },
+          {
+            "jp": "きれいな",
+            "kana": "きれいな",
+            "en": "pretty",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "みせ",
+            "kana": "みせ",
+            "en": "restaurant",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "subject marker",
+            "role": "particle"
+          },
+          {
+            "jp": "あります",
+            "kana": "あります",
+            "en": "there is",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "Let's have lunch at that restaurant.",
+        "words": [
+          {
+            "jp": "その",
+            "kana": "その",
+            "en": "that",
+            "role": "pronoun"
+          },
+          {
+            "jp": "みせ",
+            "kana": "みせ",
+            "en": "restaurant",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "place of action",
+            "role": "particle"
+          },
+          {
+            "jp": "ひるごはん",
+            "kana": "ひるごはん",
+            "en": "lunch",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "たべましょう",
+            "kana": "たべましょう",
+            "en": "let's eat",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "The fish is really delicious.",
+        "words": [
+          {
+            "jp": "さかな",
+            "kana": "さかな",
+            "en": "fish",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "おいしい",
+            "kana": "おいしい",
+            "en": "delicious",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      },
+      {
+        "en": "So, let's meet at the station on Saturday morning.",
+        "words": [
+          {
+            "jp": "じゃあ",
+            "kana": "じゃあ",
+            "en": "well then",
+            "role": "expression"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "どようび",
+            "kana": "どようび",
+            "en": "Saturday",
+            "role": "noun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "of / 's",
+            "role": "particle"
+          },
+          {
+            "jp": "あさ",
+            "kana": "あさ",
+            "en": "morning",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "time marker",
+            "role": "particle"
+          },
+          {
+            "jp": "えき",
+            "kana": "えき",
+            "en": "station",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "place of action",
+            "role": "particle"
+          },
+          {
+            "jp": "あいましょう",
+            "kana": "あいましょう",
+            "en": "let's meet",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ]
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "ひるごはん",
+      "kana": "ひるごはん",
+      "en": "lunch"
+    },
+    {
+      "jp": "いい",
+      "kana": "いい",
+      "en": "good (いいですね = sounds good)"
+    },
+    {
+      "jp": "あいます",
+      "kana": "あいます",
+      "en": "meet (あいましょう = let's meet)"
+    },
+    {
+      "jp": "みましょう",
+      "kana": "みましょう",
+      "en": "let's watch"
+    },
+    {
+      "jp": "たべましょう",
+      "kana": "たべましょう",
+      "en": "let's eat"
+    }
+  ],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": true
+  },
+  "narration": {
+    "pattern_romaji": "issho ni V-masen ka. / V-mashou.",
+    "pattern_jp": "いっしょに Vませんか。／ Vましょう。",
+    "pattern_english": "Won't you V with me? / Let's V.",
+    "slots": [
+      {
+        "slot": "V",
+        "fits": "Any verb in its polite form with ます taken off: み(ます) watch, たべ(ます) eat, のみ(ます) drink, あい(ます) meet, 行き(ます) go. Put ませんか on it to invite, or ましょう to suggest."
+      },
+      {
+        "slot": "Extras before V",
+        "fits": "Anything you already know can go before the verb: an object with を (えいがを), a place with で (えきで), a destination with に (えきに), a time with に (くじに), a person with と (ゆきさんと)."
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Today's pattern is how to invite someone and how to suggest something. There are two endings: {ませんか} and {ましょう}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here's the formula. {いっしょに}, then a verb ending in {ませんか}, means: won't you do it with me? A verb ending in {ましょう} means: let's do it.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "First, the word {いっしょに} means together. It goes near the start, before the verb.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now the verb. Take the polite verb you already know, like {みます}, to watch. Take off {ます}, and you're left with {み}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Add {ませんか} and you get {みませんか}: won't you watch? Add {ましょう} and you get {みましょう}: let's watch.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Like always, the verb comes last. Everything else, like what, where and when, comes before it.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build Yuki's invitation. Start with the thing: a movie, plus the object marker.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "えいがを",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "A movie, marked as the object. Now add the verb.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "えいがを みます。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I'll watch a movie. Now put together at the front.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "いっしょに えいがを みます。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "We'll watch a movie together. Now change the ending to make it an invitation.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "いっしょに えいがを みませんか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Would you like to watch a movie together?",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now one with {ましょう}. Start with the verb to eat.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "たべます。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I eat. Change the ending.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "たべましょう。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's eat. Now add lunch, with the object marker.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ひるごはんを たべましょう。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's eat lunch. And add together.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "いっしょに ひるごはんを たべましょう。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's have lunch together.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "One more, for making plans. The verb to meet, with {ましょう}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あいましょう。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's meet. Add the place with {で}: at the station.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "えきで あいましょう。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's meet at the station. Now add the time, nine o'clock, with {に}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "くじに えきで あいましょう。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's meet at the station at nine.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now a swap. Same frame, but a different drink and a different verb.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "いっしょに コーヒーを のみませんか。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Would you like to have coffee together? Just change the thing and the verb. The frame stays the same.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here's a common trap. {ませんか} has the negative ending {ません} in it, so it looks like don't you? But it's not negative. It's a polite invitation, just like won't you join me in English.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "So when someone invites you, don't answer {いいえ} to mean yes. Say {いいですね}, which means sounds good.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "And a memory trick: {ませんか} asks, so it's softer. {ましょう} decides, so it's what you say once you both agree.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "This builds on things you already know. {ません} plus the question word {か} gives you {ませんか}. And {と} with a person fits right in.",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ゆきさんと えいがを みましょう。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's watch a movie with Yuki. Now let's hear Yuki and Ken use it.",
+        "speaker": "B",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "えいがを",
+            "romaji": "eiga o",
+            "en": "a movie (object)"
+          },
+          {
+            "jp": "えいがを みます。",
+            "romaji": "eiga o mimasu.",
+            "en": "I'll watch a movie."
+          },
+          {
+            "jp": "いっしょに えいがを みます。",
+            "romaji": "issho ni eiga o mimasu.",
+            "en": "We'll watch a movie together."
+          },
+          {
+            "jp": "いっしょに えいがを みませんか。",
+            "romaji": "issho ni eiga o mimasen ka.",
+            "en": "Would you like to watch a movie together?"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "たべます。",
+            "romaji": "tabemasu.",
+            "en": "I eat."
+          },
+          {
+            "jp": "たべましょう。",
+            "romaji": "tabemashou.",
+            "en": "Let's eat."
+          },
+          {
+            "jp": "ひるごはんを たべましょう。",
+            "romaji": "hirugohan o tabemashou.",
+            "en": "Let's eat lunch."
+          },
+          {
+            "jp": "いっしょに ひるごはんを たべましょう。",
+            "romaji": "issho ni hirugohan o tabemashou.",
+            "en": "Let's have lunch together."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "あいましょう。",
+            "romaji": "aimashou.",
+            "en": "Let's meet."
+          },
+          {
+            "jp": "えきで あいましょう。",
+            "romaji": "eki de aimashou.",
+            "en": "Let's meet at the station."
+          },
+          {
+            "jp": "くじに えきで あいましょう。",
+            "romaji": "ku-ji ni eki de aimashou.",
+            "en": "Let's meet at the station at nine."
+          }
+        ]
+      }
+    ],
+    "tip": "ませんか has the negative ません inside it, but it isn't negative. It's a polite invitation, like \"Won't you join me?\" in English. Answer with いいですね (sounds good), not いいえ. Memory trick: ませんか asks, so it's softer. ましょう decides, so you use it once you both agree.",
+    "real_world": {
+      "style": "TV travel commercial",
+      "sentence_jp": "なつやすみは、いっしょに うみに 行きませんか。",
+      "sentence_en": "This summer vacation, why not go to the beach together?",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "On Japanese TV, travel commercials love this pattern. You might hear something like this.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "なつやすみは、いっしょに うみに 行きませんか。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Let's take it apart.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "なつやすみは",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "A new word: {なつやすみ} means summer vacation. It's marked as the topic with {は}: as for summer vacation.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "いっしょに うみに",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Together, then another new word: {うみ}, the sea or the beach. The {に} marks where you're going.",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "行きませんか。",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "This is the verb slot. {行きます} loses {ます} and gets {ませんか}: won't you go? The whole thing means: this summer vacation, why not go to the beach together?",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "jp",
+          "text": "なつやすみは、いっしょに うみに 行きませんか。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "In ads, on the radio and in station posters read aloud, listen for sentences that end in {ませんか} or {ましょう}. That's someone inviting you.",
+          "speaker": "A",
+          "speed": "teaching"
+        }
+      ]
+    }
+  }
+}
