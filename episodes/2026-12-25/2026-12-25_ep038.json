@@ -1,0 +1,1796 @@
+{
+  "title_en": "Lunch at Nine, Movie at Eight",
+  "title_jp": "今 何時 ですか",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Mr. (polite suffix)",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "何時",
+          "kana": "なんじ",
+          "en": "what time",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, what time is it now?",
+      "literal": "Ken-Mr., now what-time is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "くじ",
+          "kana": "くじ",
+          "en": "nine o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Ms. (polite suffix)",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "いそがしい",
+          "kana": "いそがしい",
+          "en": "busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's nine now. Are you busy today, Yuki?",
+      "literal": "now nine-o'clock is. Yuki-Ms. TOPIC today busy is QUESTION"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いそがしくない",
+          "kana": "いそがしくない",
+          "en": "not busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "ひるごはん",
+          "kana": "ひるごはん",
+          "en": "lunch",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべません",
+          "kana": "たべません",
+          "en": "don't eat",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, I'm not busy. Want to have lunch together?",
+      "literal": "no, not-busy (polite). together lunch OBJECT eat-not QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いい",
+          "kana": "いい",
+          "en": "good",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "ね",
+          "kana": "ね",
+          "en": "isn't it (agreement)",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "おにぎり",
+          "kana": "おにぎり",
+          "en": "rice balls",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "and",
+          "role": "particle"
+        },
+        {
+          "jp": "パン",
+          "kana": "パン",
+          "en": "bread",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Sounds good. I like rice balls and bread.",
+      "literal": "good is NE. I TOPIC rice-balls AND bread SUBJECT liked is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きましょう",
+          "kana": "いきましょう",
+          "en": "let's go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, let's go to the convenience store.",
+      "literal": "well-then, convenience-store TO let's-go"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "いもうと",
+          "kana": "いもうと",
+          "en": "younger sister",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "with",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みます",
+          "kana": "みます",
+          "en": "watch",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Ms. (polite suffix)",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "みません",
+          "kana": "みません",
+          "en": "don't watch",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "At eight I'm watching a movie with my little sister. Want to come watch it with us, Yuki?",
+      "literal": "eight-o'clock AT younger-sister WITH movie OBJECT watch. Yuki-Ms. ALSO together watch-not QUESTION"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movies",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "何",
+          "kana": "なん",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes! I really like movies. What kind of movie is it?",
+      "literal": "yes, I TOPIC movies SUBJECT very liked is. what OF movie is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "日本",
+          "kana": "にほん",
+          "en": "Japan",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very",
+          "role": "adverb"
+        },
+        {
+          "jp": "むずかしくない",
+          "kana": "むずかしくない",
+          "en": "not difficult",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "(polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's a Japanese movie. It's not very difficult.",
+      "literal": "Japan OF movie is. not-very difficult-not (polite)"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "あいましょう",
+          "kana": "あいましょう",
+          "en": "let's meet",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Then let's meet at the station at seven.",
+      "literal": "well-then, seven-o'clock AT station AT let's-meet"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いい",
+          "kana": "いい",
+          "en": "good",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "ね",
+          "kana": "ね",
+          "en": "isn't it (agreement)",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "of (links nouns)",
+          "role": "particle"
+        },
+        {
+          "jp": "でぐち",
+          "kana": "でぐち",
+          "en": "exit",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "あいましょう",
+          "kana": "あいましょう",
+          "en": "let's meet",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Sounds good. Let's meet at the station exit.",
+      "literal": "good is NE. station OF exit AT let's-meet"
+    }
+  ],
+  "explanation": {
+    "summary": "No new grammar today. This episode is about combining three patterns you already know inside one sentence or a short exchange. と can join two things (おにぎり と パン, 'rice balls and bread'), and that whole pair then fills the 'thing liked' slot in front of が 好きです. Or と can attach to a person (いもうと と, 'with my sister'). That person-と chunk sits before the verb, in the same area as time and place, and the sentence can still end with ませんか or ましょう. Each particle marks only the word right in front of it, so you can stack the pieces one after another and the sentence still makes sense.",
+    "structure_notes": [
+      "Noun と Noun が 好きです: the pair 'X と Y' works as ONE thing and fills the liked-thing slot. が comes after the whole pair, not after each noun: おにぎり と パン が 好きです.",
+      "Person と ... V-ます: 'with a person' is just another chunk before the verb, like time + に or place + で. Common order: time に → person と → object を → verb. Example: はちじ に いもうと と えいが を みます.",
+      "Invitation vs. suggestion: V-ませんか ('won't you…?') asks the other person. V-ましょう ('let's…') is for when you've both basically agreed. In the dialogue it goes ませんか → いいですね → ましょう.",
+      "いっしょに ('together') and Person と often appear together. いっしょに is an adverb and needs no particle. Ken says ゆきさん も いっしょに みませんか: も replaces は and means 'you too'.",
+      "The verb always comes last. Everything else (time, person, place, object) is a chunk with its own particle that points forward to that verb."
+    ],
+    "connects_to": "Time + に (しちじ に) and place + で (えき で) are the same 'chunk + particle' slots you already used with ます verbs. と and ましょう just add two more chunks before the same final verb. が 好きです builds on the は…が frame from あります/います."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "and",
+          "role": "particle"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I like coffee and cake.",
+      "swap": "nouns: おにぎり と パン → コーヒー と ケーキ"
+    },
+    {
+      "words": [
+        {
+          "jp": "いもうと",
+          "kana": "いもうと",
+          "en": "younger sister",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いぬ",
+          "kana": "いぬ",
+          "en": "dogs",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "and",
+          "role": "particle"
+        },
+        {
+          "jp": "ねこ",
+          "kana": "ねこ",
+          "en": "cats",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "My little sister likes dogs and cats.",
+      "swap": "topic: 私 → いもうと (and nouns → いぬ と ねこ)"
+    },
+    {
+      "words": [
+        {
+          "jp": "ともだち",
+          "kana": "ともだち",
+          "en": "friend",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "with",
+          "role": "particle"
+        },
+        {
+          "jp": "ひるごはん",
+          "kana": "ひるごはん",
+          "en": "lunch",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべましょう",
+          "kana": "たべましょう",
+          "en": "let's eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Let's have lunch with our friends.",
+      "swap": "いっしょに → person + と (ともだち と), ませんか → ましょう"
+    },
+    {
+      "words": [
+        {
+          "jp": "どようび",
+          "kana": "どようび",
+          "en": "Saturday",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (on)",
+          "role": "particle"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みません",
+          "kana": "みません",
+          "en": "don't watch",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Want to watch a movie together on Saturday?",
+      "swap": "time: はちじ → どようび; object/verb: ひるごはん を たべ → えいが を み"
+    },
+    {
+      "words": [
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "えいがかん",
+          "kana": "えいがかん",
+          "en": "movie theater",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "みましょう",
+          "kana": "みましょう",
+          "en": "let's watch",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Let's watch it at the movie theater at eight.",
+      "swap": "time: しちじ → はちじ; place: えき → えいがかん; verb: あいましょう → みましょう"
+    }
+  ],
+  "story": {
+    "speaker": "B",
+    "title_jp": "けん の どようび",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "今日",
+            "kana": "きょう",
+            "en": "today",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "どようび",
+            "kana": "どようび",
+            "en": "Saturday",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Today is Saturday."
+      },
+      {
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "くじ",
+            "kana": "くじ",
+            "en": "nine o'clock",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "time marker (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "おきました",
+            "kana": "おきました",
+            "en": "got up",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I got up at nine."
+      },
+      {
+        "words": [
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "Ms. (polite suffix)",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "と",
+            "kana": "と",
+            "en": "with",
+            "role": "particle"
+          },
+          {
+            "jp": "コンビニ",
+            "kana": "コンビニ",
+            "en": "convenience store",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "place of action (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "おにぎり",
+            "kana": "おにぎり",
+            "en": "rice balls",
+            "role": "noun"
+          },
+          {
+            "jp": "と",
+            "kana": "と",
+            "en": "and",
+            "role": "particle"
+          },
+          {
+            "jp": "パン",
+            "kana": "パン",
+            "en": "bread",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "かいました",
+            "kana": "かいました",
+            "en": "bought",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I bought rice balls and bread at the convenience store with Yuki."
+      },
+      {
+        "words": [
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "Ms. (polite suffix)",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "えいが",
+            "kana": "えいが",
+            "en": "movies",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing liked",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "好き",
+            "kana": "すき",
+            "en": "liked",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Yuki really likes movies."
+      },
+      {
+        "words": [
+          {
+            "jp": "はちじ",
+            "kana": "はちじ",
+            "en": "eight o'clock",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "time marker (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "いもうと",
+            "kana": "いもうと",
+            "en": "younger sister",
+            "role": "noun"
+          },
+          {
+            "jp": "と",
+            "kana": "と",
+            "en": "and",
+            "role": "particle"
+          },
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "Ms. (polite suffix)",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "と",
+            "kana": "と",
+            "en": "with",
+            "role": "particle"
+          },
+          {
+            "jp": "えいが",
+            "kana": "えいが",
+            "en": "movie",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "みます",
+            "kana": "みます",
+            "en": "watch",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "At eight I'm watching a movie with my little sister and Yuki."
+      },
+      {
+        "words": [
+          {
+            "jp": "日本",
+            "kana": "にほん",
+            "en": "Japan",
+            "role": "noun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "of (links nouns)",
+            "role": "particle"
+          },
+          {
+            "jp": "えいが",
+            "kana": "えいが",
+            "en": "movie",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "It's a Japanese movie."
+      },
+      {
+        "words": [
+          {
+            "jp": "今",
+            "kana": "いま",
+            "en": "now",
+            "role": "noun"
+          },
+          {
+            "jp": "しちじ",
+            "kana": "しちじ",
+            "en": "seven o'clock",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "It's seven now."
+      },
+      {
+        "words": [
+          {
+            "jp": "じゃあ",
+            "kana": "じゃあ",
+            "en": "well then",
+            "role": "expression"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "えき",
+            "kana": "えき",
+            "en": "station",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker (to)",
+            "role": "particle"
+          },
+          {
+            "jp": "行きましょう",
+            "kana": "いきましょう",
+            "en": "let's go",
+            "role": "verb"
+          },
+          {
+            "jp": "！",
+            "kana": "！",
+            "en": "!",
+            "role": "punct"
+          }
+        ],
+        "en": "Well then, let's go to the station!"
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "日本",
+      "kana": "にほん",
+      "en": "Japan"
+    }
+  ],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": false
+  },
+  "narration": {
+    "pattern_romaji": "A to B ga suki desu / C to (D o) V-masen ka / V-mashou",
+    "pattern_jp": "AとBが好きです ／ Cと（Dを）Vませんか・Vましょう",
+    "pattern_english": "I like A and B / Want to V (D) with C? / Let's V (D) with C",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "a thing you like: a food, an animal, a hobby (おにぎり, いぬ, えいが)"
+      },
+      {
+        "slot": "B",
+        "fits": "a second thing joined to A by と; the whole A と B pair goes in front of が"
+      },
+      {
+        "slot": "C",
+        "fits": "a person you do something with (いもうと, ともだち, けんさん); C と goes before the verb, in the same area as time and place"
+      },
+      {
+        "slot": "D",
+        "fits": "optional object marked by を (えいが, コーヒー, ひるごはん)"
+      },
+      {
+        "slot": "V",
+        "fits": "a verb stem ending in ませんか (invitation) or ましょう (let's): みませんか, たべましょう, 行きましょう"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Welcome back! Today is a review episode, so there's no new grammar. We'll take three patterns you already know and stack them inside one sentence."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's the first skeleton: {AとBが好きです}. It means: I like A and B."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "And here's the second: {CとVませんか}. It means: want to do V with C? You can also end it with {ましょう}, which means: let's."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "In the first one, {と} sits between two things and joins them, like English and. That whole pair goes in front of {が}, the slot for the thing you like, and {好きです} comes last."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "In the second one, {と} attaches to a person and means with. That person chunk sits before the verb, in the same area as time and place. The verb still comes last."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The key idea: each particle marks only the word right in front of it. So you can stack the pieces one after another, and the sentence still makes sense."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with rice balls."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "おにぎり"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now add {と} and bread."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "おにぎりとパン"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Rice balls and bread. Now that pair fills the slot for the thing you like."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "おにぎりとパンが好きです"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I like rice balls and bread. Now put the topic, me, up front."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "私はおにぎりとパンが好きです"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "As for me, I like rice balls and bread. That's Ken's line from today."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Next, start with the action: watch a movie."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "えいがをみます"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I watch a movie. Now add the person with {と}: my little sister."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "いもうととえいがをみます"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I watch a movie with my little sister. Listen for the double sound: {いもうと}, then {と}. Now add a time: at eight."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "はちじにいもうととえいがをみます"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "At eight, I'm watching a movie with my little sister. The order is time, then person, then object, and the verb comes last."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "One more, this time as an invitation. Start with: want to have coffee?"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "コーヒーをのみませんか"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Want to have coffee? Add a place with {で}: at the station."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "えきでコーヒーをのみませんか"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Want to have coffee at the station? Now add a person: with a friend."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "ともだちとえきでコーヒーをのみませんか"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Want to have coffee at the station with a friend? Each little word marks its own piece."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now a swap: same skeleton, new words. Dogs and cats."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "私はいぬとねこが好きです"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I like dogs and cats. And with a person:"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "あしたけんさんとコンビニに行きます"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Tomorrow I'm going to the convenience store with Ken."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A common mistake: in English, and can join anything, even two whole sentences. {と} only joins nouns: two things, or you and a person. Don't use it to join two actions or two adjectives."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Memory trick: think of {と} as two hands holding. It's two nouns holding hands, or you holding hands with a friend."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Notice how it all snaps onto what you know: {に} for time, {で} for where the action happens, {を} for the object, {が} for what you like, and {ませんか} or {ましょう} to invite. {と} just slides in next to them."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "おにぎり",
+            "romaji": "onigiri",
+            "en": "rice balls"
+          },
+          {
+            "jp": "おにぎりとパン",
+            "romaji": "onigiri to pan",
+            "en": "rice balls and bread"
+          },
+          {
+            "jp": "おにぎりとパンが好きです",
+            "romaji": "onigiri to pan ga suki desu",
+            "en": "I like rice balls and bread."
+          },
+          {
+            "jp": "私はおにぎりとパンが好きです",
+            "romaji": "watashi wa onigiri to pan ga suki desu",
+            "en": "As for me, I like rice balls and bread."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "えいがをみます",
+            "romaji": "eiga o mimasu",
+            "en": "I watch a movie."
+          },
+          {
+            "jp": "いもうととえいがをみます",
+            "romaji": "imouto to eiga o mimasu",
+            "en": "I watch a movie with my little sister."
+          },
+          {
+            "jp": "はちじにいもうととえいがをみます",
+            "romaji": "hachiji ni imouto to eiga o mimasu",
+            "en": "At eight, I'm watching a movie with my little sister."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "コーヒーをのみませんか",
+            "romaji": "koohii o nomimasen ka",
+            "en": "Want to have coffee?"
+          },
+          {
+            "jp": "えきでコーヒーをのみませんか",
+            "romaji": "eki de koohii o nomimasen ka",
+            "en": "Want to have coffee at the station?"
+          },
+          {
+            "jp": "ともだちとえきでコーヒーをのみませんか",
+            "romaji": "tomodachi to eki de koohii o nomimasen ka",
+            "en": "Want to have coffee at the station with a friend?"
+          }
+        ]
+      }
+    ],
+    "tip": "と only joins NOUNS (two things, or you + a person). Unlike English 'and', it can't join two verbs, two adjectives or two sentences. Memory trick: と is two hands holding, either two nouns side by side or you holding hands with someone. And don't drop the second と in いもうと＋と: いもうととえいがをみます.",
+    "real_world": {
+      "style": "TV lifestyle show presenter",
+      "sentence_jp": "週末は、家族と映画を見ませんか。",
+      "sentence_en": "This weekend, why not watch a movie with your family?",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "On a TV lifestyle show, a presenter wrapping up the segment might say this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "週末は、家族と映画を見ませんか。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's break it down."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "週末は"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "{週末} is a new word. It means weekend. With {は} it's the topic: as for this weekend."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "家族と"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "{家族} is the second new word. It means family. Add {と} and you get: with your family. That's the person-with chunk, sitting before the verb."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "映画を見ませんか"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Movie with {を}, then the verb as an invitation: why not watch a movie?"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Altogether: this weekend, why not watch a movie with your family? Once more at real speed."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "週末は、家族と映画を見ませんか。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In real broadcasts, listen for a person plus {と} just before the action, and {ませんか} at the very end. Presenters use it all the time to make friendly suggestions."
+        }
+      ]
+    }
+  }
+}

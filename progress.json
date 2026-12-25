@@ -369,6 +369,16 @@
       "title": "いっしょに 行きませんか — Won't You Watch a Movie With Me?",
       "mp3": "episodes/2026-12-24/2026-12-24_ep037.mp3",
       "data_file": "episodes/2026-12-24/2026-12-24_ep037.json"
+    },
+    {
+      "number": 38,
+      "date": "2026-12-25",
+      "topic": "what time is it / schedules",
+      "pattern_id": "review",
+      "pattern": "Review: V-ませんか／V-ましょう · 〜が 好きです · 〜と",
+      "title": "今 何時 ですか — Lunch at Nine, Movie at Eight",
+      "mp3": "episodes/2026-12-25/2026-12-25_ep038.mp3",
+      "data_file": "episodes/2026-12-25/2026-12-25_ep038.json"
     }
   ],
   "vocab": {
@@ -385,48 +395,48 @@
       "en": "Ken (name)",
       "role": "noun",
       "first_episode": 1,
-      "uses": 66,
-      "last_episode": 37
+      "uses": 67,
+      "last_episode": 38
     },
     "ゆき": {
       "kana": "ゆき",
       "en": "Yuki (name)",
       "role": "noun",
       "first_episode": 1,
-      "uses": 42,
-      "last_episode": 37
+      "uses": 47,
+      "last_episode": 38
     },
     "私": {
       "kana": "わたし",
       "en": "I",
       "role": "pronoun",
       "first_episode": 1,
-      "uses": 128,
-      "last_episode": 36
+      "uses": 132,
+      "last_episode": 38
     },
     "コーヒー": {
       "kana": "コーヒー",
       "en": "coffee",
       "role": "noun",
       "first_episode": 1,
-      "uses": 53,
-      "last_episode": 37
+      "uses": 54,
+      "last_episode": 38
     },
     "です": {
       "kana": "です",
       "en": "is / am (polite)",
       "role": "copula",
       "first_episode": 1,
-      "uses": 411,
-      "last_episode": 37
+      "uses": 428,
+      "last_episode": 38
     },
     "じゃあ": {
       "kana": "じゃあ",
       "en": "well then",
       "role": "expression",
       "first_episode": 1,
-      "uses": 37,
-      "last_episode": 37
+      "uses": 40,
+      "last_episode": 38
     },
     "おちゃ": {
       "kana": "おちゃ",
@@ -441,8 +451,8 @@
       "en": "yes / here",
       "role": "expression",
       "first_episode": 1,
-      "uses": 29,
-      "last_episode": 37
+      "uses": 30,
+      "last_episode": 38
     },
     "どうぞ": {
       "kana": "どうぞ",
@@ -497,8 +507,8 @@
       "en": "today",
       "role": "noun",
       "first_episode": 2,
-      "uses": 25,
-      "last_episode": 36
+      "uses": 27,
+      "last_episode": 38
     },
     "あめ": {
       "kana": "あめ",
@@ -513,8 +523,8 @@
       "en": "no",
       "role": "expression",
       "first_episode": 2,
-      "uses": 33,
-      "last_episode": 37
+      "uses": 34,
+      "last_episode": 38
     },
     "くもり": {
       "kana": "くもり",
@@ -593,8 +603,8 @@
       "en": "friend",
       "role": "noun",
       "first_episode": 4,
-      "uses": 31,
-      "last_episode": 36
+      "uses": 32,
+      "last_episode": 38
     },
     "みせ": {
       "kana": "みせ",
@@ -617,8 +627,8 @@
       "en": "cake",
       "role": "noun",
       "first_episode": 4,
-      "uses": 44,
-      "last_episode": 37
+      "uses": 45,
+      "last_episode": 38
     },
     "おはようございます": {
       "kana": "おはようございます",
@@ -657,8 +667,8 @@
       "en": "bread",
       "role": "noun",
       "first_episode": 5,
-      "uses": 10,
-      "last_episode": 30
+      "uses": 12,
+      "last_episode": 38
     },
     "あれ": {
       "kana": "あれ",
@@ -697,24 +707,24 @@
       "en": "what",
       "role": "question-word",
       "first_episode": 6,
-      "uses": 27,
-      "last_episode": 36
+      "uses": 28,
+      "last_episode": 38
     },
     "えき": {
       "kana": "えき",
       "en": "station",
       "role": "noun",
       "first_episode": 6,
-      "uses": 33,
-      "last_episode": 37
+      "uses": 36,
+      "last_episode": 38
     },
     "でぐち": {
       "kana": "でぐち",
       "en": "exit",
       "role": "noun",
       "first_episode": 6,
-      "uses": 7,
-      "last_episode": 34
+      "uses": 8,
+      "last_episode": 38
     },
     "だれ": {
       "kana": "だれ",
@@ -753,8 +763,8 @@
       "en": "Saturday",
       "role": "noun",
       "first_episode": 7,
-      "uses": 19,
-      "last_episode": 37
+      "uses": 21,
+      "last_episode": 38
     },
     "よてい": {
       "kana": "よてい",
@@ -769,8 +779,8 @@
       "en": "movie",
       "role": "noun",
       "first_episode": 7,
-      "uses": 37,
-      "last_episode": 37
+      "uses": 45,
+      "last_episode": 38
     },
     "にちようび": {
       "kana": "にちようび",
@@ -857,16 +867,16 @@
       "en": "convenience store",
       "role": "noun",
       "first_episode": 9,
-      "uses": 12,
-      "last_episode": 33
+      "uses": 14,
+      "last_episode": 38
     },
     "おにぎり": {
       "kana": "おにぎり",
       "en": "rice ball",
       "role": "noun",
       "first_episode": 9,
-      "uses": 14,
-      "last_episode": 36
+      "uses": 16,
+      "last_episode": 38
     },
     "おいしい": {
       "kana": "おいしい",
@@ -1017,8 +1027,8 @@
       "en": "very",
       "role": "adverb",
       "first_episode": 12,
-      "uses": 63,
-      "last_episode": 37
+      "uses": 65,
+      "last_episode": 38
     },
     "しごと": {
       "kana": "しごと",
@@ -1033,24 +1043,24 @@
       "en": "busy",
       "role": "i-adjective",
       "first_episode": 12,
-      "uses": 5,
-      "last_episode": 31
+      "uses": 6,
+      "last_episode": 38
     },
     "あまり": {
       "kana": "あまり",
       "en": "not very (with negative)",
       "role": "adverb",
       "first_episode": 12,
-      "uses": 13,
-      "last_episode": 36
+      "uses": 14,
+      "last_episode": 38
     },
     "いそがしくない": {
       "kana": "いそがしくない",
       "en": "not busy",
       "role": "i-adjective",
       "first_episode": 12,
-      "uses": 3,
-      "last_episode": 15
+      "uses": 4,
+      "last_episode": 38
     },
     "むずかしい": {
       "kana": "むずかしい",
@@ -1065,8 +1075,8 @@
       "en": "not difficult",
       "role": "i-adjective",
       "first_episode": 12,
-      "uses": 3,
-      "last_episode": 15
+      "uses": 4,
+      "last_episode": 38
     },
     "でんしゃ": {
       "kana": "でんしゃ",
@@ -1105,8 +1115,8 @@
       "en": "cat",
       "role": "noun",
       "first_episode": 13,
-      "uses": 8,
-      "last_episode": 36
+      "uses": 9,
+      "last_episode": 38
     },
     "います": {
       "kana": "います",
@@ -1121,8 +1131,8 @@
       "en": "dog",
       "role": "noun",
       "first_episode": 13,
-      "uses": 6,
-      "last_episode": 32
+      "uses": 7,
+      "last_episode": 38
     },
     "ばんごはん": {
       "kana": "ばんごはん",
@@ -1177,16 +1187,16 @@
       "en": "together",
       "role": "adverb",
       "first_episode": 15,
-      "uses": 16,
-      "last_episode": 37
+      "uses": 19,
+      "last_episode": 38
     },
     "みます": {
       "kana": "みます",
       "en": "watch (polite)",
       "role": "verb",
       "first_episode": 15,
-      "uses": 11,
-      "last_episode": 37
+      "uses": 13,
+      "last_episode": 38
     },
     "なん": {
       "kana": "なん",
@@ -1217,24 +1227,24 @@
       "en": "now",
       "role": "noun",
       "first_episode": 16,
-      "uses": 6,
-      "last_episode": 21
+      "uses": 9,
+      "last_episode": 38
     },
     "何時": {
       "kana": "なんじ",
       "en": "what time",
       "role": "question-word",
       "first_episode": 16,
-      "uses": 7,
-      "last_episode": 27
+      "uses": 8,
+      "last_episode": 38
     },
     "しちじ": {
       "kana": "しちじ",
       "en": "seven o'clock",
       "role": "number",
       "first_episode": 16,
-      "uses": 18,
-      "last_episode": 35
+      "uses": 20,
+      "last_episode": 38
     },
     "じかん": {
       "kana": "じかん",
@@ -1249,8 +1259,8 @@
       "en": "don't eat (polite)",
       "role": "verb",
       "first_episode": 16,
-      "uses": 5,
-      "last_episode": 37
+      "uses": 6,
+      "last_episode": 38
     },
     "のみません": {
       "kana": "のみません",
@@ -1265,8 +1275,8 @@
       "en": "eight o'clock",
       "role": "number",
       "first_episode": 16,
-      "uses": 13,
-      "last_episode": 30
+      "uses": 16,
+      "last_episode": 38
     },
     "あさ": {
       "kana": "あさ",
@@ -1281,8 +1291,8 @@
       "en": "doesn't watch",
       "role": "verb",
       "first_episode": 16,
-      "uses": 3,
-      "last_episode": 37
+      "uses": 5,
+      "last_episode": 38
     },
     "スーパー": {
       "kana": "スーパー",
@@ -1417,8 +1427,8 @@
       "en": "nine o'clock",
       "role": "noun",
       "first_episode": 19,
-      "uses": 8,
-      "last_episode": 37
+      "uses": 10,
+      "last_episode": 38
     },
     "カフェ": {
       "kana": "カフェ",
@@ -1441,8 +1451,8 @@
       "en": "bought",
       "role": "verb",
       "first_episode": 20,
-      "uses": 14,
-      "last_episode": 36
+      "uses": 15,
+      "last_episode": 38
     },
     "かいませんでした": {
       "kana": "かいませんでした",
@@ -1673,8 +1683,8 @@
       "en": "got up",
       "role": "verb",
       "first_episode": 26,
-      "uses": 5,
-      "last_episode": 27
+      "uses": 6,
+      "last_episode": 38
     },
     "おきます": {
       "kana": "おきます",
@@ -1721,16 +1731,16 @@
       "en": "younger sister",
       "role": "noun",
       "first_episode": 28,
-      "uses": 17,
-      "last_episode": 36
+      "uses": 20,
+      "last_episode": 38
     },
     "えいがかん": {
       "kana": "えいがかん",
       "en": "movie theater",
       "role": "noun",
       "first_episode": 28,
-      "uses": 6,
-      "last_episode": 37
+      "uses": 7,
+      "last_episode": 38
     },
     "みました": {
       "kana": "みました",
@@ -1809,8 +1819,8 @@
       "en": "liked",
       "role": "na-adjective",
       "first_episode": 31,
-      "uses": 37,
-      "last_episode": 36
+      "uses": 42,
+      "last_episode": 38
     },
     "あに": {
       "kana": "あに",
@@ -1841,8 +1851,8 @@
       "en": "Mr./Ms. (polite name suffix)",
       "role": "prefix-suffix",
       "first_episode": 34,
-      "uses": 14,
-      "last_episode": 37
+      "uses": 20,
+      "last_episode": 38
     },
     "いました": {
       "kana": "いました",
@@ -1873,24 +1883,24 @@
       "en": "good",
       "role": "i-adjective",
       "first_episode": 37,
-      "uses": 2,
-      "last_episode": 37
+      "uses": 4,
+      "last_episode": 38
     },
     "みましょう": {
       "kana": "みましょう",
       "en": "let's watch",
       "role": "verb",
       "first_episode": 37,
-      "uses": 1,
-      "last_episode": 37
+      "uses": 2,
+      "last_episode": 38
     },
     "ひるごはん": {
       "kana": "ひるごはん",
       "en": "lunch",
       "role": "noun",
       "first_episode": 37,
-      "uses": 2,
-      "last_episode": 37
+      "uses": 4,
+      "last_episode": 38
     },
     "たかくないです": {
       "kana": "たかくないです",
@@ -1905,24 +1915,32 @@
       "en": "let's meet",
       "role": "verb",
       "first_episode": 37,
-      "uses": 2,
-      "last_episode": 37
+      "uses": 4,
+      "last_episode": 38
     },
     "たべましょう": {
       "kana": "たべましょう",
       "en": "let's eat",
       "role": "verb",
       "first_episode": 37,
-      "uses": 2,
-      "last_episode": 37
+      "uses": 3,
+      "last_episode": 38
     },
     "行きましょう": {
       "kana": "いきましょう",
       "en": "let's go",
       "role": "verb",
       "first_episode": 37,
-      "uses": 1,
-      "last_episode": 37
+      "uses": 3,
+      "last_episode": 38
+    },
+    "日本": {
+      "kana": "にほん",
+      "en": "Japan",
+      "role": "noun",
+      "first_episode": 38,
+      "uses": 2,
+      "last_episode": 38
     }
   },
   "patterns_covered": [
