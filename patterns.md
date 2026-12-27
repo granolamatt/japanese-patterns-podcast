@@ -26,8 +26,9 @@
 | 28 | AとB ／ [ひと]と V-ます | A to B / [Person] to V-masu | **A and B / I do V with [Person]** | 私(わたし)はともだちとえいがをみました。 — I watched a movie with a friend. |
 | 31 | AはBが好きです／きらいです | A wa B ga suki desu / kirai desu | **A likes B / A dislikes B** | 私(わたし)はねこが好(す)きです。 — I like cats. |
 | 37 | いっしょに Vませんか。／ Vましょう。 | issho ni V-masen ka. / V-mashou. | **Won't you V with me? / Let's V.** | いっしょにおちゃをのみませんか。 — Would you like to have some tea together? |
+| 40 | AがBたいです（AをBたいです） | A ga B-tai desu (or: A o B-tai desu) | **I want to B A (e.g. I want to eat rice cakes)** | ケーキがたべたいです。 — I want to eat cake. |
 
-# Roadmap: 24 of 800 patterns
+# Roadmap: 25 of 800 patterns
 
 
 ## N5
@@ -56,7 +57,7 @@
 - [x] 22. 〜と · [Noun] to [Noun] / [Person] to [Verb]-masu = A and B / I [Verb] with [Person]
 - [x] 23. 〜が 好きです · [Topic] wa [Thing] ga suki desu / kirai desu = [Topic] likes / dislikes [Thing]
 - [x] 24. V-ませんか／V-ましょう · issho ni [Verb]-masen ka / [Verb]-mashou = Won't you [Verb] with me? / Let's [Verb]
-- [ ] 25. V-たいです · [Object] o/ga [Verb stem]-tai desu = I want to [Verb] [Object]
+- [x] 25. V-たいです · [Object] o/ga [Verb stem]-tai desu = I want to [Verb] [Object]
 - [ ] 26. 〜が ほしいです · [Thing] ga hoshii desu = I want [Thing]
 - [ ] 27. 〜から · [Reason] kara, [Result] = Because [Reason], [Result]
 - [ ] 28. 〜が、〜 · [Sentence 1] ga, [Sentence 2] = [Sentence 1], but [Sentence 2]
