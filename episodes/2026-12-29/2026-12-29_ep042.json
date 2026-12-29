@@ -1,0 +1,1706 @@
+{
+  "title_en": "Nice Weather Today: Likes, Wants and Invitations",
+  "title_jp": "今日はいいてんきです",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Mr./Ms.",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "おはようございます",
+          "kana": "おはようございます",
+          "en": "good morning",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いい",
+          "kana": "いい",
+          "en": "good",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "てんき",
+          "kana": "てんき",
+          "en": "weather",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Good morning, Ken. The weather is nice today.",
+      "literal": "Ken Mr., good-morning. Today TOPIC good weather is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "おはようございます",
+          "kana": "おはようございます",
+          "en": "good morning",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "はる",
+          "kana": "はる",
+          "en": "spring",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Good morning. I like spring.",
+      "literal": "Good-morning. I TOPIC spring SUBJECT liked is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "はる",
+          "kana": "はる",
+          "en": "spring",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "こうえん",
+          "kana": "こうえん",
+          "en": "park",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action",
+          "role": "particle"
+        },
+        {
+          "jp": "さくら",
+          "kana": "さくら",
+          "en": "cherry blossoms",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みたい",
+          "kana": "みたい",
+          "en": "want to see",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I like spring too. Today I want to see the cherry blossoms at the park.",
+      "literal": "I ALSO spring SUBJECT liked is. Today, park AT cherry-blossoms OBJECT want-to-see is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "いそがしくない",
+          "kana": "いそがしくない",
+          "en": "not busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "行きませんか",
+          "kana": "いきませんか",
+          "en": "won't you go?",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I'm not busy today. Would you like to go together?",
+      "literal": "I TOPIC today not-busy is. Together won't-go QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "行きましょう",
+          "kana": "いきましょう",
+          "en": "let's go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "こうえん",
+          "kana": "こうえん",
+          "en": "park",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action",
+          "role": "particle"
+        },
+        {
+          "jp": "ひるごはん",
+          "kana": "ひるごはん",
+          "en": "lunch",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たべませんか",
+          "kana": "たべませんか",
+          "en": "won't you eat?",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yeah, let's go. Shall we eat lunch at the park?",
+      "literal": "Yeah, let's-go. Park AT lunch OBJECT won't-eat QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "たべましょう",
+          "kana": "たべましょう",
+          "en": "let's eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place of action",
+          "role": "particle"
+        },
+        {
+          "jp": "おにぎり",
+          "kana": "おにぎり",
+          "en": "rice ball",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "かいたい",
+          "kana": "かいたい",
+          "en": "want to buy",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes, let's eat. I want to buy rice balls at the convenience store.",
+      "literal": "Yes, let's-eat. I TOPIC convenience-store AT rice-ball OBJECT want-to-buy is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "links nouns ('s / of)",
+          "role": "particle"
+        },
+        {
+          "jp": "おにぎり",
+          "kana": "おにぎり",
+          "en": "rice ball",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たかくない",
+          "kana": "たかくない",
+          "en": "not expensive",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "かいましょう",
+          "kana": "かいましょう",
+          "en": "let's buy",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Convenience store rice balls aren't expensive. Let's buy cold tea too.",
+      "literal": "Convenience-store 'S rice-ball TOPIC not-expensive is. Cold tea ALSO let's-buy."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あめ",
+          "kana": "あめ",
+          "en": "rain",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あめ",
+          "kana": "あめ",
+          "en": "rain",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing disliked",
+          "role": "particle"
+        },
+        {
+          "jp": "きらい",
+          "kana": "きらい",
+          "en": "disliked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Tomorrow it's going to rain. I don't like rain.",
+      "literal": "Tomorrow TOPIC rain is. I TOPIC rain SUBJECT disliked is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "さくら",
+          "kana": "さくら",
+          "en": "cherry blossoms",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みましょう",
+          "kana": "みましょう",
+          "en": "let's see",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, let's see the cherry blossoms today.",
+      "literal": "Well-then, today cherry-blossoms OBJECT let's-see."
+    }
+  ],
+  "explanation": {
+    "summary": "Today you combine three patterns into one natural conversation: say what you like, say what you want to do, then invite someone. All three keep the most important word at the end of the sentence: 好きです (like), みたいです (want to see), 行きませんか (won't you go?). The details, such as who, where and what, come before it, each followed by a small particle that shows its job. So to move from a wish to an invitation, you can often keep the front of the sentence and change only the ending.",
+    "structure_notes": [
+      "Liking: [person] は [thing] が 好きです. The thing you like takes が, because 好き works like an adjective ('is liked'), not like an English verb.",
+      "Wanting: [place] で [thing] を [verb]たいです. Drop ます from the verb and add たいです: みます becomes みたいです. You may also hear が instead of を before a たい verb.",
+      "Inviting: いっしょに [verb]ませんか gently asks 'won't you...?'. [verb]ましょう means 'let's...' and is a natural way to accept, as in ええ、行きましょう.",
+      "Same front, new ending: さくらを みたいです (I want to see the blossoms), さくらを みませんか (won't you see them with me?), さくらを みましょう (let's see them).",
+      "Already clear words can disappear. In いっしょに 行きませんか, nobody says 'you' or 'to the park', because both people already know."
+    ],
+    "connects_to": "The basic order from [object] を [verb]ます has not changed; only the verb ending is different. で still marks where an action happens, and も still means 'also', replacing は or を as in おちゃも かいましょう."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "さくら",
+          "kana": "さくら",
+          "en": "cherry blossoms",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "みませんか",
+          "kana": "みませんか",
+          "en": "won't you watch/see?",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I like cherry blossoms. Would you like to see them together?",
+      "swap": "base sentence: no swap yet"
+    },
+    {
+      "words": [
+        {
+          "jp": "はなび",
+          "kana": "はなび",
+          "en": "fireworks",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "みませんか",
+          "kana": "みませんか",
+          "en": "won't you watch/see?",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I like fireworks. Would you like to watch them together?",
+      "swap": "noun: さくら → はなび"
+    },
+    {
+      "words": [
+        {
+          "jp": "はなび",
+          "kana": "はなび",
+          "en": "fireworks",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "みたい",
+          "kana": "みたい",
+          "en": "want to watch/see",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I like fireworks. I want to watch them together.",
+      "swap": "verb ending: みませんか → みたいです"
+    },
+    {
+      "words": [
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "みたい",
+          "kana": "みたい",
+          "en": "want to watch/see",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I like movies. I want to watch one together.",
+      "swap": "noun: はなび → えいが"
+    },
+    {
+      "words": [
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "みましょう",
+          "kana": "みましょう",
+          "en": "let's watch",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I like movies. Let's watch one together.",
+      "swap": "verb ending: みたいです → みましょう"
+    }
+  ],
+  "story": {
+    "speaker": "B",
+    "title_jp": "はるのこうえん",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "今日",
+            "kana": "きょう",
+            "en": "today",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "いい",
+            "kana": "いい",
+            "en": "good",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "てんき",
+            "kana": "てんき",
+            "en": "weather",
+            "role": "noun"
+          },
+          {
+            "jp": "でした",
+            "kana": "でした",
+            "en": "was",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "The weather was very nice today."
+      },
+      {
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "Mr./Ms.",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "と",
+            "kana": "と",
+            "en": "with",
+            "role": "particle"
+          },
+          {
+            "jp": "こうえん",
+            "kana": "こうえん",
+            "en": "park",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker",
+            "role": "particle"
+          },
+          {
+            "jp": "行きました",
+            "kana": "いきました",
+            "en": "went",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I went to the park with Yuki."
+      },
+      {
+        "words": [
+          {
+            "jp": "こうえん",
+            "kana": "こうえん",
+            "en": "park",
+            "role": "noun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "links nouns ('s / of)",
+            "role": "particle"
+          },
+          {
+            "jp": "さくら",
+            "kana": "さくら",
+            "en": "cherry blossoms",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "きれい",
+            "kana": "きれい",
+            "en": "pretty",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "でした",
+            "kana": "でした",
+            "en": "was",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "The cherry blossoms in the park were very pretty."
+      },
+      {
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "はる",
+            "kana": "はる",
+            "en": "spring",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing liked",
+            "role": "particle"
+          },
+          {
+            "jp": "好き",
+            "kana": "すき",
+            "en": "liked",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I like spring."
+      },
+      {
+        "words": [
+          {
+            "jp": "あした",
+            "kana": "あした",
+            "en": "tomorrow",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "あめ",
+            "kana": "あめ",
+            "en": "rain",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Tomorrow it's going to rain."
+      },
+      {
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "あめ",
+            "kana": "あめ",
+            "en": "rain",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing disliked",
+            "role": "particle"
+          },
+          {
+            "jp": "きらい",
+            "kana": "きらい",
+            "en": "disliked",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I don't like rain."
+      },
+      {
+        "words": [
+          {
+            "jp": "あした",
+            "kana": "あした",
+            "en": "tomorrow",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "うち",
+            "kana": "うち",
+            "en": "home",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "place of action",
+            "role": "particle"
+          },
+          {
+            "jp": "えいが",
+            "kana": "えいが",
+            "en": "movie",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "みたい",
+            "kana": "みたい",
+            "en": "want to watch",
+            "role": "verb"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Tomorrow I want to watch a movie at home."
+      },
+      {
+        "words": [
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "Mr./Ms.",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "いっしょに",
+            "kana": "いっしょに",
+            "en": "together",
+            "role": "adverb"
+          },
+          {
+            "jp": "みませんか",
+            "kana": "みませんか",
+            "en": "won't you watch?",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Yuki, would you like to watch it together?"
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "てんき",
+      "kana": "てんき",
+      "en": "weather"
+    }
+  ],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": false
+  },
+  "narration": {
+    "pattern_romaji": "A ga suki desu → A o B-tai desu → A o B-masen ka",
+    "pattern_jp": "Aが好きです → AをBたいです → AをBませんか",
+    "pattern_english": "I like A → I want to B A → Won't you B A (with me)?",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "the thing you like, or the thing the action is done to: cherry blossoms, coffee, lunch, rice balls"
+      },
+      {
+        "slot": "B",
+        "fits": "the front part of an action verb, the part before ます: み (see), のみ (drink), たべ (eat), かい (buy)"
+      },
+      {
+        "slot": "optional details before A",
+        "fits": "when (今日), with whom or together (いっしょに), where the action happens (place + で)"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Today is a review, and we're joining three patterns into one conversation. First, {Aが好きです}. It means: I like A.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Second, {AをBたいです}. It means: I want to do action B to A. Third, {AをBませんか}. It means: won't you do B with me?",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "A is a thing, like cherry blossoms or coffee. B is the front part of a verb, like {み} from {みます}, to see.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "The little words show each job. {が} marks the thing you like. {を} marks the thing you act on. And {で} marks where the action happens.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "English says \"I want\" near the start. Japanese saves it for the very end. So the details come first, and the ending tells you if it's a like, a wish or an invitation.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build. Start with one word, cherry blossoms.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "さくら",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Add {が}, then finish with the liking word.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "さくらが好きです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I like cherry blossoms. Now let's make a wish. This time we act on the blossoms, so we use {を}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "さくらを",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Cherry blossoms, as the thing we'll see. Now add \"want to see\".",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "さくらをみたいです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want to see cherry blossoms. Where? At the park. That goes in front, with {で}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "こうえんでさくらをみたいです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want to see cherry blossoms at the park. Now the magic step. Keep the whole front, and change only {たいです} to {ませんか}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "こうえんでさくらをみませんか。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Won't you see the cherry blossoms at the park with me? To make it warmer, put \"together\" at the front.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "いっしょにこうえんでさくらをみませんか。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Shall we see the cherry blossoms at the park together? Now let's swap the words. Same skeleton, but with coffee.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "コーヒーが好きです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I like coffee.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "コーヒーをのみたいです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want to drink coffee.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "コーヒーをのみませんか。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Won't you have some coffee with me? Like, wish, invitation.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "One common mistake: English speakers invite people by asking \"do you want to go?\" In Japanese, {行きたいですか} just asks about someone's wishes, and can sound a bit blunt. To invite, use {行きませんか}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "You already know most of this. {ませんか} is the polite negative, {ません}, plus the question word {か}. And to say yes to an invitation, just use {ましょう}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ええ、行きましょう。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Yeah, let's go. As you listen, wait for the end of each sentence, and ask yourself: like, wish or invitation? Now let's hear Yuki and Ken use it.",
+        "speaker": "A",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "さくら",
+            "romaji": "sakura",
+            "en": "cherry blossoms"
+          },
+          {
+            "jp": "さくらが好きです。",
+            "romaji": "Sakura ga suki desu.",
+            "en": "I like cherry blossoms."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "さくらを",
+            "romaji": "sakura o",
+            "en": "cherry blossoms (as the thing we'll see)"
+          },
+          {
+            "jp": "さくらをみたいです。",
+            "romaji": "Sakura o mitai desu.",
+            "en": "I want to see cherry blossoms."
+          },
+          {
+            "jp": "こうえんでさくらをみたいです。",
+            "romaji": "Kōen de sakura o mitai desu.",
+            "en": "I want to see cherry blossoms at the park."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "こうえんでさくらをみませんか。",
+            "romaji": "Kōen de sakura o mimasen ka.",
+            "en": "Won't you see the cherry blossoms at the park with me?"
+          },
+          {
+            "jp": "いっしょにこうえんでさくらをみませんか。",
+            "romaji": "Issho ni kōen de sakura o mimasen ka.",
+            "en": "Shall we see the cherry blossoms at the park together?"
+          }
+        ]
+      }
+    ],
+    "tip": "Don't invite people with 〜たいですか. 行きたいですか only asks about someone's wishes and can sound blunt. To invite, keep the front of the sentence and end with 〜ませんか: 行きませんか.",
+    "real_world": {
+      "style": "radio presenter",
+      "sentence_jp": "週末、こうえんでさくらをみませんか。",
+      "sentence_en": "This weekend, why not see the cherry blossoms at the park?",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "Now for some real Japanese. In spring, a radio presenter might invite listeners out like this.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "週末、こうえんでさくらをみませんか。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "That was quick, so let's take it in pieces.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "週末",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "This is the one new word. It means weekend, and here, this weekend. It sets the time, and like {今日}, it works without a particle.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "こうえんで",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "At the park. {で} tells you where the action happens. It's an extra detail, so it comes before the main slots.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "さくらを",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Cherry blossoms. That's slot A, and {を} tells you an action is coming.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "みませんか",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Won't you see? {み} fills slot B, and {ませんか} makes it an invitation. From a presenter, it feels like \"why not go and see?\"",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Here's the whole sentence again: This weekend, why not see the cherry blossoms at the park?",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "週末、こうえんでさくらをみませんか。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "In real broadcasts and adverts, listen for {ませんか} at the very end. It often means the speaker is inviting you to do something.",
+          "speaker": "A",
+          "speed": "natural"
+        }
+      ]
+    }
+  }
+}
