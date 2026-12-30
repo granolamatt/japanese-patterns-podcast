@@ -1,0 +1,1614 @@
+{
+  "title_en": "What Do You Want? Practicing a Self-Introduction",
+  "title_jp": "何がほしいですか",
+  "lines": [
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki (name)",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Mr./Ms.",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "じこしょうかい",
+          "kana": "じこしょうかい",
+          "en": "self-introduction",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "します",
+          "kana": "します",
+          "en": "do",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yuki, I'm doing a self-introduction tomorrow.",
+      "literal": "Yuki Ms., tomorrow self-introduction OBJECT do"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "en": "oh, really?",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "ここ",
+          "kana": "ここ",
+          "en": "here",
+          "role": "pronoun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place-of-action marker",
+          "role": "particle"
+        },
+        {
+          "jp": "しましょう",
+          "kana": "しましょう",
+          "en": "let's do",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Oh, really? Well then, let's do it here now.",
+      "literal": "Oh really. Well then, now here AT let's-do"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "possessive ('s)",
+          "role": "particle"
+        },
+        {
+          "jp": "なまえ",
+          "kana": "なまえ",
+          "en": "name",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken (name)",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Okay. My name is Ken.",
+      "literal": "Yes. I 'S name TOPIC Ken is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken (name)",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Mr./Ms.",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Ken, what do you want right now?",
+      "literal": "Ken Mr. TOPIC now, what GA wanted is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "あたらしい",
+          "kana": "あたらしい",
+          "en": "new",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "くるま",
+          "kana": "くるま",
+          "en": "car",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want a new car.",
+      "literal": "new car GA wanted is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "くるま",
+          "kana": "くるま",
+          "en": "car",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "やすくない",
+          "kana": "やすくない",
+          "en": "not cheap",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "en": "work, job",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いそがしい",
+          "kana": "いそがしい",
+          "en": "busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Cars aren't cheap. Is your job busy?",
+      "literal": "car TOPIC not-cheap is. work TOPIC busy is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "en": "not very (with negative)",
+          "role": "adverb"
+        },
+        {
+          "jp": "いそがしくない",
+          "kana": "いそがしくない",
+          "en": "not busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "日本人",
+          "kana": "にほんじん",
+          "en": "Japanese person",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "links two nouns",
+          "role": "particle"
+        },
+        {
+          "jp": "ともだち",
+          "kana": "ともだち",
+          "en": "friend",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, it's not very busy. I want Japanese friends.",
+      "literal": "No, not-very not-busy is. Japanese-person NO friend GA wanted is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "日本人",
+          "kana": "にほんじん",
+          "en": "Japanese person",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "am",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken (name)",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Mr./Ms.",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "possessive ('s)",
+          "role": "particle"
+        },
+        {
+          "jp": "ともだち",
+          "kana": "ともだち",
+          "en": "friend",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "am",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I'm Japanese. I'm your friend, Ken.",
+      "literal": "I TOPIC Japanese-person am. Ken Mr. 'S friend am"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ありがとうございます",
+          "kana": "ありがとうございます",
+          "en": "thank you",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki (name)",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Mr./Ms.",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Thank you. What do you want, Yuki?",
+      "literal": "Thank you. Yuki Ms. TOPIC what GA wanted is QUESTION"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "今",
+          "kana": "いま",
+          "en": "now",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "たべませんか",
+          "kana": "たべませんか",
+          "en": "won't you eat?",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Right now, I want cake. Won't you have some with me?",
+      "literal": "now, cake GA wanted is. together won't-you-eat"
+    }
+  ],
+  "explanation": {
+    "summary": "To say you want a thing, put the thing first, mark it with が, and finish with ほしいです. English uses a verb, 'want', but ほしい is an い-adjective, a bit like saying 'a new car is wanted'. That is why the thing takes が and not を. The person who wants it is the topic, marked with は at the front, and is usually left out when it is obvious. To ask what someone wants, put 何 (read なに here) in the thing slot and add か at the end.",
+    "structure_notes": [
+      "The full order is: [Person] は [Thing] が ほしいです. は marks who we are talking about, and が marks the thing that is wanted.",
+      "The thing slot can hold a longer phrase. In あたらしい くるまが ほしいです, the adjective sits directly before the noun, and が comes after the whole phrase.",
+      "The noun phrase can also be built with の: 日本人の ともだちが ほしいです. The main noun, ともだち, comes last, right before が.",
+      "ほしい changes like any other い-adjective, so 'don't want' is ほしくないです.",
+      "Use this pattern for your own wants, or to ask a friend about theirs. Stating what a third person wants normally uses a different form, which comes later."
+    ],
+    "connects_to": "This has the same shape as コーヒーが 好きです: thing + が + describing word + です. It also partners with 〜たいです: use ほしいです when you want a thing (ケーキが ほしいです), and たいです when you want to do an action (ケーキを たべたいです)."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "あたらしい",
+          "kana": "あたらしい",
+          "en": "new",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want a new umbrella.",
+      "swap": "noun: くるま → かさ"
+    },
+    {
+      "words": [
+        {
+          "jp": "かわいい",
+          "kana": "かわいい",
+          "en": "cute",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "かさ",
+          "kana": "かさ",
+          "en": "umbrella",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want a cute umbrella.",
+      "swap": "adjective: あたらしい → かわいい"
+    },
+    {
+      "words": [
+        {
+          "jp": "かわいい",
+          "kana": "かわいい",
+          "en": "cute",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "シャツ",
+          "kana": "シャツ",
+          "en": "shirt",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want a cute shirt.",
+      "swap": "noun: かさ → シャツ"
+    },
+    {
+      "words": [
+        {
+          "jp": "きれいな",
+          "kana": "きれいな",
+          "en": "pretty (+ noun)",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "シャツ",
+          "kana": "シャツ",
+          "en": "shirt",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want a pretty shirt.",
+      "swap": "adjective: かわいい → きれいな"
+    }
+  ],
+  "story": {
+    "speaker": "A",
+    "title_jp": "ゆきのじこしょうかい",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "こんにちは",
+            "kana": "こんにちは",
+            "en": "hello",
+            "role": "expression"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          },
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "possessive ('s)",
+            "role": "particle"
+          },
+          {
+            "jp": "なまえ",
+            "kana": "なまえ",
+            "en": "name",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki (name)",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Hello. My name is Yuki."
+      },
+      {
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "possessive ('s)",
+            "role": "particle"
+          },
+          {
+            "jp": "しゅみ",
+            "kana": "しゅみ",
+            "en": "hobby",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "りょうり",
+            "kana": "りょうり",
+            "en": "cooking",
+            "role": "noun"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "My hobby is cooking."
+      },
+      {
+        "words": [
+          {
+            "jp": "今",
+            "kana": "いま",
+            "en": "now",
+            "role": "noun"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "あたらしい",
+            "kana": "あたらしい",
+            "en": "new",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "れいぞうこ",
+            "kana": "れいぞうこ",
+            "en": "fridge",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing wanted",
+            "role": "particle"
+          },
+          {
+            "jp": "ほしい",
+            "kana": "ほしい",
+            "en": "wanted",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Right now, I want a new fridge."
+      },
+      {
+        "words": [
+          {
+            "jp": "うち",
+            "kana": "うち",
+            "en": "home",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "location marker",
+            "role": "particle"
+          },
+          {
+            "jp": "いぬ",
+            "kana": "いぬ",
+            "en": "dog",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks what exists",
+            "role": "particle"
+          },
+          {
+            "jp": "います",
+            "kana": "います",
+            "en": "there is (living beings)",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "There is a dog at my home."
+      },
+      {
+        "words": [
+          {
+            "jp": "いぬ",
+            "kana": "いぬ",
+            "en": "dog",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "げんき",
+            "kana": "げんき",
+            "en": "healthy, energetic",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "The dog is very energetic."
+      },
+      {
+        "words": [
+          {
+            "jp": "じゃあ",
+            "kana": "じゃあ",
+            "en": "well then",
+            "role": "expression"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "しずかな",
+            "kana": "しずかな",
+            "en": "quiet (+ noun)",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "ねこ",
+            "kana": "ねこ",
+            "en": "cat",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing wanted",
+            "role": "particle"
+          },
+          {
+            "jp": "ほしい",
+            "kana": "ほしい",
+            "en": "wanted",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Well then, I want a quiet cat."
+      },
+      {
+        "words": [
+          {
+            "jp": "りょうり",
+            "kana": "りょうり",
+            "en": "cooking",
+            "role": "noun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "links two nouns",
+            "role": "particle"
+          },
+          {
+            "jp": "ともだち",
+            "kana": "ともだち",
+            "en": "friend",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing wanted",
+            "role": "particle"
+          },
+          {
+            "jp": "ほしい",
+            "kana": "ほしい",
+            "en": "wanted",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I want a cooking friend."
+      },
+      {
+        "words": [
+          {
+            "jp": "いっしょに",
+            "kana": "いっしょに",
+            "en": "together",
+            "role": "adverb"
+          },
+          {
+            "jp": "ばんごはん",
+            "kana": "ばんごはん",
+            "en": "dinner",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "つくりましょう",
+            "kana": "つくりましょう",
+            "en": "let's make",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Let's make dinner together."
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "ほしい",
+      "kana": "ほしい",
+      "en": "wanted (want a thing)"
+    },
+    {
+      "jp": "あたらしい",
+      "kana": "あたらしい",
+      "en": "new"
+    },
+    {
+      "jp": "くるま",
+      "kana": "くるま",
+      "en": "car"
+    },
+    {
+      "jp": "じこしょうかい",
+      "kana": "じこしょうかい",
+      "en": "self-introduction"
+    },
+    {
+      "jp": "します",
+      "kana": "します",
+      "en": "do (polite)"
+    },
+    {
+      "jp": "しましょう",
+      "kana": "しましょう",
+      "en": "let's do"
+    }
+  ],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": true
+  },
+  "narration": {
+    "pattern_romaji": "A ga hoshii desu",
+    "pattern_jp": "Aがほしいです",
+    "pattern_english": "I want A",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "the thing (or person) you want: a noun such as cake, coffee, a car or a friend. It can have a description in front, like 'new car' or 'Japanese friend'. Actions don't fit here; they use the -tai desu pattern."
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Today's pattern is {Aがほしいです}. It means: I want A.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ケーキがほしいです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want cake. There is just one slot to fill. A is the thing you want, so it's a noun: cake, coffee, a car, even a friend.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Next comes the little word {が}. It marks the thing that is wanted. Then {ほしい} carries the meaning of want, and {です} makes it polite.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Notice the order. English says: I, want, cake. Japanese says: cake, {が}, wanted. The wanting comes at the end, and the word for I is usually left out, because it's obvious.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build one. Start with the thing: a car.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "くるま",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Add the marker, so we know the car is the thing wanted.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "くるまが",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now finish with the wanting.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "くるまがほしいです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want a car. To make it a new car, put {あたらしい} in front.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "あたらしいくるまがほしいです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want a new car. The slot got bigger, but the ending didn't change at all.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here's another. Start with friend.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ともだち",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Use {の} to link Japanese person to friend.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "日本人のともだち",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "A Japanese friend. That whole chunk goes in the slot.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "日本人のともだちがほしいです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want Japanese friends. Now let's ask a question. Put the word for what, {なに}, in the slot.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "何が",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "That's what, plus the marker. Finish as usual, and add {か} for a question.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "何がほしいですか。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "What do you want? To answer, just swap the question word for your answer. Same skeleton, new word.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "コーヒーがほしいです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want coffee.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "One common mistake: in English, want is a verb, so learners reach for {を}. But {ほしい} is an adjective, a bit like saying: cake is wanted. So stick with {が}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "You already know this shape from {すきです}, for things you like. And because it's an adjective, the negative works the way you learned.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ケーキがほしくないです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I don't want cake. Last time, you learned {たいです} for wanting to do something. So: {ほしい} for things, {たい} for actions.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now let's hear Yuki and Ken use it.",
+        "speaker": "A",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "くるま",
+            "romaji": "kuruma",
+            "en": "car"
+          },
+          {
+            "jp": "くるまが",
+            "romaji": "kuruma ga",
+            "en": "car (marked as the thing wanted)"
+          },
+          {
+            "jp": "くるまがほしいです。",
+            "romaji": "Kuruma ga hoshii desu.",
+            "en": "I want a car."
+          },
+          {
+            "jp": "あたらしいくるまがほしいです。",
+            "romaji": "Atarashii kuruma ga hoshii desu.",
+            "en": "I want a new car."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "ともだち",
+            "romaji": "tomodachi",
+            "en": "friend"
+          },
+          {
+            "jp": "日本人のともだち",
+            "romaji": "nihonjin no tomodachi",
+            "en": "Japanese friend"
+          },
+          {
+            "jp": "日本人のともだちがほしいです。",
+            "romaji": "Nihonjin no tomodachi ga hoshii desu.",
+            "en": "I want Japanese friends."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "何が",
+            "romaji": "nani ga",
+            "en": "what (marked as the thing wanted)"
+          },
+          {
+            "jp": "何がほしいですか。",
+            "romaji": "Nani ga hoshii desu ka.",
+            "en": "What do you want?"
+          }
+        ]
+      }
+    ],
+    "tip": "Use が, not を: hoshii is an adjective, so think \"cake is wanted.\" And remember: hoshii for things, -tai for actions.",
+    "real_world": {
+      "style": "radio presenter",
+      "sentence_jp": "きょうは、あたたかいコーヒーがほしいですね。",
+      "sentence_en": "Today, you really want a warm coffee, don't you?",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "Time for real Japanese. On a cold morning, you might hear a radio presenter say this.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "きょうは、あたたかいコーヒーがほしいですね。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "It means: today, you really want a warm coffee, don't you? Let's take it apart.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "きょうは",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "As for today. This is the topic, setting the scene before our pattern begins.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "あたたかいコーヒーが",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Warm coffee, plus the marker. This fills slot A, the thing wanted. The new word is {あたたかい}, meaning warm.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "ほしいですね",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "The wanting, at the very end. The little {ね} invites the listener to agree, like: don't you think? Presenters use it a lot.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "Here's the whole thing again: today, you really want a warm coffee, don't you?",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "きょうは、あたたかいコーヒーがほしいですね。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "In real broadcasts, listen for {がほしい}, especially in interviews and casual talk. The thing someone wants comes just before it.",
+          "speaker": "A",
+          "speed": "natural"
+        }
+      ]
+    }
+  }
+}
