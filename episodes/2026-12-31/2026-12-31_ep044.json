@@ -1,0 +1,1859 @@
+{
+  "title_en": "At a Restaurant: Wanting and Inviting (Review)",
+  "title_jp": "いっしょにたべましょう",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いい",
+          "kana": "いい",
+          "en": "good",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "てんき",
+          "kana": "てんき",
+          "en": "weather",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ここ",
+          "kana": "ここ",
+          "en": "here",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あたらしい",
+          "kana": "あたらしい",
+          "en": "new",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "みせ",
+          "kana": "みせ",
+          "en": "restaurant",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's nice weather today. This is a new restaurant.",
+      "literal": "today TOPIC good weather is. here TOPIC new restaurant is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "en": "very",
+          "role": "adverb"
+        },
+        {
+          "jp": "きれい",
+          "kana": "きれい",
+          "en": "pretty",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "en": "Yuki (name)",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "polite name suffix",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "たべたい",
+          "kana": "たべたい",
+          "en": "want to eat",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's very pretty. What do you want to eat, Yuki?",
+      "literal": "very pretty is. Yuki TOPIC what GA want-to-eat is QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "さかな",
+          "kana": "さかな",
+          "en": "fish",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "たべたい",
+          "kana": "たべたい",
+          "en": "want to eat",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken (name)",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "polite name suffix",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted (want a thing)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to eat fish. What do you want, Ken?",
+      "literal": "I TOPIC fish GA want-to-eat is. Ken TOPIC what GA wanted is QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted (want a thing)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "のみたい",
+          "kana": "のみたい",
+          "en": "want to drink",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want meat. I want to drink tea, too.",
+      "literal": "I TOPIC meat GA wanted is. tea ALSO want-to-drink is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "この",
+          "kana": "この",
+          "en": "this (+ noun)",
+          "role": "pronoun"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たかくない",
+          "kana": "たかくない",
+          "en": "not expensive",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "のみません",
+          "kana": "のみません",
+          "en": "won't (you) drink",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "This tea isn't expensive. Shall we have some together?",
+      "literal": "this tea TOPIC not-expensive is. together won't-drink QUESTION."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "のみましょう",
+          "kana": "のみましょう",
+          "en": "let's drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yeah, let's. Is it cold tea?",
+      "literal": "yeah, let's-drink. cold tea is QUESTION."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "つめたくない",
+          "kana": "つめたくない",
+          "en": "not cold",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "あつい",
+          "kana": "あつい",
+          "en": "hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, it's not cold. It's hot tea.",
+      "literal": "no, not-cold is. hot tea is."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "それ",
+          "kana": "それ",
+          "en": "that",
+          "role": "pronoun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "のみたい",
+          "kana": "のみたい",
+          "en": "want to drink",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted (want a thing)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Then I want to drink that. I want cake, too.",
+      "literal": "well-then, that GA want-to-drink is. cake ALSO wanted is."
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "たべたい",
+          "kana": "たべたい",
+          "en": "want to eat",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "たべましょう",
+          "kana": "たべましょう",
+          "en": "let's eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to eat cake, too. Let's eat it together.",
+      "literal": "I ALSO cake GA want-to-eat is. together let's-eat."
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "すみません",
+          "kana": "すみません",
+          "en": "excuse me",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "さかな",
+          "kana": "さかな",
+          "en": "fish",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "and",
+          "role": "particle"
+        },
+        {
+          "jp": "にく",
+          "kana": "にく",
+          "en": "meat",
+          "role": "noun"
+        },
+        {
+          "jp": "と",
+          "kana": "と",
+          "en": "and",
+          "role": "particle"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "おねがいします",
+          "kana": "おねがいします",
+          "en": "please",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ケーキ",
+          "kana": "ケーキ",
+          "en": "cake",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also",
+          "role": "particle"
+        },
+        {
+          "jp": "おねがいします",
+          "kana": "おねがいします",
+          "en": "please",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Excuse me, fish, meat, and tea, please. Cake too, please.",
+      "literal": "excuse-me, fish AND meat AND tea OBJECT please. cake ALSO please."
+    }
+  ],
+  "explanation": {
+    "summary": "Today you combine three patterns into one natural move: say what you want, then invite someone to join you. If you want a thing, put the thing first, then が, then ほしいです. If you want to do something, keep the same order but put a たい verb at the end, as in さかなが たべたいです. Then add a second short sentence that ends in ませんか to invite, or ましょう to say \"let's\". In all three patterns, the last word of the sentence tells you whether the speaker is wanting, inviting, or suggesting.",
+    "structure_notes": [
+      "Want a thing: [Person] は + [Thing] が + ほしいです. は sets who we are talking about, and が marks the thing wanted.",
+      "Want to do: [Person] は + [Thing] が + [Verb]たいです. Only the last slot changes: ほしい becomes たべたい or のみたい. You can also use を instead of が with たい.",
+      "Invite, then accept: いっしょに + [Verb]ませんか asks \"won't you...?\", and ええ、[Verb]ましょう answers \"yes, let's\". No word for \"you\" or \"we\" is needed.",
+      "も takes the place of が: ケーキが ほしいです becomes ケーキも ほしいです, \"I want cake, too\".",
+      "A question word sits in the same slot as its answer: 何が たべたいですか → さかなが たべたいです. Before が, 何 is read なに, not なん."
+    ],
+    "connects_to": "The [Thing] が slot is the same one you know from ケーキが 好きです. ほしい and たい also behave like the い-adjectives you know, so です simply follows them, just as in おいしいです."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted (want a thing)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "のみません",
+          "kana": "のみません",
+          "en": "won't (you) drink",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want cold tea. Won't you drink some with me?",
+      "swap": "base sentence"
+    },
+    {
+      "words": [
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "ラテ",
+          "kana": "ラテ",
+          "en": "latte",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted (want a thing)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "のみません",
+          "kana": "のみません",
+          "en": "won't (you) drink",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want a cold latte. Won't you drink one with me?",
+      "swap": "noun: おちゃ → ラテ"
+    },
+    {
+      "words": [
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "ラテ",
+          "kana": "ラテ",
+          "en": "latte",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "のみたい",
+          "kana": "のみたい",
+          "en": "want to drink",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "のみません",
+          "kana": "のみません",
+          "en": "won't (you) drink",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to drink a cold latte. Won't you drink one with me?",
+      "swap": "wanting word: ほしい → のみたい"
+    },
+    {
+      "words": [
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "ラテ",
+          "kana": "ラテ",
+          "en": "latte",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "のみたい",
+          "kana": "のみたい",
+          "en": "want to drink",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "のみましょう",
+          "kana": "のみましょう",
+          "en": "let's drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to drink a cold latte. Let's drink one together.",
+      "swap": "verb ending: のみませんか → のみましょう"
+    },
+    {
+      "words": [
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "en": "cold (to the touch)",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "ラテ",
+          "kana": "ラテ",
+          "en": "latte",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "のみたい",
+          "kana": "のみたい",
+          "en": "want to drink",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "marks where the action happens",
+          "role": "particle"
+        },
+        {
+          "jp": "のみましょう",
+          "kana": "のみましょう",
+          "en": "let's drink",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to drink a cold latte. Let's drink one at a café.",
+      "swap": "slot before the verb: いっしょに → カフェで"
+    }
+  ],
+  "story": {
+    "speaker": "B",
+    "title_jp": "ゆきさんとばんごはん",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "今日",
+            "kana": "きょう",
+            "en": "today",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "いそがしくない",
+            "kana": "いそがしくない",
+            "en": "not busy",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I'm not busy today."
+      },
+      {
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki (name)",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "polite name suffix",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "と",
+            "kana": "と",
+            "en": "with",
+            "role": "particle"
+          },
+          {
+            "jp": "あたらしい",
+            "kana": "あたらしい",
+            "en": "new",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "みせ",
+            "kana": "みせ",
+            "en": "restaurant",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker",
+            "role": "particle"
+          },
+          {
+            "jp": "来ました",
+            "kana": "きました",
+            "en": "came",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I came to a new restaurant with Yuki."
+      },
+      {
+        "words": [
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki (name)",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "polite name suffix",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "さかな",
+            "kana": "さかな",
+            "en": "fish",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing liked",
+            "role": "particle"
+          },
+          {
+            "jp": "好き",
+            "kana": "すき",
+            "en": "liked",
+            "role": "na-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Yuki likes fish."
+      },
+      {
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "にく",
+            "kana": "にく",
+            "en": "meat",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing wanted",
+            "role": "particle"
+          },
+          {
+            "jp": "たべたい",
+            "kana": "たべたい",
+            "en": "want to eat",
+            "role": "verb"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I want to eat meat."
+      },
+      {
+        "words": [
+          {
+            "jp": "おちゃ",
+            "kana": "おちゃ",
+            "en": "tea",
+            "role": "noun"
+          },
+          {
+            "jp": "も",
+            "kana": "も",
+            "en": "also",
+            "role": "particle"
+          },
+          {
+            "jp": "のみたい",
+            "kana": "のみたい",
+            "en": "want to drink",
+            "role": "verb"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I want to drink tea, too."
+      },
+      {
+        "words": [
+          {
+            "jp": "おいしい",
+            "kana": "おいしい",
+            "en": "delicious",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "ケーキ",
+            "kana": "ケーキ",
+            "en": "cake",
+            "role": "noun"
+          },
+          {
+            "jp": "も",
+            "kana": "も",
+            "en": "also",
+            "role": "particle"
+          },
+          {
+            "jp": "ほしい",
+            "kana": "ほしい",
+            "en": "wanted (want a thing)",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I want some delicious cake, too."
+      },
+      {
+        "words": [
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki (name)",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "polite name suffix",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "いっしょに",
+            "kana": "いっしょに",
+            "en": "together",
+            "role": "adverb"
+          },
+          {
+            "jp": "ケーキ",
+            "kana": "ケーキ",
+            "en": "cake",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "たべません",
+            "kana": "たべません",
+            "en": "won't (you) eat",
+            "role": "verb"
+          },
+          {
+            "jp": "か",
+            "kana": "か",
+            "en": "question marker",
+            "role": "particle"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Yuki, won't you eat cake with me?"
+      },
+      {
+        "words": [
+          {
+            "jp": "あした",
+            "kana": "あした",
+            "en": "tomorrow",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "うち",
+            "kana": "うち",
+            "en": "home",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "marks where the action happens",
+            "role": "particle"
+          },
+          {
+            "jp": "りょうり",
+            "kana": "りょうり",
+            "en": "cooking",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "しましょう",
+            "kana": "しましょう",
+            "en": "let's do",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Tomorrow, let's cook at home."
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "何",
+      "kana": "なに",
+      "en": "what (the reading used before が and を)"
+    }
+  ],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": false
+  },
+  "narration": {
+    "pattern_romaji": "A ga hoshii desu / A ga B-tai desu. + C-masen ka / C-mashō",
+    "pattern_jp": "Aがほしいです／AがBたいです。＋ Cませんか／Cましょう。",
+    "pattern_english": "I want A / I want to B A. + Won't you C with me? / Let's C.",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "the thing you want, or the thing you want to eat, drink, see and so on: コーヒー, 水, 魚, ケーキ"
+      },
+      {
+        "slot": "B",
+        "fits": "the action you want to do, as a verb stem before たい: 飲み, 食べ, 見"
+      },
+      {
+        "slot": "C",
+        "fits": "the action you are inviting someone to do, as a verb stem before ませんか or ましょう: 飲み, 食べ, 行き"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "text": "Today is a review, and we're joining three patterns into one natural move. Say what you want, then invite someone to join you. In English: I want A. Let's do it together.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "First, wanting a thing. I want A is:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "Aがほしいです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "A is any thing: water, cake, a new car. The little word {が} marks it as the thing you want, and {ほしいです} comes last.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Second, wanting to do something. The order stays the same, but a verb ending in {たいです} goes last. For example:",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "魚が食べたいです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want to eat fish. Piece by piece, that's fish, {が}, want to eat. English puts the wanting early. Japanese saves it for the end.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Third, the invitation. End a verb with {ませんか} to ask, won't you join me? End it with {ましょう} to say, let's.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Let's build one. You're out with a friend, and you want coffee. Start with the thing.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "コーヒー",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Coffee. Now mark it as the thing you want.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "コーヒーが",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Your listener is now waiting for the ending. Add want to drink.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "コーヒーが飲みたいです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want to drink coffee. Now add the invitation. {いっしょに} means together.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "コーヒーが飲みたいです。いっしょに飲みませんか。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want to drink coffee. Won't you have some with me? The verb {飲み} stayed the same. Only the ending changed, from {たいです} to {ませんか}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Here's another. You're thirsty, and you want water. This time you want a thing, not an action.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "水が",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Water, marked as the thing you want.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "水がほしいです。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want water. Now suggest going to a convenience store, {コンビニ}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "水がほしいです。コンビニに行きましょう。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want water. Let's go to a convenience store.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "Now swap the words and keep the skeleton. Coffee becomes cake, and drink becomes eat.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ケーキが食べたいです。いっしょに食べましょう。",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want to eat cake. Let's eat it together. Same frame, new words.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "One common mistake is mixing up the two wants. {ほしい} goes with a thing, and {たい} attaches to an action. So a thing you want, {ほしい}. A thing you want to do, {たい}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "This all snaps onto what you know. Remember {が} with {好きです}, for things you like? It does the same job here. And {も}, meaning also, can replace {が}.",
+        "speaker": "A",
+        "speed": "teaching"
+      },
+      {
+        "kind": "jp",
+        "text": "ケーキもほしいです。",
+        "speaker": "B",
+        "speed": "teaching"
+      },
+      {
+        "kind": "en",
+        "text": "I want cake, too. So as you listen, wait for the ending. {たいです} is wanting, {ませんか} is inviting, and {ましょう} is suggesting. Now let's hear Yuki and Ken use it.",
+        "speaker": "A",
+        "speed": "teaching"
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "コーヒー",
+            "romaji": "kōhī",
+            "en": "coffee"
+          },
+          {
+            "jp": "コーヒーが",
+            "romaji": "kōhī ga",
+            "en": "coffee (marked as the thing wanted)"
+          },
+          {
+            "jp": "コーヒーが飲みたいです。",
+            "romaji": "Kōhī ga nomitai desu.",
+            "en": "I want to drink coffee."
+          },
+          {
+            "jp": "コーヒーが飲みたいです。いっしょに飲みませんか。",
+            "romaji": "Kōhī ga nomitai desu. Issho ni nomimasen ka.",
+            "en": "I want to drink coffee. Won't you have some with me?"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "水が",
+            "romaji": "mizu ga",
+            "en": "water (marked as the thing wanted)"
+          },
+          {
+            "jp": "水がほしいです。",
+            "romaji": "Mizu ga hoshii desu.",
+            "en": "I want water."
+          },
+          {
+            "jp": "水がほしいです。コンビニに行きましょう。",
+            "romaji": "Mizu ga hoshii desu. Konbini ni ikimashō.",
+            "en": "I want water. Let's go to a convenience store."
+          }
+        ]
+      }
+    ],
+    "tip": "Don't mix up the two wants: ほしい goes with a thing (水がほしいです), while たい attaches to an action (水が飲みたいです). Then wait for the ending: たいです is wanting, ませんか is inviting, ましょう is suggesting.",
+    "real_world": {
+      "style": "radio presenter",
+      "sentence_jp": "お茶が飲みたいですね。みなさんも飲みませんか。",
+      "sentence_en": "Makes you want to drink tea, doesn't it? Won't you all have some, too?",
+      "segments": [
+        {
+          "kind": "en",
+          "text": "Now for some real-life style Japanese. On a cold morning, you might hear a radio presenter chat to the listeners like this.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "お茶が飲みたいですね。みなさんも飲みませんか。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "It means: Makes you want to drink tea, doesn't it? Won't you all have some, too? Let's take it apart.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "お茶が",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Tea, marked with {が}. This is slot A, the thing you want.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "飲みたいですね",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Want to drink. That's slot B, the action. The small {ね} at the end is new. It's like saying, isn't it, or, don't you think?",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "みなさんも",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "{みなさん} means everyone, or all of you. Presenters often use it for their audience. With {も}, it's you all, too.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "飲みませんか",
+          "speaker": "A",
+          "speed": "teaching"
+        },
+        {
+          "kind": "en",
+          "text": "Won't you drink? This is slot C, the invitation. Here's the whole thing again.",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "jp",
+          "text": "お茶が飲みたいですね。みなさんも飲みませんか。",
+          "speaker": "A",
+          "speed": "natural"
+        },
+        {
+          "kind": "en",
+          "text": "In real broadcasts, catch the last few sounds of each sentence. {たいです} tells you what someone wants, and {ませんか} or {ましょう} means they're inviting or encouraging you.",
+          "speaker": "A",
+          "speed": "natural"
+        }
+      ]
+    }
+  }
+}
