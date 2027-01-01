@@ -1,0 +1,1732 @@
+{
+  "title_en": "Review: A Morning Walk and Coffee",
+  "title_jp": "あさの さんぽ",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken (name)",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "polite name suffix",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": "comma",
+          "role": "punct"
+        },
+        {
+          "jp": "おはようございます",
+          "kana": "おはようございます",
+          "en": "good morning",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "まいあさ",
+          "kana": "まいあさ",
+          "en": "every morning",
+          "role": "noun"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": "comma",
+          "role": "punct"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "en": "what",
+          "role": "question-word"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "します",
+          "kana": "します",
+          "en": "do",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "Good morning, Ken. What do you do every morning?",
+      "literal": "Ken-san, good morning. Every morning, what OBJECT do QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "しちじ",
+          "kana": "しちじ",
+          "en": "seven o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "おきます",
+          "kana": "おきます",
+          "en": "get up",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "こうえん",
+          "kana": "こうえん",
+          "en": "park",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place-of-action marker",
+          "role": "particle"
+        },
+        {
+          "jp": "さんぽ",
+          "kana": "さんぽ",
+          "en": "a walk",
+          "role": "noun"
+        },
+        {
+          "jp": "を",
+          "kana": "を",
+          "en": "object marker",
+          "role": "particle"
+        },
+        {
+          "jp": "します",
+          "kana": "します",
+          "en": "do",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "I get up at seven. I take a walk in the park.",
+      "literal": "Seven o'clock AT get up. Park IN walk OBJECT do"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also, too",
+          "role": "particle"
+        },
+        {
+          "jp": "さんぽ",
+          "kana": "さんぽ",
+          "en": "a walk",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "したい",
+          "kana": "したい",
+          "en": "want to do",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "しません",
+          "kana": "しません",
+          "en": "don't do / won't do",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker (makes an invitation)",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to take a walk too. Shall we do it together?",
+      "literal": "I ALSO walk GA want-to-do. Together won't-do QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "en": "yeah",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": "comma",
+          "role": "punct"
+        },
+        {
+          "jp": "しましょう",
+          "kana": "しましょう",
+          "en": "let's do",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "en": "tomorrow",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いそがしくない",
+          "kana": "いそがしくない",
+          "en": "not busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "Yeah, let's do it. I'm not busy tomorrow.",
+      "literal": "Yeah, let's-do. Tomorrow TOPIC not-busy is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": "comma",
+          "role": "punct"
+        },
+        {
+          "jp": "はちじ",
+          "kana": "はちじ",
+          "en": "eight o'clock",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "time marker (at)",
+          "role": "particle"
+        },
+        {
+          "jp": "こうえん",
+          "kana": "こうえん",
+          "en": "park",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place-of-action marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あいましょう",
+          "kana": "あいましょう",
+          "en": "let's meet",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, let's meet at the park at eight.",
+      "literal": "Well then, eight o'clock AT park IN let's-meet"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also, too",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes. I want coffee too.",
+      "literal": "Yes. I TOPIC coffee ALSO wanted is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あさごはん",
+          "kana": "あさごはん",
+          "en": "breakfast",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きません",
+          "kana": "いきません",
+          "en": "don't go / won't go",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker (makes an invitation)",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "I want breakfast. Shall we go to a café?",
+      "literal": "I TOPIC breakfast GA wanted is. Café TO won't-go QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "そうですね",
+          "kana": "そうですね",
+          "en": "that's right, good point",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "えき",
+          "kana": "えき",
+          "en": "station",
+          "role": "noun"
+        },
+        {
+          "jp": "の",
+          "kana": "の",
+          "en": "links nouns (of)",
+          "role": "particle"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "たかくない",
+          "kana": "たかくない",
+          "en": "not expensive",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "Right. The station café isn't expensive.",
+      "literal": "That's right. Station OF café TOPIC not-expensive is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "その",
+          "kana": "その",
+          "en": "that (+ noun)",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "で",
+          "kana": "で",
+          "en": "place-of-action marker",
+          "role": "particle"
+        },
+        {
+          "jp": "パン",
+          "kana": "パン",
+          "en": "bread",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "たべたい",
+          "kana": "たべたい",
+          "en": "want to eat",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to eat bread at that café.",
+      "literal": "That café AT bread GA want-to-eat"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": "comma",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "たべましょう",
+          "kana": "たべましょう",
+          "en": "let's eat",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, let's eat together.",
+      "literal": "Well then, together let's-eat"
+    }
+  ],
+  "explanation": {
+    "summary": "There is no new grammar today. We are combining three patterns you know into one natural conversation move: say what you want, then invite someone. In the first sentence, the thing you want comes before が, and the end of the sentence says whether you want to have it (ほしいです) or want to do something with it (たべたいです, したいです). The second sentence is the invitation, and only the verb ending changes: ませんか asks gently, and ましょう says 'let's'. In every case the key information is at the very end, so listen for the ending.",
+    "structure_notes": [
+      "Want a thing: [thing] + が + ほしいです. There is no action verb here. Example: あさごはんが ほしいです.",
+      "Want to do something: [thing] + が or を + [verb stem + たい] + です. Example: パンが たべたいです.",
+      "Invite: [place] + に + 行きませんか. The ending looks like 'won't go?', but it works as 'shall we go?'.",
+      "Agree or suggest: change the same verb to ましょう. しませんか is answered with しましょう.",
+      "Time and place come before the verb: はちじに (when) + こうえんで (where) + あいましょう (let's meet). Also, も takes the place of が in コーヒーも ほしいです."
+    ],
+    "connects_to": "The が in ほしいです and たいです is the same が you learned with 好きです: it marks the thing your feeling is about. The invitations are built on the ます and ません verbs you already know, with the same に and で in front."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "en": "wanted",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きません",
+          "kana": "いきません",
+          "en": "don't go / won't go",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker (makes an invitation)",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "I want coffee. Shall we go to a café?",
+      "swap": "base pattern: want a thing + invitation"
+    },
+    {
+      "words": [
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "のみたい",
+          "kana": "のみたい",
+          "en": "want to drink",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きません",
+          "kana": "いきません",
+          "en": "don't go / won't go",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker (makes an invitation)",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to drink coffee. Shall we go to a café?",
+      "swap": "want: ほしい → のみたい"
+    },
+    {
+      "words": [
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "のみたい",
+          "kana": "のみたい",
+          "en": "want to drink",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "カフェ",
+          "kana": "カフェ",
+          "en": "café",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きましょう",
+          "kana": "いきましょう",
+          "en": "let's go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to drink coffee. Let's go to a café.",
+      "swap": "verb ending: 行きませんか → 行きましょう"
+    },
+    {
+      "words": [
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "en": "coffee",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "のみたい",
+          "kana": "のみたい",
+          "en": "want to drink",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きましょう",
+          "kana": "いきましょう",
+          "en": "let's go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to drink coffee. Let's go to the convenience store.",
+      "swap": "place: カフェ → コンビニ"
+    },
+    {
+      "words": [
+        {
+          "jp": "おちゃ",
+          "kana": "おちゃ",
+          "en": "tea",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "のみたい",
+          "kana": "のみたい",
+          "en": "want to drink",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        },
+        {
+          "jp": "コンビニ",
+          "kana": "コンビニ",
+          "en": "convenience store",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker (to)",
+          "role": "particle"
+        },
+        {
+          "jp": "行きましょう",
+          "kana": "いきましょう",
+          "en": "let's go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": "period",
+          "role": "punct"
+        }
+      ],
+      "en": "I want to drink tea. Let's go to the convenience store.",
+      "swap": "noun: コーヒー → おちゃ"
+    }
+  ],
+  "story": {
+    "speaker": "B",
+    "title_jp": "私の あさ",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "私",
+            "kana": "わたし",
+            "en": "I",
+            "role": "pronoun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "まいあさ",
+            "kana": "まいあさ",
+            "en": "every morning",
+            "role": "noun"
+          },
+          {
+            "jp": "しちじ",
+            "kana": "しちじ",
+            "en": "seven o'clock",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "time marker (at)",
+            "role": "particle"
+          },
+          {
+            "jp": "おきます",
+            "kana": "おきます",
+            "en": "get up",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": "period",
+            "role": "punct"
+          }
+        ],
+        "en": "I get up at seven every morning."
+      },
+      {
+        "words": [
+          {
+            "jp": "むかし",
+            "kana": "むかし",
+            "en": "long ago / before",
+            "role": "noun"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": "comma",
+            "role": "punct"
+          },
+          {
+            "jp": "だいがく",
+            "kana": "だいがく",
+            "en": "university",
+            "role": "noun"
+          },
+          {
+            "jp": "の",
+            "kana": "の",
+            "en": "links nouns (of)",
+            "role": "particle"
+          },
+          {
+            "jp": "あさ",
+            "kana": "あさ",
+            "en": "morning",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "いそがしかった",
+            "kana": "いそがしかった",
+            "en": "was busy",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": "period",
+            "role": "punct"
+          }
+        ],
+        "en": "Back in the day, my university mornings were very busy."
+      },
+      {
+        "words": [
+          {
+            "jp": "今",
+            "kana": "いま",
+            "en": "now",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "あまり",
+            "kana": "あまり",
+            "en": "not very (with negative)",
+            "role": "adverb"
+          },
+          {
+            "jp": "いそがしくない",
+            "kana": "いそがしくない",
+            "en": "not busy",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": "period",
+            "role": "punct"
+          }
+        ],
+        "en": "Now I'm not very busy."
+      },
+      {
+        "words": [
+          {
+            "jp": "まいあさ",
+            "kana": "まいあさ",
+            "en": "every morning",
+            "role": "noun"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": "comma",
+            "role": "punct"
+          },
+          {
+            "jp": "こうえん",
+            "kana": "こうえん",
+            "en": "park",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "place-of-action marker",
+            "role": "particle"
+          },
+          {
+            "jp": "さんぽ",
+            "kana": "さんぽ",
+            "en": "a walk",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "します",
+            "kana": "します",
+            "en": "do",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": "period",
+            "role": "punct"
+          }
+        ],
+        "en": "Every morning, I take a walk in the park."
+      },
+      {
+        "words": [
+          {
+            "jp": "今日",
+            "kana": "きょう",
+            "en": "today",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "さむい",
+            "kana": "さむい",
+            "en": "cold (weather)",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": "period",
+            "role": "punct"
+          }
+        ],
+        "en": "Today it's very cold."
+      },
+      {
+        "words": [
+          {
+            "jp": "あつい",
+            "kana": "あつい",
+            "en": "hot",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "コーヒー",
+            "kana": "コーヒー",
+            "en": "coffee",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "marks the thing wanted",
+            "role": "particle"
+          },
+          {
+            "jp": "ほしい",
+            "kana": "ほしい",
+            "en": "wanted",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": "period",
+            "role": "punct"
+          }
+        ],
+        "en": "I want a hot coffee."
+      },
+      {
+        "words": [
+          {
+            "jp": "おいしい",
+            "kana": "おいしい",
+            "en": "delicious",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "パン",
+            "kana": "パン",
+            "en": "bread",
+            "role": "noun"
+          },
+          {
+            "jp": "も",
+            "kana": "も",
+            "en": "also, too",
+            "role": "particle"
+          },
+          {
+            "jp": "たべたい",
+            "kana": "たべたい",
+            "en": "want to eat",
+            "role": "verb"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": "period",
+            "role": "punct"
+          }
+        ],
+        "en": "I want to eat some delicious bread too."
+      },
+      {
+        "words": [
+          {
+            "jp": "ゆき",
+            "kana": "ゆき",
+            "en": "Yuki (name)",
+            "role": "noun"
+          },
+          {
+            "jp": "さん",
+            "kana": "さん",
+            "en": "polite name suffix",
+            "role": "prefix-suffix"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": "comma",
+            "role": "punct"
+          },
+          {
+            "jp": "いっしょに",
+            "kana": "いっしょに",
+            "en": "together",
+            "role": "adverb"
+          },
+          {
+            "jp": "カフェ",
+            "kana": "カフェ",
+            "en": "café",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker (to)",
+            "role": "particle"
+          },
+          {
+            "jp": "行きません",
+            "kana": "いきません",
+            "en": "don't go / won't go",
+            "role": "verb"
+          },
+          {
+            "jp": "か",
+            "kana": "か",
+            "en": "question marker (makes an invitation)",
+            "role": "particle"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": "period",
+            "role": "punct"
+          }
+        ],
+        "en": "Yuki, shall we go to a café together?"
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "さんぽ",
+      "kana": "さんぽ",
+      "en": "a walk, stroll"
+    }
+  ],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": false
+  },
+  "narration": {
+    "pattern_romaji": "A ga hoshii desu / A ga B-tai desu. C-masen ka / C-mashō.",
+    "pattern_jp": "Aがほしいです／AがBたいです。Cませんか／Cましょう。",
+    "pattern_english": "I want A / I want to B A. Won't you C with me? / Let's C.",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "the thing you want, or the thing you want to do something with: coffee, bread, breakfast, a walk"
+      },
+      {
+        "slot": "B",
+        "fits": "the verb stem for what you want to do: たべ (eat), のみ (drink), し (do)"
+      },
+      {
+        "slot": "C",
+        "fits": "the verb stem for what you invite someone to do: 行き (go), たべ (eat), し (do), あい (meet)"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Today is a review, so there's no new grammar. We're joining patterns you know into one friendly move: say what you want, then invite someone."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Sentence one is {Aがほしいです}, I want A. Or it's {AがBたいです}, I want to do B with A."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Sentence two is the invitation. {ませんか} means: won't you, or shall we? {ましょう} means: let's."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's walk through the slots. A is the thing you want, like coffee or bread. The little word {が} comes right after it and marks it as the wanted thing."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Then comes the ending. {ほしいです} means you want to have it. {たべたいです} means you want to eat it. {したいです} means you want to do it."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "English says: I want coffee. Japanese says: coffee, then want. The wanting comes last, and the word for I usually disappears."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with the thing: coffee."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "コーヒー"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Add {が} to mark it as the thing wanted."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "コーヒーが"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now finish with the wanting."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "コーヒーがほしいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I want coffee. Now the invitation: to a café, shall we go?"
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "カフェに行きませんか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Shall we go to a café? Here's the whole move."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "コーヒーがほしいです。カフェに行きませんか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I want coffee. Shall we go to a café? Next, let's want to do something. Start with bread, plus {が}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "パンが"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now add: want to eat."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "パンがたべたいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I want to eat bread. Now invite with more energy: together, let's eat."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "パンがたべたいです。いっしょにたべましょう。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I want to eat bread. Let's eat together. Did you hear it? {たべたい}, {たべましょう}. The same verb, with only the ending changed."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now swap the words and keep the skeleton. This time, the thing you want is a walk."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "さんぽがしたいです。いっしょにしませんか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I want to take a walk. Shall we do it together? New words, same move."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's a common mistake. {ません} on its own means don't, so {ませんか} can sound negative to beginners. It's really a warm invitation. Wait for that final {か}."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "行きません。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I'm not going. Now add one tiny sound."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "行きませんか。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Shall we go? One little ending turns a refusal into an invitation."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Your earlier patterns snap right on. Use {も} for too, {に} for a time, and {で} for where it happens."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "はちじにこうえんであいましょう。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's meet at the park at eight. The time and place come first, and the let's comes last. Broadcasts work the same way, so stay with the sentence until its ending."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "コーヒー",
+            "romaji": "kōhī",
+            "en": "coffee"
+          },
+          {
+            "jp": "コーヒーが",
+            "romaji": "kōhī ga",
+            "en": "coffee (marked as the thing wanted)"
+          },
+          {
+            "jp": "コーヒーがほしいです。",
+            "romaji": "Kōhī ga hoshii desu.",
+            "en": "I want coffee."
+          },
+          {
+            "jp": "カフェに行きませんか。",
+            "romaji": "Kafe ni ikimasen ka.",
+            "en": "Shall we go to a café?"
+          },
+          {
+            "jp": "コーヒーがほしいです。カフェに行きませんか。",
+            "romaji": "Kōhī ga hoshii desu. Kafe ni ikimasen ka.",
+            "en": "I want coffee. Shall we go to a café?"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "パンが",
+            "romaji": "pan ga",
+            "en": "bread (marked as the thing wanted)"
+          },
+          {
+            "jp": "パンがたべたいです。",
+            "romaji": "Pan ga tabetai desu.",
+            "en": "I want to eat bread."
+          },
+          {
+            "jp": "パンがたべたいです。いっしょにたべましょう。",
+            "romaji": "Pan ga tabetai desu. Issho ni tabemashō.",
+            "en": "I want to eat bread. Let's eat together."
+          }
+        ]
+      }
+    ],
+    "tip": "ません alone means \"don't\", but ませんか is a warm invitation. Wait for the final か: 行きません is \"I'm not going\", while 行きませんか is \"Shall we go?\"",
+    "real_world": {
+      "style": "travel show presenter",
+      "sentence_jp": "おいしいおちゃがのみたいですね。きょうとに行きませんか。",
+      "sentence_en": "Don't you feel like drinking some delicious tea? Why not go to Kyoto?",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Time for some real Japanese. On a radio travel show, you might hear the presenter say this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "おいしいおちゃがのみたいですね。きょうとに行きませんか。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "It means: some delicious tea would be nice, wouldn't it? Why not go to Kyoto? Let's take it apart."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "おいしいおちゃが"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Delicious tea. {おちゃ} is tea, and it may be new to you. This is slot A, the thing wanted, marked by {が}."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "のみたいですね"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Want to drink. That's slot B with the want-to ending. The {ね} on the end invites listeners to agree, like: wouldn't that be nice?"
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "きょうとに"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "To Kyoto. That's the destination, marked by {に}."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "行きませんか"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Shall we go, or why not go? That's slot C, the invitation, right at the end. Now hear it all again."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "おいしいおちゃがのみたいですね。きょうとに行きませんか。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In real broadcasts, listen for {ませんか} and {ましょう} at the end of a sentence: that's the moment the presenter is inviting you."
+        }
+      ]
+    }
+  }
+}
