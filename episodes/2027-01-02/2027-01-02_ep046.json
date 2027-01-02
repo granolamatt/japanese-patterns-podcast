@@ -1,0 +1,1653 @@
+{
+  "title_en": "It's Close, So Let's Walk: Directions at the Station",
+  "title_jp": "えいがかんはどこですか",
+  "lines": [
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "すみません",
+          "kana": "すみません",
+          "en": "excuse me",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "けん",
+          "kana": "けん",
+          "en": "Ken",
+          "role": "noun"
+        },
+        {
+          "jp": "さん",
+          "kana": "さん",
+          "en": "Mr./Ms. (polite name suffix)",
+          "role": "prefix-suffix"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "えいがかん",
+          "kana": "えいがかん",
+          "en": "movie theater",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "どこ",
+          "kana": "どこ",
+          "en": "where",
+          "role": "question-word"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Excuse me, Ken. Where is the movie theater?",
+      "literal": "Excuse-me, Ken. Movie-theater TOPIC where is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "ちず",
+          "kana": "ちず",
+          "en": "map",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "みましょう",
+          "kana": "みましょう",
+          "en": "let's look",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There's a map, so let's look at it together.",
+      "literal": "Map SUBJECT there-is BECAUSE, together let's-look"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "ありがとうございます",
+          "kana": "ありがとうございます",
+          "en": "thank you",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "でぐち",
+          "kana": "でぐち",
+          "en": "exit",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "みぎ",
+          "kana": "みぎ",
+          "en": "right (side)",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Thank you. Is the exit on the right?",
+      "literal": "Thank-you. Exit TOPIC right is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "みぎ",
+          "kana": "みぎ",
+          "en": "right (side)",
+          "role": "noun"
+        },
+        {
+          "jp": "じゃないです",
+          "kana": "じゃないです",
+          "en": "is not",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ひだり",
+          "kana": "ひだり",
+          "en": "left (side)",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No, it's not on the right. It's on the left.",
+      "literal": "No, right is-not. Left is"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "えいがかん",
+          "kana": "えいがかん",
+          "en": "movie theater",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "とおい",
+          "kana": "とおい",
+          "en": "far",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Is the movie theater far?",
+      "literal": "Movie-theater TOPIC far is QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "いいえ",
+          "kana": "いいえ",
+          "en": "no",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "ちかい",
+          "kana": "ちかい",
+          "en": "near, close",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あるきましょう",
+          "kana": "あるきましょう",
+          "en": "let's walk",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "No. It's close, so let's walk.",
+      "literal": "No. Close is BECAUSE, let's-walk"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "en": "today",
+          "role": "noun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あつくない",
+          "kana": "あつくない",
+          "en": "not hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "さんぽ",
+          "kana": "さんぽ",
+          "en": "a walk",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing wanted",
+          "role": "particle"
+        },
+        {
+          "jp": "したい",
+          "kana": "したい",
+          "en": "want to do",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's not hot today, so I want to take a walk.",
+      "literal": "Today TOPIC not-hot is BECAUSE, walk SUBJECT want-to-do is"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "私",
+          "kana": "わたし",
+          "en": "I",
+          "role": "pronoun"
+        },
+        {
+          "jp": "は",
+          "kana": "は",
+          "en": "topic marker",
+          "role": "particle"
+        },
+        {
+          "jp": "いそがしくない",
+          "kana": "いそがしくない",
+          "en": "not busy",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "am (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "en": "together",
+          "role": "adverb"
+        },
+        {
+          "jp": "行きます",
+          "kana": "いきます",
+          "en": "go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "I'm not busy, so I'll go with you.",
+      "literal": "I TOPIC not-busy am BECAUSE, together go"
+    },
+    {
+      "speaker": "A",
+      "words": [
+        {
+          "jp": "じゃあ",
+          "kana": "じゃあ",
+          "en": "well then",
+          "role": "expression"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "も",
+          "kana": "も",
+          "en": "also, too",
+          "role": "particle"
+        },
+        {
+          "jp": "みません",
+          "kana": "みません",
+          "en": "not watch (here: won't you watch)",
+          "role": "verb"
+        },
+        {
+          "jp": "か",
+          "kana": "か",
+          "en": "question marker",
+          "role": "particle"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Well then, shall we watch a movie too?",
+      "literal": "Well-then, movie ALSO not-watch QUESTION"
+    },
+    {
+      "speaker": "B",
+      "words": [
+        {
+          "jp": "はい",
+          "kana": "はい",
+          "en": "yes",
+          "role": "expression"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        },
+        {
+          "jp": "えいが",
+          "kana": "えいが",
+          "en": "movie",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "marks the thing liked",
+          "role": "particle"
+        },
+        {
+          "jp": "好き",
+          "kana": "すき",
+          "en": "liked",
+          "role": "na-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "みたい",
+          "kana": "みたい",
+          "en": "want to watch",
+          "role": "verb"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "polite ending",
+          "role": "copula"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "Yes. I like movies, so I want to watch one.",
+      "literal": "Yes. Movie SUBJECT liked is BECAUSE, want-to-watch is"
+    }
+  ],
+  "explanation": {
+    "summary": "から joins two complete sentences into one: the first is the reason, and the second is the result. You say the whole reason first, put から at the end of it, pause, and then say the result. So ちかいですから、あるきましょう is literally 'Close is BECAUSE, let's walk.' In English, 'because' comes before the reason, but in Japanese から comes right after it. An easy way to follow along is to hear から as 'so': 'It's close, SO let's walk.'",
+    "structure_notes": [
+      "Slot 1 is the reason, a full polite sentence: ちかいです, ちずが あります, or えいがが 好きです.",
+      "から attaches to the very end of the reason, after です or the ます verb. Keep the です: ちかいですから.",
+      "Slot 2 is the result, another full sentence. It can be a plan, a suggestion with ましょう, or a wish with たいです.",
+      "から belongs to the words before it, not the words after it. When you hear it, label what you just heard as the reason and get ready for the result.",
+      "Each half keeps its normal word order, with its own verb or です at the end."
+    ],
+    "connects_to": "Both halves are sentences you can already build, such as adjective + です, 〜が あります, 〜が 好きです, 〜ましょう and 〜たいです. から is simply the glue between them, and like は, が and を, it comes after the piece it marks."
+  },
+  "examples": [
+    {
+      "words": [
+        {
+          "jp": "ちかい",
+          "kana": "ちかい",
+          "en": "near, close",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あるきましょう",
+          "kana": "あるきましょう",
+          "en": "let's walk",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's close, so let's walk.",
+      "swap": "base sentence: [ちかいです] から、[あるきましょう]"
+    },
+    {
+      "words": [
+        {
+          "jp": "あつくない",
+          "kana": "あつくない",
+          "en": "not hot",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あるきましょう",
+          "kana": "あるきましょう",
+          "en": "let's walk",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's not hot, so let's walk.",
+      "swap": "reason (adjective): ちかい → あつくない"
+    },
+    {
+      "words": [
+        {
+          "jp": "いい",
+          "kana": "いい",
+          "en": "good",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "てんき",
+          "kana": "てんき",
+          "en": "weather",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "あるきましょう",
+          "kana": "あるきましょう",
+          "en": "let's walk",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's nice weather, so let's walk.",
+      "swap": "reason (adjective → adjective + noun): あつくない → いい てんき"
+    },
+    {
+      "words": [
+        {
+          "jp": "いい",
+          "kana": "いい",
+          "en": "good",
+          "role": "i-adjective"
+        },
+        {
+          "jp": "てんき",
+          "kana": "てんき",
+          "en": "weather",
+          "role": "noun"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "en": "is (polite)",
+          "role": "copula"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "こうえん",
+          "kana": "こうえん",
+          "en": "park",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker",
+          "role": "particle"
+        },
+        {
+          "jp": "行きましょう",
+          "kana": "いきましょう",
+          "en": "let's go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "It's nice weather, so let's go to the park.",
+      "swap": "result: あるきましょう → こうえんに 行きましょう"
+    },
+    {
+      "words": [
+        {
+          "jp": "さくら",
+          "kana": "さくら",
+          "en": "cherry blossoms",
+          "role": "noun"
+        },
+        {
+          "jp": "が",
+          "kana": "が",
+          "en": "subject marker",
+          "role": "particle"
+        },
+        {
+          "jp": "あります",
+          "kana": "あります",
+          "en": "there is (things)",
+          "role": "verb"
+        },
+        {
+          "jp": "から",
+          "kana": "から",
+          "en": "because / so (marks the reason)",
+          "role": "particle"
+        },
+        {
+          "jp": "、",
+          "kana": "、",
+          "en": ",",
+          "role": "punct"
+        },
+        {
+          "jp": "こうえん",
+          "kana": "こうえん",
+          "en": "park",
+          "role": "noun"
+        },
+        {
+          "jp": "に",
+          "kana": "に",
+          "en": "destination marker",
+          "role": "particle"
+        },
+        {
+          "jp": "行きましょう",
+          "kana": "いきましょう",
+          "en": "let's go",
+          "role": "verb"
+        },
+        {
+          "jp": "。",
+          "kana": "。",
+          "en": ".",
+          "role": "punct"
+        }
+      ],
+      "en": "There are cherry blossoms, so let's go to the park.",
+      "swap": "reason (now a verb sentence): いい てんきです → さくらが あります"
+    }
+  ],
+  "story": {
+    "speaker": "B",
+    "title_jp": "えきとえいがかん",
+    "sentences": [
+      {
+        "words": [
+          {
+            "jp": "きのう",
+            "kana": "きのう",
+            "en": "yesterday",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "やすみ",
+            "kana": "やすみ",
+            "en": "day off",
+            "role": "noun"
+          },
+          {
+            "jp": "でした",
+            "kana": "でした",
+            "en": "was (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "から",
+            "kana": "から",
+            "en": "because / so (marks the reason)",
+            "role": "particle"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "えいがかん",
+            "kana": "えいがかん",
+            "en": "movie theater",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker",
+            "role": "particle"
+          },
+          {
+            "jp": "行きました",
+            "kana": "いきました",
+            "en": "went",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "Yesterday was my day off, so I went to the movie theater."
+      },
+      {
+        "words": [
+          {
+            "jp": "えき",
+            "kana": "えき",
+            "en": "station",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "location marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ちず",
+            "kana": "ちず",
+            "en": "map",
+            "role": "noun"
+          },
+          {
+            "jp": "が",
+            "kana": "が",
+            "en": "subject marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ありました",
+            "kana": "ありました",
+            "en": "there was",
+            "role": "verb"
+          },
+          {
+            "jp": "から",
+            "kana": "から",
+            "en": "because / so (marks the reason)",
+            "role": "particle"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "みました",
+            "kana": "みました",
+            "en": "looked at",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "There was a map at the station, so I looked at it."
+      },
+      {
+        "words": [
+          {
+            "jp": "でぐち",
+            "kana": "でぐち",
+            "en": "exit",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ひだり",
+            "kana": "ひだり",
+            "en": "left (side)",
+            "role": "noun"
+          },
+          {
+            "jp": "でした",
+            "kana": "でした",
+            "en": "was (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "The exit was on the left."
+      },
+      {
+        "words": [
+          {
+            "jp": "えいがかん",
+            "kana": "えいがかん",
+            "en": "movie theater",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "ちかい",
+            "kana": "ちかい",
+            "en": "near, close",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "is (polite)",
+            "role": "copula"
+          },
+          {
+            "jp": "から",
+            "kana": "から",
+            "en": "because / so (marks the reason)",
+            "role": "particle"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "あるきました",
+            "kana": "あるきました",
+            "en": "walked",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "The movie theater is close, so I walked."
+      },
+      {
+        "words": [
+          {
+            "jp": "えいがかん",
+            "kana": "えいがかん",
+            "en": "movie theater",
+            "role": "noun"
+          },
+          {
+            "jp": "で",
+            "kana": "で",
+            "en": "marks where the action happens",
+            "role": "particle"
+          },
+          {
+            "jp": "あたらしい",
+            "kana": "あたらしい",
+            "en": "new",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "えいが",
+            "kana": "えいが",
+            "en": "movie",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "みました",
+            "kana": "みました",
+            "en": "watched",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "I watched a new movie at the movie theater."
+      },
+      {
+        "words": [
+          {
+            "jp": "さむかった",
+            "kana": "さむかった",
+            "en": "was cold (weather)",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "から",
+            "kana": "から",
+            "en": "because / so (marks the reason)",
+            "role": "particle"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "カフェ",
+            "kana": "カフェ",
+            "en": "café",
+            "role": "noun"
+          },
+          {
+            "jp": "に",
+            "kana": "に",
+            "en": "destination marker",
+            "role": "particle"
+          },
+          {
+            "jp": "行きました",
+            "kana": "いきました",
+            "en": "went",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "It was cold, so I went to a café."
+      },
+      {
+        "words": [
+          {
+            "jp": "コーヒー",
+            "kana": "コーヒー",
+            "en": "coffee",
+            "role": "noun"
+          },
+          {
+            "jp": "は",
+            "kana": "は",
+            "en": "topic marker",
+            "role": "particle"
+          },
+          {
+            "jp": "たかかった",
+            "kana": "たかかった",
+            "en": "was expensive",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "から",
+            "kana": "から",
+            "en": "because / so (marks the reason)",
+            "role": "particle"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "おちゃ",
+            "kana": "おちゃ",
+            "en": "tea",
+            "role": "noun"
+          },
+          {
+            "jp": "を",
+            "kana": "を",
+            "en": "object marker",
+            "role": "particle"
+          },
+          {
+            "jp": "のみました",
+            "kana": "のみました",
+            "en": "drank",
+            "role": "verb"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "The coffee was expensive, so I drank tea."
+      },
+      {
+        "words": [
+          {
+            "jp": "とても",
+            "kana": "とても",
+            "en": "very",
+            "role": "adverb"
+          },
+          {
+            "jp": "たのしかった",
+            "kana": "たのしかった",
+            "en": "was fun",
+            "role": "i-adjective"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "から",
+            "kana": "から",
+            "en": "because / so (marks the reason)",
+            "role": "particle"
+          },
+          {
+            "jp": "、",
+            "kana": "、",
+            "en": ",",
+            "role": "punct"
+          },
+          {
+            "jp": "あした",
+            "kana": "あした",
+            "en": "tomorrow",
+            "role": "noun"
+          },
+          {
+            "jp": "も",
+            "kana": "も",
+            "en": "also, too",
+            "role": "particle"
+          },
+          {
+            "jp": "行きたい",
+            "kana": "いきたい",
+            "en": "want to go",
+            "role": "verb"
+          },
+          {
+            "jp": "です",
+            "kana": "です",
+            "en": "polite ending",
+            "role": "copula"
+          },
+          {
+            "jp": "。",
+            "kana": "。",
+            "en": ".",
+            "role": "punct"
+          }
+        ],
+        "en": "It was a lot of fun, so I want to go tomorrow too."
+      }
+    ]
+  },
+  "new_vocab": [
+    {
+      "jp": "から",
+      "kana": "から",
+      "en": "because / so (after a reason)"
+    },
+    {
+      "jp": "ちず",
+      "kana": "ちず",
+      "en": "map"
+    },
+    {
+      "jp": "とおい",
+      "kana": "とおい",
+      "en": "far"
+    },
+    {
+      "jp": "ちかい",
+      "kana": "ちかい",
+      "en": "near, close"
+    },
+    {
+      "jp": "あるきましょう",
+      "kana": "あるきましょう",
+      "en": "let's walk"
+    },
+    {
+      "jp": "あるきました",
+      "kana": "あるきました",
+      "en": "walked"
+    }
+  ],
+  "practice_sentences": [],
+  "format": {
+    "english": "breakdown",
+    "teacher": true
+  },
+  "narration": {
+    "pattern_romaji": "A kara, B",
+    "pattern_jp": "Aから、B",
+    "pattern_english": "Because A, B (or: A, so B)",
+    "slots": [
+      {
+        "slot": "A",
+        "fits": "The reason: a complete polite sentence, such as 'it's close', 'I like movies', 'there's a map' or 'I'm not busy'. It keeps its desu or masu ending."
+      },
+      {
+        "slot": "B",
+        "fits": "The result: another complete sentence, such as a suggestion (let's walk), a wish (I want to watch), a plan (I'll go) or a plain fact."
+      }
+    ],
+    "segments": [
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Today's pattern is {Aから、B}. It means: because A, B. Or even more simply: A, so B."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A is the reason. B is the result. Each one is a complete little sentence, and {から} is the glue between them."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's the big difference from English. Our word \"because\" comes before the reason. {から} comes after the reason, right at its end."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "So the order is: reason, {から}, tiny pause, result. And inside each half, the verb or {です} still comes last, just as you've learned."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Let's build one. Start with a reason: it's close."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ちかいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It's close. Now attach {から} to the end."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ちかいですから、"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Because it's close. Your listener now knows a result is coming. Let's add one: {あるきましょう}, let's walk."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ちかいですから、あるきましょう。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It's close, so let's walk. Two small sentences, one piece of glue."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Here's another. This time the reason is: I like movies."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "えいがが好きです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I like movies. Add the glue."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "えいがが好きですから、"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Because I like movies. Now the result: {みたいです}, I want to watch."
+      },
+      {
+        "kind": "jp",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "えいがが好きですから、みたいです。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I like movies, so I want to watch one. Notice that nobody says \"I\" or \"one\". Japanese leaves out what's already clear."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now let's swap the words and keep the skeleton. The reason is {さむいです}, it's cold. The result is {コーヒーをのみましょう}, let's drink coffee."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "さむいですから、コーヒーをのみましょう。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "It's cold, so let's drink coffee. New words, same frame."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "A common mistake is putting {から} in front of the reason, because that's where English puts \"because\". Here's the trick: think of {から} as the English word \"so\". It's close, so. I like movies, so. Now the order matches."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "The best part is that your earlier patterns snap right in. A reason can be a negative, like {いそがしくないです}, I'm not busy."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "私はいそがしくないですから、いっしょに行きます。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "I'm not busy, so I'll go with you. Or the reason can use {あります}, there is."
+      },
+      {
+        "kind": "jp",
+        "speaker": "B",
+        "speed": "teaching",
+        "text": "ちずがありますから、いっしょにみましょう。"
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "There's a map, so let's look at it together. Whenever you hear {から} after {です} or {ます}, you've just heard the reason, and the result is usually next."
+      },
+      {
+        "kind": "en",
+        "speaker": "A",
+        "speed": "teaching",
+        "text": "Now let's hear Yuki and Ken use it."
+      }
+    ],
+    "builder": [
+      {
+        "steps": [
+          {
+            "jp": "ちかいです。",
+            "romaji": "Chikai desu.",
+            "en": "It's close."
+          },
+          {
+            "jp": "ちかいですから、",
+            "romaji": "Chikai desu kara,",
+            "en": "Because it's close, ..."
+          },
+          {
+            "jp": "ちかいですから、あるきましょう。",
+            "romaji": "Chikai desu kara, arukimashou.",
+            "en": "It's close, so let's walk."
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "jp": "えいがが好きです。",
+            "romaji": "Eiga ga suki desu.",
+            "en": "I like movies."
+          },
+          {
+            "jp": "えいがが好きですから、",
+            "romaji": "Eiga ga suki desu kara,",
+            "en": "Because I like movies, ..."
+          },
+          {
+            "jp": "えいがが好きですから、みたいです。",
+            "romaji": "Eiga ga suki desu kara, mitai desu.",
+            "en": "I like movies, so I want to watch one."
+          }
+        ]
+      }
+    ],
+    "tip": "Don't put kara in front of the reason the way English does with 'because'. It goes after the reason, so think of it as 'so': 'It's close, so... let's walk.'",
+    "real_world": {
+      "style": "weather report",
+      "sentence_jp": "今日はあついですから、水をのみましょう。",
+      "sentence_en": "It's hot today, so let's drink water.",
+      "segments": [
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Time for real Japanese. On the radio's summer weather report, you might hear a presenter give friendly advice like this."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "今日はあついですから、水をのみましょう。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "It's hot today, so let's drink water. Let's take it apart."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "今日はあついです"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "It's hot today. That's slot A, the reason. {今日} is today, and {あつい} is hot."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "から、"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "There's the glue: so. The reason is finished, and the result is on its way."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "水をのみましょう。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Let's drink water. That's slot B, the result. {水} is water, {を} marks it as the thing you drink, and {のみましょう} is let's drink."
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "Here's the whole thing again at real speed."
+        },
+        {
+          "kind": "jp",
+          "speaker": "A",
+          "speed": "natural",
+          "text": "今日はあついですから、水をのみましょう。"
+        },
+        {
+          "kind": "en",
+          "speaker": "A",
+          "speed": "teaching",
+          "text": "In real broadcasts, listen for {ですから} or {ますから} followed by a tiny pause: the reason just ended, and the advice or result usually comes next."
+        }
+      ]
+    }
+  }
+}
